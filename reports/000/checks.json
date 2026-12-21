@@ -1,7 +1,7 @@
 {
   "project": "plan-c",
   "task": "plan-c-000",
-  "snapshot": "before_initial_push",
+  "snapshot": "engineering_receipt_before_first_turn_end",
   "timezone": "Asia/Shanghai",
   "checked_at": "2026-12-22T06:43:23+08:00",
   "source": {
@@ -74,12 +74,6 @@
       "ignore"
     ]
   },
-  "pending_at_snapshot": [
-    "initial push and remote byte verification",
-    "local task installation and heartbeat",
-    "optional hook trust",
-    "first real end event and remote receipt"
-  ],
   "research": {
     "experiment_started": false,
     "preflight": false,
@@ -87,5 +81,36 @@
     "gpu_seconds": 0,
     "cost": 0,
     "next_round_started": false
-  }
+  },
+  "pending_before_initial_push": [
+    "initial push and remote byte verification",
+    "local task installation and heartbeat",
+    "optional hook trust",
+    "first real end event and remote receipt"
+  ],
+  "receipt": {
+    "measured_at": "2026-12-22T06:45:12+08:00",
+    "initial_commit": "1afe4e19c858bffb52ec4a6d2805f8955b379560",
+    "remote_head": "refs/heads/main",
+    "remote_first_history_count": 1,
+    "verified_initial_files": 18,
+    "method": "independent bare fetch and byte comparison",
+    "installed_code_matches": true,
+    "protected_acl": true,
+    "ignored_hooks": true,
+    "scheduled_task": "Running",
+    "pause_resume": [
+      "Disabled",
+      "Running"
+    ],
+    "heartbeat": "watching",
+    "pending_turns": 1,
+    "earlier_turns_queued": 0,
+    "real_turn_upload_verified": false
+  },
+  "pending_at_snapshot": [
+    "real 000 completion and automatic remote receipt",
+    "optional hook review by user",
+    "logon restart not exercised"
+  ]
 }
