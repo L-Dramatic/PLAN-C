@@ -1,0 +1,21 @@
+{
+ "backend": "sampled histories passed",
+ "byte_reference": true,
+ "tokenizer": true,
+ "math": "synthetic only",
+ "mask_denominator": 106933,
+ "special": 14,
+ "added_total": 26,
+ "base_vocab": 151643,
+ "output_config": 151936,
+ "tokenizer_length": 151669,
+ "real_control": "blocked",
+ "model": "blocked",
+ "greedy": "blocked",
+ "KV": "blocked",
+ "scored": 0,
+ "missing": 161,
+ "independent_private_counts_delta": 0,
+ "decision": "unresolved",
+ "tolerance": 1e-10
+}

@@ -1,0 +1,6 @@
+layout,budget,n,scored,missing,expanded,reason
+space,0,161,0,161,NA,available_memory
+space,8,161,0,161,NA,available_memory
+space,32,161,0,161,NA,available_memory
+compact,0,161,0,161,NA,available_memory
+compact,8,161,0,161,NA,available_memory

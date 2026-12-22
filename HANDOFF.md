@@ -1,5 +1,16 @@
 # 当前交接
 
+2026-12-22。**002 结构核验完成，真实评分受阻，主判未决。** 研究者已确认 001 通过 ChatGPT 独立复核。基线为 [05ce2f5e380e92d6642dd94ba8e6893abd38c7cf](https://github.com/L-Dramatic/PLAN-C/commit/05ce2f5e380e92d6642dd94ba8e6893abd38c7cf)。用 `git log -1 --diff-filter=A --format=%H -- reports/002/REPORT.md` 定位 002 研究提交。
+
+1. 对照[授权摘要](reports/002/TASK.md)、[冻结协议](reports/002/protocol.json)、[执行锁](reports/002/lock.json)、[清单](reports/002/manifest.json)和[资源证据](reports/002/RESOURCES.md)。
+2. 按[字段说明](reports/002/DATA.md)查[配对](reports/002/pairs.csv)、[族](reports/002/families.csv)、[分层汇总](reports/002/summary.csv)、[首出关系](reports/002/supplement/eligible.csv)、[后端](reports/002/supplement/masks.csv)及[合成量](reports/002/controls.json)。运行[公开复算](tools/002/README.md)，最后读[报告](reports/002/REPORT.md)。
+3. 核验为 161 题、62 族，106,933 次位图对照。权重摘要一致，但三次物理内存检查未通过。实测评分 0 题，G、K 与翻转均缺失。等待研究者和 ChatGPT 处理。无后续自动运行或 003 授权。
+4. [交流索引](对话记录/INDEX.md)独立维护。交接检查时前四回合为本地私密，本回合仍在进行，无交流提交可报告。监听未修改。
+
+## 001 历史交接快照
+
+
+
 2026-12-22 北京时间。**001 CPU 结构筛选已完成，v2 交付已有结果。证据不足，等待研究者与 ChatGPT 独立复核。** 未启动 002。
 
 - 基线为 [d3aa7834ba792634aa80773838e352049f1b148a](https://github.com/L-Dramatic/PLAN-C/commit/d3aa7834ba792634aa80773838e352049f1b148a)。以 `git log -1 --diff-filter=A --format=%H -- reports/001/REPORT.md` 固定本次研究提交。交接只从开发缓存导出并独立核对公开表，未重跑历史程序。

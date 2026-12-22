@@ -1,7 +1,7 @@
-# 001 已完成，等待研究者与 ChatGPT 全面复核
+# 002 未决，等待研究者与 ChatGPT 复核
 
-[任务公开摘要](reports/001/TASK.md) · [冻结协议](reports/001/protocol.json) · [数据与复核边界](reports/001/supplement/README.md) · [报告](reports/001/REPORT.md)
+[任务摘要](reports/002/TASK.md) · [执行报告](reports/002/REPORT.md) · [资源与缺口](reports/002/RESOURCES.md) · [公开复算](tools/002/README.md)
 
-本次 v2 授权限于 001 既有结果的脱敏交接和离线核验。未启动 002。停止执行，等待研究者明确派工。不得据此重跑、追加抽样、开启模型评估、使用 GPU 或付费。
+真实模型评分 0/161。已核验固定权重、开发路径、合成数学和 XGrammar。内存守卫在加载前退出，未取得行为指标。不要把结构覆盖率当成翻转率。未安排续跑。复核后由研究者决定是否在物理内存充足时另行派工接续 002。未授权 003。
 
-历史任务保留于 [pre001](reports/pre001/TASK.md) 和 [000](reports/000/TASK.md)。
+[上一轮报告](reports/001/REPORT.md) · [历史任务](reports/pre001/TASK.md) · [初始化](reports/000/TASK.md)

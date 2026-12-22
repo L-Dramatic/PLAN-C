@@ -1,0 +1,52 @@
+{
+ "compact": {
+  "canonical": 458,
+  "augmented": 2807,
+  "seconds": 9.341844400274567,
+  "cross_input": 0,
+  "retokenized": 0
+ },
+ "space": {
+  "canonical": 458,
+  "augmented": 2807,
+  "seconds": 19.060130700236186,
+  "cross_input": 0,
+  "retokenized": 0
+ },
+ "space_short": {
+  "histories": 33669,
+  "paired": 11298,
+  "byte_states": 11620,
+  "C_prefixes": 2958,
+  "checked": 33669,
+  "terminal": 3432
+ },
+ "space_extended": {
+  "histories": 39917,
+  "paired": 19084,
+  "byte_states": 19406,
+  "C_prefixes": 5248,
+  "checked": 39917,
+  "terminal": 1083
+ },
+ "compact_short": {
+  "histories": 33347,
+  "paired": 11137,
+  "byte_states": 11459,
+  "C_prefixes": 2797,
+  "checked": 33347,
+  "terminal": 3432
+ },
+ "boundary": {
+  "C_visited": 875,
+  "C_changed": 0,
+  "C_cross": 0,
+  "B_visited": 2217,
+  "B_changed": 0,
+  "B_cross": 0
+ },
+ "context": {
+  "n": 161,
+  "tokens": 81615
+ }
+}

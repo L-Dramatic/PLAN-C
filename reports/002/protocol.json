@@ -1,0 +1,90 @@
+{
+ "id": "plan-c-002",
+ "authorized_bjt": "2026-12-22T20:30:11+08:00",
+ "frozen": "2026-12-22T20:33:41+08:00",
+ "base": "05ce2f5e380e92d6642dd94ba8e6893abd38c7cf",
+ "task_sha256": "3cb93a2dfedb7dd4ea736e4728a01b4580acffff4b6920e553735082d993b379",
+ "budget": {
+  "cpu": 2,
+  "peak_GiB": 8,
+  "download_GiB": 3,
+  "disk_GiB": 8,
+  "hours": 12,
+  "reserve_minutes": 45,
+  "stop_scoring": "2026-12-23T07:45:11+08:00",
+  "gpu": false,
+  "paid": false
+ },
+ "dataset": "BFCL v3 Multiple 61fc0608cfd831fcfbbaa676ebdfef0ed963eeda",
+ "development_sha256": "5e558df508306813acc7732d6f134186cee9807d6296d6d9de597530d2766115",
+ "structure_sha256": "51c8214a25df4cabfac9dafc93f964ca7dd7118e8b83cc3e0622e7e73de5d4e9",
+ "paths_sha256": "93338876b4dd52f4546daf1bb4ad40b9facba260c47fcf67b2b1893bc519c76a",
+ "order": "ascending SHA256(plan-c-002-order| + UTF8 id), ties lexicographic",
+ "order_sha256": "6c3fa3dda0143efb580ffa9f312c4dae253fa0676c7976cba0c8c58dba107495",
+ "population": {
+  "dev": 161,
+  "families": 62,
+  "giant": 95,
+  "rest": 66,
+  "other_families": 61,
+  "layer": [
+   36,
+   16,
+   109
+  ],
+  "tools": [
+   60,
+   66,
+   35
+  ],
+  "positions": 458
+ },
+ "model": "Qwen/Qwen3-0.6B",
+ "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+ "weights": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b",
+ "files": {
+  "config.json": "660db3b73d788119c04535e48cf9be5f55bc3100841a718637ae695b442f27dd",
+  "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+  "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+  "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101"
+ },
+ "template_sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+ "prompt": "official tools in native order, generation prompt on, thinking off, fixed call opener and LF, no special tokens, no truncation",
+ "runtime": "CPU FP32 eager eval deterministic inference seed 20261222. Raw logits, T=1, FP64 log-normalization. Exact history KV only.",
+ "arms": {
+  "C": "whole identity through comma canonical",
+  "S": "C plus all single splits from 001 in one trie",
+  "B": "all nonempty ordinary byte segmentations, byte reference + XGrammar 0.2.3 literal union, EOS only at completion"
+ },
+ "phases": [
+  "space:0 all",
+  "space:8 all",
+  "space:32 all",
+  "compact:0 all",
+  "compact:8 all"
+ ],
+ "expansion": "largest unresolved multi-tool token history, tie by ids. Count cached expansions too. Stop at unresolved <=0.001 or phase limit. No pruning.",
+ "baselines": "C full model log-prob after common token prefix through comma: sum and mean, softmax. Greedy logit tie lowest id, marginal tie native order, B only with strict separation.",
+ "decomposition": "first departure from whole C trie. k via survival and products. R by bytes. name/shell/tail/boundary by entire new token. F=C proportions within R, U uniform, M=name & multi, H=F except true continuation on M",
+ "bounds": "enumerate all tool subsets. L=settled+contained frontier, U=settled+intersecting frontier. max difference from reference. D=TV(B,C)<=exit, E=TV(B,F)<=multi, N=TV(H,F)<=M. Also BU,BS,SC,Bsum,Bmean.",
+ "gate": "space only. T=min(D,E,N) endpointwise, G=mean of family means excluding giant, K=count non-giant families with max T>=0.02. Review if Glo>=0.005 and Klo>=5. Stop if Ghi<0.005 or Khi<5. +/-1e-10 uncertain. Otherwise or incomplete primary, controls or backend failure: unresolved. Boundary changes restrict to short strings.",
+ "scans": [
+  0.005,
+  0.01,
+  0.02,
+  0.05
+ ],
+ "quantiles": [
+  0,
+  0.25,
+  0.5,
+  0.75,
+  0.9,
+  0.95,
+  1
+ ],
+ "tolerance": 1e-10,
+ "checks": "S exact vs all intervals and full settlement, two C/S calculators, mass, XGrammar, first three KV and decisive ties <=1e-4 no-KV recheck probability <=1e-4 and same winners",
+ "failures": "atomic checkpoints under matching locks only; keep failed rows, missing is not zero, no substitution or selection",
+ "publication": "redacted source and numerics only, unlinkable groups for rare or continuous values. No original prompts, inputs, tokens, logits, restricted items, labels or sealed access"
+}

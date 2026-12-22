@@ -1,0 +1,36 @@
+{
+ "id": "plan-c-002",
+ "base": "05ce2f5e380e92d6642dd94ba8e6893abd38c7cf",
+ "task_sha256": "3cb93a2dfedb7dd4ea736e4728a01b4580acffff4b6920e553735082d993b379",
+ "task_bytes": 33016,
+ "protocol": "55074c9a386e694bee226f3452f7380ad6e5da500f6220f3a73db1995cf2e6a8",
+ "lock": "fdcafa5e51028cd8e036b873fb15a2fca8fedff69e0110a561457411a5409d4f",
+ "snapshots": {
+  "development": "5e558df508306813acc7732d6f134186cee9807d6296d6d9de597530d2766115",
+  "tokenizer_001": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "tokenizer_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+ },
+ "failure_history": [
+  "unavailable Python interpreter registration; switched to existing Python 3.13",
+  "offline dependency resolution required setuptools; pinned binary, pip check clean",
+  "struct01 index invariant failed before first result, struct02 fixed one-byte child slice j-1:j, no change to scientific definitions",
+  "memory guard exit 3 before first real model forward; no resume scheduled",
+  "extended-layout NA projection corrected before publication"
+ ],
+ "language01": "e12c04b6cfd9c8bbe9a99e6181d0dea748f67d30b58b22acd0e427e1b6cb324d",
+ "resources": {
+  "download": 1690624780,
+  "peak": 484233216,
+  "cpu": 52.375,
+  "wall": 55.02706837654114,
+  "gpu_seconds": 0,
+  "fee": 0,
+  "bytes_before_pack": 2392613402
+ },
+ "structure_complete": true,
+ "model_loaded": false,
+ "primary": "unresolved",
+ "created": "2026-12-22T20:52:29+08:00",
+ "templates": "official config only, no prompt material",
+ "cache_scope": "development only"
+}
