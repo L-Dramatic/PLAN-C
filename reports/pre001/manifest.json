@@ -1,0 +1,231 @@
+{
+  "project": "PLAN-C",
+  "round": "pre001",
+  "result": "独立复算通过",
+  "start_sha": "5cd7c87b4ae5cb70f6f32357ffcf822530df596d",
+  "design_snapshot_delta": 0,
+  "ref": "refs/heads/main",
+  "repository_id": 1506269539,
+  "scope": "offline static predictions only; authorized redacted release",
+  "task_bytes": 18969,
+  "task_sha256": "7fc98a5f6095fb2cb5a9ce1b9e74185ed15fc34acec9078c54ffdba6ce4b50a6",
+  "protocol_sha256": "581abd3eaa96e695afc6795ae940a321ce48cc52caf18391e4cb6d1b426e9f63",
+  "upstream_commit": "d7563c82513ef1643ba522d3a0ab7970749218cc",
+  "license_observed": "Apache-2.0",
+  "sources": [
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/ChangYeongJeong1103/tool-calling-post-training/d7563c82513ef1643ba522d3a0ab7970749218cc/LICENSE",
+      "bytes": 11346,
+      "blob_sha1": "98eacc637fe3794ad2fafceac4257cf396dd9e25",
+      "sha256": "24838dac6d2ffcba6c0622d2aaa6c6806d55ddca0c9786eb2ffc265bf7167fa7",
+      "time": "2026-12-22T09:05:02+08:00"
+    },
+    {
+      "path": "results/System_B/ablation_metrics.json",
+      "url": "https://raw.githubusercontent.com/ChangYeongJeong1103/tool-calling-post-training/d7563c82513ef1643ba522d3a0ab7970749218cc/results/System_B/ablation_metrics.json",
+      "bytes": 7529,
+      "blob_sha1": "a684e43b7f8fd033a1d345cda712b0c02d3e8f7a",
+      "sha256": "183999ae451a0ba8982c50ef947c8b58bef452869ec6b272dc8e568d93546a2d",
+      "time": "2026-12-22T09:05:13+08:00"
+    },
+    {
+      "path": "results/System_C/run_metrics.json",
+      "url": "https://raw.githubusercontent.com/ChangYeongJeong1103/tool-calling-post-training/d7563c82513ef1643ba522d3a0ab7970749218cc/results/System_C/run_metrics.json",
+      "bytes": 18192,
+      "blob_sha1": "c48a519b16a95b85cf0a99de135d241d84fc489b",
+      "sha256": "4107cb6b52a2d7a18073da52ee8949dbe783e17bb570ff5f5d34396389be333b",
+      "time": "2026-12-22T09:05:16+08:00"
+    },
+    {
+      "path": "data/schema.json",
+      "url": "https://raw.githubusercontent.com/ChangYeongJeong1103/tool-calling-post-training/d7563c82513ef1643ba522d3a0ab7970749218cc/data/schema.json",
+      "bytes": 10010,
+      "blob_sha1": "de1ea3ab758be9e9f61bf8dd78192f90fdf8ac38",
+      "sha256": "05ceb9ce265ebc851d28bf8a346a4f906f5cd9e2f133606c7dca9c2f4d37e037",
+      "time": "2026-12-22T09:05:17+08:00"
+    },
+    {
+      "path": "results/System_B/tool_call_output_schema.json",
+      "url": "https://raw.githubusercontent.com/ChangYeongJeong1103/tool-calling-post-training/d7563c82513ef1643ba522d3a0ab7970749218cc/results/System_B/tool_call_output_schema.json",
+      "bytes": 10284,
+      "blob_sha1": "3d0767eba6e1c22857182eec00b30f81c51cf1f7",
+      "sha256": "9acaa30d9606c1be8b53cb1762076ee3289ded00ee9b257188c1124e3104e970",
+      "time": "2026-12-22T09:05:19+08:00"
+    },
+    {
+      "path": "results/System_C/tool_call_output_schema.json",
+      "url": "https://raw.githubusercontent.com/ChangYeongJeong1103/tool-calling-post-training/d7563c82513ef1643ba522d3a0ab7970749218cc/results/System_C/tool_call_output_schema.json",
+      "bytes": 10284,
+      "blob_sha1": "3d0767eba6e1c22857182eec00b30f81c51cf1f7",
+      "sha256": "9acaa30d9606c1be8b53cb1762076ee3289ded00ee9b257188c1124e3104e970",
+      "time": "2026-12-22T09:05:21+08:00"
+    },
+    {
+      "path": "notebooks/tool_calling_B.ipynb",
+      "url": "https://raw.githubusercontent.com/ChangYeongJeong1103/tool-calling-post-training/d7563c82513ef1643ba522d3a0ab7970749218cc/notebooks/tool_calling_B.ipynb",
+      "bytes": 146773,
+      "blob_sha1": "de290be6d1dcdc3af0bef88e0f4c3763e7ff2739",
+      "sha256": "9d775766efdc9887c77cb612d831f12a948a604c9ffa70a1b05844ed84efa891",
+      "time": "2026-12-22T09:05:23+08:00"
+    },
+    {
+      "path": "notebooks/tool_calling_C.ipynb",
+      "url": "https://raw.githubusercontent.com/ChangYeongJeong1103/tool-calling-post-training/d7563c82513ef1643ba522d3a0ab7970749218cc/notebooks/tool_calling_C.ipynb",
+      "bytes": 147755,
+      "blob_sha1": "ffab52449ff02c9fce6073dbdfe0cc0bafe5f3fe",
+      "sha256": "f6ea45e2cc40c2768f09424471ff049f5e1281ced2bb42b56b40658754a297f4",
+      "time": "2026-12-22T09:05:25+08:00"
+    },
+    {
+      "path": "results/System_B/ablation_predictions.jsonl",
+      "url": "https://raw.githubusercontent.com/ChangYeongJeong1103/tool-calling-post-training/d7563c82513ef1643ba522d3a0ab7970749218cc/results/System_B/ablation_predictions.jsonl",
+      "bytes": 1415747,
+      "blob_sha1": "4503d66f027dfb4f1977a7742a201d80006fe11f",
+      "sha256": "ae287d08d4050970c225429435a214c8bb6c762cadd8a5d5a183132268998387",
+      "time": "2026-12-22T09:11:26+08:00"
+    },
+    {
+      "path": "results/System_C/abc_predictions.jsonl",
+      "url": "https://raw.githubusercontent.com/ChangYeongJeong1103/tool-calling-post-training/d7563c82513ef1643ba522d3a0ab7970749218cc/results/System_C/abc_predictions.jsonl",
+      "bytes": 2160741,
+      "blob_sha1": "ff1bebafcc1d9aa9f85a663805ac2fd1309a3af9",
+      "sha256": "e1ab218a57d72bf715c4237648ff09ad4d54edf645e96c514aff6edb7ecc4bd6",
+      "time": "2026-12-22T09:11:28+08:00"
+    }
+  ],
+  "all_bytes_blob_and_sha256_verified": true,
+  "environment": {
+    "os": "Windows",
+    "python": "3.14.0",
+    "isolation": "-I -S -B, local deps only",
+    "dependencies": {
+      "attrs": "26.1.0",
+      "dnspython": "2.9.2",
+      "email-validator": "2.3.0",
+      "idna": "3.22",
+      "jsonschema": "4.26.0",
+      "jsonschema-specifications": "2025.9.1",
+      "referencing": "0.37.0",
+      "rfc3339-validator": "0.1.4",
+      "rpds-py": "2026.9.1",
+      "six": "1.17.0",
+      "sqlglot": "25.20.2"
+    },
+    "format_probes": [
+      "email",
+      "date-time"
+    ],
+    "wheel_lock": "tools/pre001/requirements.txt",
+    "note": "Pip noted an unrelated global package conflict. Scorer used only checked isolated versions."
+  },
+  "timeline": {
+    "bjt_start": "2026-12-22T09:03:57+08:00",
+    "prelock": "2026-12-22T09:11:11+08:00",
+    "predictions_after_lock": true,
+    "full_run": {
+      "peak_ws_bytes": 62898176.0,
+      "cpu_sample_seconds": 2.078125,
+      "end": "2026-12-22T09:11:31.1499873+08:00",
+      "start": "2026-12-22T09:11:28.6436352+08:00",
+      "duration": 2.5063521,
+      "exit": 0
+    },
+    "receipt_prepared": "2026-12-22T09:16:27+08:00"
+  },
+  "resources": {
+    "cpu_affinity_cores": 2,
+    "ram_limit_bytes": 4294967296,
+    "peak_note": "sampled process peak working set, not cumulative machine usage",
+    "input_bytes": 3938661,
+    "wheel_bytes": 1318745,
+    "private_bytes_before_receipt": 11763368,
+    "network_scope": "payload bytes, excludes transport and package index overhead; pip cache disabled",
+    "model_calls": 0,
+    "gpu_seconds": 0,
+    "cost": 0
+  },
+  "measurement": {
+    "pairs": 840,
+    "included_rows": 1680,
+    "excluded": 420,
+    "primary": 522,
+    "weighted": 924,
+    "three_layer": 204,
+    "posthoc_review": 39,
+    "seed": null,
+    "randomization": false,
+    "additional_training": false,
+    "unmeasured": [
+      "grammar acceptance",
+      "model generation",
+      "live latency",
+      "online tools",
+      "bootstrap resampling",
+      "causal mechanism"
+    ]
+  },
+  "attempts": [
+    {
+      "step": "synthetic",
+      "attempt": 1,
+      "result": "12 passed"
+    },
+    {
+      "step": "full CPU audit and independent cross-check",
+      "attempt": 1,
+      "result": "passed"
+    },
+    {
+      "step": "post hoc display",
+      "attempt": 1,
+      "result": "wrong tool summary column: batch"
+    },
+    {
+      "step": "post hoc display",
+      "attempt": 2,
+      "result": "correct composite group column; no recomputation"
+    },
+    {
+      "step": "review",
+      "attempt": 1,
+      "result": "39 inspected"
+    },
+    {
+      "step": "export",
+      "attempt": 1,
+      "result": "isolated import of cross failed; no output to check"
+    },
+    {
+      "step": "export",
+      "attempt": 2,
+      "result": "insert script directory only in release.py; 924 checks matched"
+    },
+    {
+      "step": "public weighted verification",
+      "attempt": 1,
+      "result": "924 matched after export"
+    }
+  ],
+  "score_changes_after_freeze": 0,
+  "helpers_after_lock": {
+    "review.py": "907f63ac86222409a4637a4ad3de27f644208339386f4a2f136d7a57fc7bacd5",
+    "release.py": "b6017f9b34ad81e02b284fcda1923b649c6c2fe1e78daeb63d284513ef50a17e"
+  },
+  "commands": [
+    "python -I -S -B -X utf8 tools/pre001/test_rules.py <private> -v",
+    "python -I -S -B -X utf8 tools/pre001/audit.py <private> attempt-01 <private>/protocol.json",
+    "python -I -S -B -X utf8 tools/pre001/review.py <private>/attempt-01",
+    "python -I -S -B -X utf8 tools/pre001/release.py <private>/attempt-01 reports/pre001",
+    "python -I -S -B -X utf8 tools/pre001/cross.py reports/pre001"
+  ],
+  "artifacts": {
+    "checks.json": "9ea1b59c7bb33d8d7b20bba1bb66853d3c316bf6f4e210db7cfc507fff823b41",
+    "pair_counts.csv": "5fbfbe9e5f7877ee0f4f2c0914ea307b6fb008e372e0508f41bf73e25c098ec8",
+    "protocol.json": "581abd3eaa96e695afc6795ae940a321ce48cc52caf18391e4cb6d1b426e9f63",
+    "REPORT.md": "d2d324c7b4f925649b7cfaf45a5341b8092aff97079d00ac92eb676e3b6c2478",
+    "summary.csv": "0577a84437232efb16559c52accc3b543fd9521459b7942ce60223dc564acc2d",
+    "TASK.md": "f9bffd056b9004dca39e5dc9435137c62f33d8790d1f390efceac4df50613ce4",
+    "three_layers.json": "089d29bbead698cafd285e3a2e66daf53bd0d28382b3505af897a658a8654130"
+  }
+}

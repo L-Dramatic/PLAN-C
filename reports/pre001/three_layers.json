@@ -1,0 +1,1826 @@
+[
+  {
+    "group": "old_id",
+    "arm": "A",
+    "metric": "n",
+    "author": 210,
+    "archive": 210,
+    "independent": 210
+  },
+  {
+    "group": "old_id",
+    "arm": "A",
+    "metric": "correct_tool_rows",
+    "author": 210,
+    "archive": 210,
+    "independent": 210
+  },
+  {
+    "group": "old_id",
+    "arm": "A",
+    "metric": "unknown_argument_key_rows",
+    "author": 0,
+    "archive": 0,
+    "independent": 0
+  },
+  {
+    "group": "old_id",
+    "arm": "A",
+    "metric": "raw_json_only",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "old_id",
+    "arm": "A",
+    "metric": "parses",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "old_id",
+    "arm": "A",
+    "metric": "schema_valid",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "old_id",
+    "arm": "A",
+    "metric": "tool_name_correct",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "old_id",
+    "arm": "A",
+    "metric": "required_args_correct",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "old_id",
+    "arm": "A",
+    "metric": "optional_args_correct",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "old_id",
+    "arm": "A",
+    "metric": "no_unstated_extra_argument",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "old_id",
+    "arm": "A",
+    "metric": "strict_success",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "old_id",
+    "arm": "A",
+    "metric": "strict_success_exact",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "old_id",
+    "arm": "A",
+    "metric": "strict_success_lenient",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "old_id",
+    "arm": "A",
+    "metric": "optional_hallucination_rate_correct_tool",
+    "author": 0.0,
+    "archive": 0.0,
+    "independent": 0.0
+  },
+  {
+    "group": "old_id",
+    "arm": "A",
+    "metric": "unstated_extra_argument_rate_correct_tool",
+    "author": 0.0,
+    "archive": 0.0,
+    "independent": 0.0
+  },
+  {
+    "group": "old_id",
+    "arm": "A",
+    "metric": "root_outcomes",
+    "author": {
+      "success": 210
+    },
+    "archive": {
+      "success": 210
+    },
+    "independent": {
+      "success": 210
+    }
+  },
+  {
+    "group": "old_id",
+    "arm": "A",
+    "metric": "primary_failure_categories",
+    "author": {},
+    "archive": {},
+    "independent": {}
+  },
+  {
+    "group": "old_id",
+    "arm": "A",
+    "metric": "truncated_rows",
+    "author": 0,
+    "archive": 0,
+    "independent": 0
+  },
+  {
+    "group": "old_id",
+    "arm": "B",
+    "metric": "n",
+    "author": 210,
+    "archive": 210,
+    "independent": 210
+  },
+  {
+    "group": "old_id",
+    "arm": "B",
+    "metric": "correct_tool_rows",
+    "author": 210,
+    "archive": 210,
+    "independent": 210
+  },
+  {
+    "group": "old_id",
+    "arm": "B",
+    "metric": "unknown_argument_key_rows",
+    "author": 0,
+    "archive": 0,
+    "independent": 0
+  },
+  {
+    "group": "old_id",
+    "arm": "B",
+    "metric": "raw_json_only",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "old_id",
+    "arm": "B",
+    "metric": "parses",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "old_id",
+    "arm": "B",
+    "metric": "schema_valid",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "old_id",
+    "arm": "B",
+    "metric": "tool_name_correct",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "old_id",
+    "arm": "B",
+    "metric": "required_args_correct",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "old_id",
+    "arm": "B",
+    "metric": "optional_args_correct",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "old_id",
+    "arm": "B",
+    "metric": "no_unstated_extra_argument",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "old_id",
+    "arm": "B",
+    "metric": "strict_success",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "old_id",
+    "arm": "B",
+    "metric": "strict_success_exact",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "old_id",
+    "arm": "B",
+    "metric": "strict_success_lenient",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "old_id",
+    "arm": "B",
+    "metric": "optional_hallucination_rate_correct_tool",
+    "author": 0.0,
+    "archive": 0.0,
+    "independent": 0.0
+  },
+  {
+    "group": "old_id",
+    "arm": "B",
+    "metric": "unstated_extra_argument_rate_correct_tool",
+    "author": 0.0,
+    "archive": 0.0,
+    "independent": 0.0
+  },
+  {
+    "group": "old_id",
+    "arm": "B",
+    "metric": "root_outcomes",
+    "author": {
+      "success": 210
+    },
+    "archive": {
+      "success": 210
+    },
+    "independent": {
+      "success": 210
+    }
+  },
+  {
+    "group": "old_id",
+    "arm": "B",
+    "metric": "primary_failure_categories",
+    "author": {},
+    "archive": {},
+    "independent": {}
+  },
+  {
+    "group": "old_id",
+    "arm": "B",
+    "metric": "truncated_rows",
+    "author": 0,
+    "archive": 0,
+    "independent": 0
+  },
+  {
+    "group": "old_id",
+    "arm": "AB",
+    "metric": "strict_delta",
+    "author": 0.0,
+    "archive": 0.0,
+    "independent": 0.0
+  },
+  {
+    "group": "old_id",
+    "arm": "AB",
+    "metric": "a_fail_b_success",
+    "author": 0,
+    "archive": 0,
+    "independent": 0
+  },
+  {
+    "group": "old_id",
+    "arm": "AB",
+    "metric": "a_success_b_fail",
+    "author": 0,
+    "archive": 0,
+    "independent": 0
+  },
+  {
+    "group": "old_id",
+    "arm": "AB",
+    "metric": "mcnemar_exact_p",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "old_id",
+    "arm": "AB",
+    "metric": "schema_valid_delta",
+    "author": 0.0,
+    "archive": 0.0,
+    "independent": 0.0
+  },
+  {
+    "group": "old_id",
+    "arm": "AB",
+    "metric": "schema_a_fail_b_success",
+    "author": 0,
+    "archive": 0,
+    "independent": 0
+  },
+  {
+    "group": "old_id",
+    "arm": "AB",
+    "metric": "schema_a_success_b_fail",
+    "author": 0,
+    "archive": 0,
+    "independent": 0
+  },
+  {
+    "group": "old_id",
+    "arm": "AB",
+    "metric": "schema_mcnemar_exact_p",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "old_id",
+    "arm": "AB",
+    "metric": "a_failure_recovery_rate",
+    "author": null,
+    "archive": null,
+    "independent": null
+  },
+  {
+    "group": "old_id",
+    "arm": "AB",
+    "metric": "structure_eligible_failures",
+    "author": 0,
+    "archive": 0,
+    "independent": 0
+  },
+  {
+    "group": "old_id",
+    "arm": "AB",
+    "metric": "structure_eligible_recovered",
+    "author": 0,
+    "archive": 0,
+    "independent": 0
+  },
+  {
+    "group": "old_id",
+    "arm": "AB",
+    "metric": "structure_eligible_recovery_rate",
+    "author": null,
+    "archive": null,
+    "independent": null
+  },
+  {
+    "group": "old_id",
+    "arm": "AB",
+    "metric": "a_success_regression_rate",
+    "author": 0.0,
+    "archive": 0.0,
+    "independent": 0.0
+  },
+  {
+    "group": "old_id",
+    "arm": "AB",
+    "metric": "output_changed_rows",
+    "author": 0,
+    "archive": 0,
+    "independent": 0
+  },
+  {
+    "group": "old_id",
+    "arm": "AB",
+    "metric": "output_changed_rate",
+    "author": 0.0,
+    "archive": 0.0,
+    "independent": 0.0
+  },
+  {
+    "group": "old_ood",
+    "arm": "A",
+    "metric": "n",
+    "author": 210,
+    "archive": 210,
+    "independent": 210
+  },
+  {
+    "group": "old_ood",
+    "arm": "A",
+    "metric": "correct_tool_rows",
+    "author": 189,
+    "archive": 189,
+    "independent": 189
+  },
+  {
+    "group": "old_ood",
+    "arm": "A",
+    "metric": "unknown_argument_key_rows",
+    "author": 23,
+    "archive": 23,
+    "independent": 23
+  },
+  {
+    "group": "old_ood",
+    "arm": "A",
+    "metric": "raw_json_only",
+    "author": 0.9952,
+    "archive": 0.9952,
+    "independent": 0.9952
+  },
+  {
+    "group": "old_ood",
+    "arm": "A",
+    "metric": "parses",
+    "author": 0.9952,
+    "archive": 0.9952,
+    "independent": 0.9952
+  },
+  {
+    "group": "old_ood",
+    "arm": "A",
+    "metric": "schema_valid",
+    "author": 0.8667,
+    "archive": 0.8667,
+    "independent": 0.8667
+  },
+  {
+    "group": "old_ood",
+    "arm": "A",
+    "metric": "tool_name_correct",
+    "author": 0.9,
+    "archive": 0.9,
+    "independent": 0.9
+  },
+  {
+    "group": "old_ood",
+    "arm": "A",
+    "metric": "required_args_correct",
+    "author": 0.8762,
+    "archive": 0.8762,
+    "independent": 0.8762
+  },
+  {
+    "group": "old_ood",
+    "arm": "A",
+    "metric": "optional_args_correct",
+    "author": 0.8905,
+    "archive": 0.8905,
+    "independent": 0.8905
+  },
+  {
+    "group": "old_ood",
+    "arm": "A",
+    "metric": "no_unstated_extra_argument",
+    "author": 0.7952,
+    "archive": 0.7952,
+    "independent": 0.7952
+  },
+  {
+    "group": "old_ood",
+    "arm": "A",
+    "metric": "strict_success",
+    "author": 0.781,
+    "archive": 0.781,
+    "independent": 0.781
+  },
+  {
+    "group": "old_ood",
+    "arm": "A",
+    "metric": "strict_success_exact",
+    "author": 0.781,
+    "archive": 0.781,
+    "independent": 0.781
+  },
+  {
+    "group": "old_ood",
+    "arm": "A",
+    "metric": "strict_success_lenient",
+    "author": 0.8333,
+    "archive": 0.8333,
+    "independent": 0.8333
+  },
+  {
+    "group": "old_ood",
+    "arm": "A",
+    "metric": "optional_hallucination_rate_correct_tool",
+    "author": 0.0794,
+    "archive": 0.0794,
+    "independent": 0.0794
+  },
+  {
+    "group": "old_ood",
+    "arm": "A",
+    "metric": "unstated_extra_argument_rate_correct_tool",
+    "author": 0.1164,
+    "archive": 0.1164,
+    "independent": 0.1164
+  },
+  {
+    "group": "old_ood",
+    "arm": "A",
+    "metric": "root_outcomes",
+    "author": {
+      "hallucinated_allowed_optional": 11,
+      "success": 164,
+      "correct_tool_schema_invalid": 12,
+      "wrong_tool": 20,
+      "wrong_required_arg": 1,
+      "wrong_optional_arg": 1,
+      "parse_fail": 1
+    },
+    "archive": {
+      "hallucinated_allowed_optional": 11,
+      "success": 164,
+      "correct_tool_schema_invalid": 12,
+      "wrong_tool": 20,
+      "wrong_required_arg": 1,
+      "wrong_optional_arg": 1,
+      "parse_fail": 1
+    },
+    "independent": {
+      "hallucinated_allowed_optional": 11,
+      "success": 164,
+      "correct_tool_schema_invalid": 12,
+      "wrong_tool": 20,
+      "wrong_required_arg": 1,
+      "wrong_optional_arg": 1,
+      "parse_fail": 1
+    }
+  },
+  {
+    "group": "old_ood",
+    "arm": "A",
+    "metric": "primary_failure_categories",
+    "author": {
+      "hallucinated_optional": 11,
+      "schema_invalid": 27,
+      "missing_or_wrong_required_arg": 1,
+      "wrong_optional_arg": 1,
+      "wrong_tool": 5,
+      "parse_fail": 1
+    },
+    "archive": {
+      "hallucinated_optional": 11,
+      "schema_invalid": 27,
+      "missing_or_wrong_required_arg": 1,
+      "wrong_optional_arg": 1,
+      "wrong_tool": 5,
+      "parse_fail": 1
+    },
+    "independent": {
+      "hallucinated_optional": 11,
+      "schema_invalid": 27,
+      "missing_or_wrong_required_arg": 1,
+      "wrong_optional_arg": 1,
+      "wrong_tool": 5,
+      "parse_fail": 1
+    }
+  },
+  {
+    "group": "old_ood",
+    "arm": "A",
+    "metric": "truncated_rows",
+    "author": 0,
+    "archive": 0,
+    "independent": 0
+  },
+  {
+    "group": "old_ood",
+    "arm": "B",
+    "metric": "n",
+    "author": 210,
+    "archive": 210,
+    "independent": 210
+  },
+  {
+    "group": "old_ood",
+    "arm": "B",
+    "metric": "correct_tool_rows",
+    "author": 195,
+    "archive": 195,
+    "independent": 195
+  },
+  {
+    "group": "old_ood",
+    "arm": "B",
+    "metric": "unknown_argument_key_rows",
+    "author": 0,
+    "archive": 0,
+    "independent": 0
+  },
+  {
+    "group": "old_ood",
+    "arm": "B",
+    "metric": "raw_json_only",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "old_ood",
+    "arm": "B",
+    "metric": "parses",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "old_ood",
+    "arm": "B",
+    "metric": "schema_valid",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "old_ood",
+    "arm": "B",
+    "metric": "tool_name_correct",
+    "author": 0.9286,
+    "archive": 0.9286,
+    "independent": 0.9286
+  },
+  {
+    "group": "old_ood",
+    "arm": "B",
+    "metric": "required_args_correct",
+    "author": 0.919,
+    "archive": 0.919,
+    "independent": 0.919
+  },
+  {
+    "group": "old_ood",
+    "arm": "B",
+    "metric": "optional_args_correct",
+    "author": 0.919,
+    "archive": 0.919,
+    "independent": 0.919
+  },
+  {
+    "group": "old_ood",
+    "arm": "B",
+    "metric": "no_unstated_extra_argument",
+    "author": 0.8333,
+    "archive": 0.8333,
+    "independent": 0.8333
+  },
+  {
+    "group": "old_ood",
+    "arm": "B",
+    "metric": "strict_success",
+    "author": 0.8143,
+    "archive": 0.8143,
+    "independent": 0.8143
+  },
+  {
+    "group": "old_ood",
+    "arm": "B",
+    "metric": "strict_success_exact",
+    "author": 0.8143,
+    "archive": 0.8143,
+    "independent": 0.8143
+  },
+  {
+    "group": "old_ood",
+    "arm": "B",
+    "metric": "strict_success_lenient",
+    "author": 0.9095,
+    "archive": 0.9095,
+    "independent": 0.9095
+  },
+  {
+    "group": "old_ood",
+    "arm": "B",
+    "metric": "optional_hallucination_rate_correct_tool",
+    "author": 0.1026,
+    "archive": 0.1026,
+    "independent": 0.1026
+  },
+  {
+    "group": "old_ood",
+    "arm": "B",
+    "metric": "unstated_extra_argument_rate_correct_tool",
+    "author": 0.1026,
+    "archive": 0.1026,
+    "independent": 0.1026
+  },
+  {
+    "group": "old_ood",
+    "arm": "B",
+    "metric": "root_outcomes",
+    "author": {
+      "hallucinated_allowed_optional": 20,
+      "success": 171,
+      "wrong_required_arg": 2,
+      "wrong_optional_arg": 2,
+      "wrong_tool": 15
+    },
+    "archive": {
+      "hallucinated_allowed_optional": 20,
+      "success": 171,
+      "wrong_required_arg": 2,
+      "wrong_optional_arg": 2,
+      "wrong_tool": 15
+    },
+    "independent": {
+      "hallucinated_allowed_optional": 20,
+      "success": 171,
+      "wrong_required_arg": 2,
+      "wrong_optional_arg": 2,
+      "wrong_tool": 15
+    }
+  },
+  {
+    "group": "old_ood",
+    "arm": "B",
+    "metric": "primary_failure_categories",
+    "author": {
+      "hallucinated_optional": 20,
+      "missing_or_wrong_required_arg": 2,
+      "wrong_optional_arg": 2,
+      "wrong_tool": 15
+    },
+    "archive": {
+      "hallucinated_optional": 20,
+      "missing_or_wrong_required_arg": 2,
+      "wrong_optional_arg": 2,
+      "wrong_tool": 15
+    },
+    "independent": {
+      "hallucinated_optional": 20,
+      "missing_or_wrong_required_arg": 2,
+      "wrong_optional_arg": 2,
+      "wrong_tool": 15
+    }
+  },
+  {
+    "group": "old_ood",
+    "arm": "B",
+    "metric": "truncated_rows",
+    "author": 0,
+    "archive": 0,
+    "independent": 0
+  },
+  {
+    "group": "old_ood",
+    "arm": "AB",
+    "metric": "strict_delta",
+    "author": 0.0333,
+    "archive": 0.0333,
+    "independent": 0.0333
+  },
+  {
+    "group": "old_ood",
+    "arm": "AB",
+    "metric": "a_fail_b_success",
+    "author": 8,
+    "archive": 8,
+    "independent": 8
+  },
+  {
+    "group": "old_ood",
+    "arm": "AB",
+    "metric": "a_success_b_fail",
+    "author": 1,
+    "archive": 1,
+    "independent": 1
+  },
+  {
+    "group": "old_ood",
+    "arm": "AB",
+    "metric": "mcnemar_exact_p",
+    "author": 0.039062,
+    "archive": 0.039062,
+    "independent": 0.039062
+  },
+  {
+    "group": "old_ood",
+    "arm": "AB",
+    "metric": "schema_valid_delta",
+    "author": 0.1333,
+    "archive": 0.1333,
+    "independent": 0.1333
+  },
+  {
+    "group": "old_ood",
+    "arm": "AB",
+    "metric": "schema_a_fail_b_success",
+    "author": 28,
+    "archive": 28,
+    "independent": 28
+  },
+  {
+    "group": "old_ood",
+    "arm": "AB",
+    "metric": "schema_a_success_b_fail",
+    "author": 0,
+    "archive": 0,
+    "independent": 0
+  },
+  {
+    "group": "old_ood",
+    "arm": "AB",
+    "metric": "schema_mcnemar_exact_p",
+    "author": 0.0,
+    "archive": 0.0,
+    "independent": 0.0
+  },
+  {
+    "group": "old_ood",
+    "arm": "AB",
+    "metric": "a_failure_recovery_rate",
+    "author": 0.1739,
+    "archive": 0.1739,
+    "independent": 0.1739
+  },
+  {
+    "group": "old_ood",
+    "arm": "AB",
+    "metric": "structure_eligible_failures",
+    "author": 13,
+    "archive": 13,
+    "independent": 13
+  },
+  {
+    "group": "old_ood",
+    "arm": "AB",
+    "metric": "structure_eligible_recovered",
+    "author": 2,
+    "archive": 2,
+    "independent": 2
+  },
+  {
+    "group": "old_ood",
+    "arm": "AB",
+    "metric": "structure_eligible_recovery_rate",
+    "author": 0.1538,
+    "archive": 0.1538,
+    "independent": 0.1538
+  },
+  {
+    "group": "old_ood",
+    "arm": "AB",
+    "metric": "a_success_regression_rate",
+    "author": 0.0061,
+    "archive": 0.0061,
+    "independent": 0.0061
+  },
+  {
+    "group": "old_ood",
+    "arm": "AB",
+    "metric": "output_changed_rows",
+    "author": 30,
+    "archive": 30,
+    "independent": 30
+  },
+  {
+    "group": "old_ood",
+    "arm": "AB",
+    "metric": "output_changed_rate",
+    "author": 0.1429,
+    "archive": 0.1429,
+    "independent": 0.1429
+  },
+  {
+    "group": "fresh_id",
+    "arm": "A",
+    "metric": "n",
+    "author": 210,
+    "archive": 210,
+    "independent": 210
+  },
+  {
+    "group": "fresh_id",
+    "arm": "A",
+    "metric": "correct_tool_rows",
+    "author": 210,
+    "archive": 210,
+    "independent": 210
+  },
+  {
+    "group": "fresh_id",
+    "arm": "A",
+    "metric": "unknown_argument_key_rows",
+    "author": 0,
+    "archive": 0,
+    "independent": 0
+  },
+  {
+    "group": "fresh_id",
+    "arm": "A",
+    "metric": "raw_json_only",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "fresh_id",
+    "arm": "A",
+    "metric": "parses",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "fresh_id",
+    "arm": "A",
+    "metric": "schema_valid",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "fresh_id",
+    "arm": "A",
+    "metric": "tool_name_correct",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "fresh_id",
+    "arm": "A",
+    "metric": "required_args_correct",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "fresh_id",
+    "arm": "A",
+    "metric": "optional_args_correct",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "fresh_id",
+    "arm": "A",
+    "metric": "no_unstated_extra_argument",
+    "author": 0.9857,
+    "archive": 0.9857,
+    "independent": 0.9857
+  },
+  {
+    "group": "fresh_id",
+    "arm": "A",
+    "metric": "strict_success",
+    "author": 0.9857,
+    "archive": 0.9857,
+    "independent": 0.9857
+  },
+  {
+    "group": "fresh_id",
+    "arm": "A",
+    "metric": "strict_success_exact",
+    "author": 0.9857,
+    "archive": 0.9857,
+    "independent": 0.9857
+  },
+  {
+    "group": "fresh_id",
+    "arm": "A",
+    "metric": "strict_success_lenient",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "fresh_id",
+    "arm": "A",
+    "metric": "optional_hallucination_rate_correct_tool",
+    "author": 0.0143,
+    "archive": 0.0143,
+    "independent": 0.0143
+  },
+  {
+    "group": "fresh_id",
+    "arm": "A",
+    "metric": "unstated_extra_argument_rate_correct_tool",
+    "author": 0.0143,
+    "archive": 0.0143,
+    "independent": 0.0143
+  },
+  {
+    "group": "fresh_id",
+    "arm": "A",
+    "metric": "root_outcomes",
+    "author": {
+      "success": 207,
+      "hallucinated_allowed_optional": 3
+    },
+    "archive": {
+      "success": 207,
+      "hallucinated_allowed_optional": 3
+    },
+    "independent": {
+      "success": 207,
+      "hallucinated_allowed_optional": 3
+    }
+  },
+  {
+    "group": "fresh_id",
+    "arm": "A",
+    "metric": "primary_failure_categories",
+    "author": {
+      "hallucinated_optional": 3
+    },
+    "archive": {
+      "hallucinated_optional": 3
+    },
+    "independent": {
+      "hallucinated_optional": 3
+    }
+  },
+  {
+    "group": "fresh_id",
+    "arm": "A",
+    "metric": "truncated_rows",
+    "author": 0,
+    "archive": 0,
+    "independent": 0
+  },
+  {
+    "group": "fresh_id",
+    "arm": "B",
+    "metric": "n",
+    "author": 210,
+    "archive": 210,
+    "independent": 210
+  },
+  {
+    "group": "fresh_id",
+    "arm": "B",
+    "metric": "correct_tool_rows",
+    "author": 210,
+    "archive": 210,
+    "independent": 210
+  },
+  {
+    "group": "fresh_id",
+    "arm": "B",
+    "metric": "unknown_argument_key_rows",
+    "author": 0,
+    "archive": 0,
+    "independent": 0
+  },
+  {
+    "group": "fresh_id",
+    "arm": "B",
+    "metric": "raw_json_only",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "fresh_id",
+    "arm": "B",
+    "metric": "parses",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "fresh_id",
+    "arm": "B",
+    "metric": "schema_valid",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "fresh_id",
+    "arm": "B",
+    "metric": "tool_name_correct",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "fresh_id",
+    "arm": "B",
+    "metric": "required_args_correct",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "fresh_id",
+    "arm": "B",
+    "metric": "optional_args_correct",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "fresh_id",
+    "arm": "B",
+    "metric": "no_unstated_extra_argument",
+    "author": 0.9857,
+    "archive": 0.9857,
+    "independent": 0.9857
+  },
+  {
+    "group": "fresh_id",
+    "arm": "B",
+    "metric": "strict_success",
+    "author": 0.9857,
+    "archive": 0.9857,
+    "independent": 0.9857
+  },
+  {
+    "group": "fresh_id",
+    "arm": "B",
+    "metric": "strict_success_exact",
+    "author": 0.9857,
+    "archive": 0.9857,
+    "independent": 0.9857
+  },
+  {
+    "group": "fresh_id",
+    "arm": "B",
+    "metric": "strict_success_lenient",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "fresh_id",
+    "arm": "B",
+    "metric": "optional_hallucination_rate_correct_tool",
+    "author": 0.0143,
+    "archive": 0.0143,
+    "independent": 0.0143
+  },
+  {
+    "group": "fresh_id",
+    "arm": "B",
+    "metric": "unstated_extra_argument_rate_correct_tool",
+    "author": 0.0143,
+    "archive": 0.0143,
+    "independent": 0.0143
+  },
+  {
+    "group": "fresh_id",
+    "arm": "B",
+    "metric": "root_outcomes",
+    "author": {
+      "success": 207,
+      "hallucinated_allowed_optional": 3
+    },
+    "archive": {
+      "success": 207,
+      "hallucinated_allowed_optional": 3
+    },
+    "independent": {
+      "success": 207,
+      "hallucinated_allowed_optional": 3
+    }
+  },
+  {
+    "group": "fresh_id",
+    "arm": "B",
+    "metric": "primary_failure_categories",
+    "author": {
+      "hallucinated_optional": 3
+    },
+    "archive": {
+      "hallucinated_optional": 3
+    },
+    "independent": {
+      "hallucinated_optional": 3
+    }
+  },
+  {
+    "group": "fresh_id",
+    "arm": "B",
+    "metric": "truncated_rows",
+    "author": 0,
+    "archive": 0,
+    "independent": 0
+  },
+  {
+    "group": "fresh_id",
+    "arm": "AB",
+    "metric": "strict_delta",
+    "author": 0.0,
+    "archive": 0.0,
+    "independent": 0.0
+  },
+  {
+    "group": "fresh_id",
+    "arm": "AB",
+    "metric": "a_fail_b_success",
+    "author": 0,
+    "archive": 0,
+    "independent": 0
+  },
+  {
+    "group": "fresh_id",
+    "arm": "AB",
+    "metric": "a_success_b_fail",
+    "author": 0,
+    "archive": 0,
+    "independent": 0
+  },
+  {
+    "group": "fresh_id",
+    "arm": "AB",
+    "metric": "mcnemar_exact_p",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "fresh_id",
+    "arm": "AB",
+    "metric": "schema_valid_delta",
+    "author": 0.0,
+    "archive": 0.0,
+    "independent": 0.0
+  },
+  {
+    "group": "fresh_id",
+    "arm": "AB",
+    "metric": "schema_a_fail_b_success",
+    "author": 0,
+    "archive": 0,
+    "independent": 0
+  },
+  {
+    "group": "fresh_id",
+    "arm": "AB",
+    "metric": "schema_a_success_b_fail",
+    "author": 0,
+    "archive": 0,
+    "independent": 0
+  },
+  {
+    "group": "fresh_id",
+    "arm": "AB",
+    "metric": "schema_mcnemar_exact_p",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "fresh_id",
+    "arm": "AB",
+    "metric": "a_failure_recovery_rate",
+    "author": 0.0,
+    "archive": 0.0,
+    "independent": 0.0
+  },
+  {
+    "group": "fresh_id",
+    "arm": "AB",
+    "metric": "structure_eligible_failures",
+    "author": 0,
+    "archive": 0,
+    "independent": 0
+  },
+  {
+    "group": "fresh_id",
+    "arm": "AB",
+    "metric": "structure_eligible_recovered",
+    "author": 0,
+    "archive": 0,
+    "independent": 0
+  },
+  {
+    "group": "fresh_id",
+    "arm": "AB",
+    "metric": "structure_eligible_recovery_rate",
+    "author": null,
+    "archive": null,
+    "independent": null
+  },
+  {
+    "group": "fresh_id",
+    "arm": "AB",
+    "metric": "a_success_regression_rate",
+    "author": 0.0,
+    "archive": 0.0,
+    "independent": 0.0
+  },
+  {
+    "group": "fresh_id",
+    "arm": "AB",
+    "metric": "output_changed_rows",
+    "author": 0,
+    "archive": 0,
+    "independent": 0
+  },
+  {
+    "group": "fresh_id",
+    "arm": "AB",
+    "metric": "output_changed_rate",
+    "author": 0.0,
+    "archive": 0.0,
+    "independent": 0.0
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "A",
+    "metric": "n",
+    "author": 210,
+    "archive": 210,
+    "independent": 210
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "A",
+    "metric": "correct_tool_rows",
+    "author": 207,
+    "archive": 207,
+    "independent": 207
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "A",
+    "metric": "unknown_argument_key_rows",
+    "author": 2,
+    "archive": 2,
+    "independent": 2
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "A",
+    "metric": "raw_json_only",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "A",
+    "metric": "parses",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "A",
+    "metric": "schema_valid",
+    "author": 0.9571,
+    "archive": 0.9571,
+    "independent": 0.9571
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "A",
+    "metric": "tool_name_correct",
+    "author": 0.9857,
+    "archive": 0.9857,
+    "independent": 0.9857
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "A",
+    "metric": "required_args_correct",
+    "author": 0.9714,
+    "archive": 0.9714,
+    "independent": 0.9714
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "A",
+    "metric": "optional_args_correct",
+    "author": 0.9762,
+    "archive": 0.9762,
+    "independent": 0.9762
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "A",
+    "metric": "no_unstated_extra_argument",
+    "author": 0.9381,
+    "archive": 0.9381,
+    "independent": 0.9381
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "A",
+    "metric": "strict_success",
+    "author": 0.9238,
+    "archive": 0.9238,
+    "independent": 0.9238
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "A",
+    "metric": "strict_success_exact",
+    "author": 0.9238,
+    "archive": 0.9238,
+    "independent": 0.9238
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "A",
+    "metric": "strict_success_lenient",
+    "author": 0.9333,
+    "archive": 0.9333,
+    "independent": 0.9333
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "A",
+    "metric": "optional_hallucination_rate_correct_tool",
+    "author": 0.0483,
+    "archive": 0.0483,
+    "independent": 0.0483
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "A",
+    "metric": "unstated_extra_argument_rate_correct_tool",
+    "author": 0.0483,
+    "archive": 0.0483,
+    "independent": 0.0483
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "A",
+    "metric": "root_outcomes",
+    "author": {
+      "success": 194,
+      "wrong_required_arg": 3,
+      "wrong_tool": 3,
+      "wrong_optional_arg": 1,
+      "hallucinated_allowed_optional": 2,
+      "correct_tool_schema_invalid": 7
+    },
+    "archive": {
+      "success": 194,
+      "wrong_required_arg": 3,
+      "wrong_tool": 3,
+      "wrong_optional_arg": 1,
+      "hallucinated_allowed_optional": 2,
+      "correct_tool_schema_invalid": 7
+    },
+    "independent": {
+      "success": 194,
+      "wrong_required_arg": 3,
+      "wrong_tool": 3,
+      "wrong_optional_arg": 1,
+      "hallucinated_allowed_optional": 2,
+      "correct_tool_schema_invalid": 7
+    }
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "A",
+    "metric": "primary_failure_categories",
+    "author": {
+      "missing_or_wrong_required_arg": 3,
+      "wrong_tool": 1,
+      "wrong_optional_arg": 1,
+      "hallucinated_optional": 2,
+      "schema_invalid": 9
+    },
+    "archive": {
+      "missing_or_wrong_required_arg": 3,
+      "wrong_tool": 1,
+      "wrong_optional_arg": 1,
+      "hallucinated_optional": 2,
+      "schema_invalid": 9
+    },
+    "independent": {
+      "missing_or_wrong_required_arg": 3,
+      "wrong_tool": 1,
+      "wrong_optional_arg": 1,
+      "hallucinated_optional": 2,
+      "schema_invalid": 9
+    }
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "A",
+    "metric": "truncated_rows",
+    "author": 0,
+    "archive": 0,
+    "independent": 0
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "B",
+    "metric": "n",
+    "author": 210,
+    "archive": 210,
+    "independent": 210
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "B",
+    "metric": "correct_tool_rows",
+    "author": 209,
+    "archive": 209,
+    "independent": 209
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "B",
+    "metric": "unknown_argument_key_rows",
+    "author": 0,
+    "archive": 0,
+    "independent": 0
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "B",
+    "metric": "raw_json_only",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "B",
+    "metric": "parses",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "B",
+    "metric": "schema_valid",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "B",
+    "metric": "tool_name_correct",
+    "author": 0.9952,
+    "archive": 0.9952,
+    "independent": 0.9952
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "B",
+    "metric": "required_args_correct",
+    "author": 0.981,
+    "archive": 0.981,
+    "independent": 0.981
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "B",
+    "metric": "optional_args_correct",
+    "author": 0.9857,
+    "archive": 0.9857,
+    "independent": 0.9857
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "B",
+    "metric": "no_unstated_extra_argument",
+    "author": 0.9429,
+    "archive": 0.9429,
+    "independent": 0.9429
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "B",
+    "metric": "strict_success",
+    "author": 0.9286,
+    "archive": 0.9286,
+    "independent": 0.9286
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "B",
+    "metric": "strict_success_exact",
+    "author": 0.9286,
+    "archive": 0.9286,
+    "independent": 0.9286
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "B",
+    "metric": "strict_success_lenient",
+    "author": 0.9762,
+    "archive": 0.9762,
+    "independent": 0.9762
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "B",
+    "metric": "optional_hallucination_rate_correct_tool",
+    "author": 0.0526,
+    "archive": 0.0526,
+    "independent": 0.0526
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "B",
+    "metric": "unstated_extra_argument_rate_correct_tool",
+    "author": 0.0526,
+    "archive": 0.0526,
+    "independent": 0.0526
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "B",
+    "metric": "root_outcomes",
+    "author": {
+      "success": 195,
+      "wrong_required_arg": 3,
+      "wrong_tool": 1,
+      "wrong_optional_arg": 1,
+      "hallucinated_allowed_optional": 10
+    },
+    "archive": {
+      "success": 195,
+      "wrong_required_arg": 3,
+      "wrong_tool": 1,
+      "wrong_optional_arg": 1,
+      "hallucinated_allowed_optional": 10
+    },
+    "independent": {
+      "success": 195,
+      "wrong_required_arg": 3,
+      "wrong_tool": 1,
+      "wrong_optional_arg": 1,
+      "hallucinated_allowed_optional": 10
+    }
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "B",
+    "metric": "primary_failure_categories",
+    "author": {
+      "missing_or_wrong_required_arg": 3,
+      "wrong_tool": 1,
+      "wrong_optional_arg": 1,
+      "hallucinated_optional": 10
+    },
+    "archive": {
+      "missing_or_wrong_required_arg": 3,
+      "wrong_tool": 1,
+      "wrong_optional_arg": 1,
+      "hallucinated_optional": 10
+    },
+    "independent": {
+      "missing_or_wrong_required_arg": 3,
+      "wrong_tool": 1,
+      "wrong_optional_arg": 1,
+      "hallucinated_optional": 10
+    }
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "B",
+    "metric": "truncated_rows",
+    "author": 0,
+    "archive": 0,
+    "independent": 0
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "AB",
+    "metric": "strict_delta",
+    "author": 0.0048,
+    "archive": 0.0048,
+    "independent": 0.0048
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "AB",
+    "metric": "a_fail_b_success",
+    "author": 1,
+    "archive": 1,
+    "independent": 1
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "AB",
+    "metric": "a_success_b_fail",
+    "author": 0,
+    "archive": 0,
+    "independent": 0
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "AB",
+    "metric": "mcnemar_exact_p",
+    "author": 1.0,
+    "archive": 1.0,
+    "independent": 1.0
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "AB",
+    "metric": "schema_valid_delta",
+    "author": 0.0429,
+    "archive": 0.0429,
+    "independent": 0.0429
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "AB",
+    "metric": "schema_a_fail_b_success",
+    "author": 9,
+    "archive": 9,
+    "independent": 9
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "AB",
+    "metric": "schema_a_success_b_fail",
+    "author": 0,
+    "archive": 0,
+    "independent": 0
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "AB",
+    "metric": "schema_mcnemar_exact_p",
+    "author": 0.003906,
+    "archive": 0.003906,
+    "independent": 0.003906
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "AB",
+    "metric": "a_failure_recovery_rate",
+    "author": 0.0625,
+    "archive": 0.0625,
+    "independent": 0.0625
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "AB",
+    "metric": "structure_eligible_failures",
+    "author": 7,
+    "archive": 7,
+    "independent": 7
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "AB",
+    "metric": "structure_eligible_recovered",
+    "author": 0,
+    "archive": 0,
+    "independent": 0
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "AB",
+    "metric": "structure_eligible_recovery_rate",
+    "author": 0.0,
+    "archive": 0.0,
+    "independent": 0.0
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "AB",
+    "metric": "a_success_regression_rate",
+    "author": 0.0,
+    "archive": 0.0,
+    "independent": 0.0
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "AB",
+    "metric": "output_changed_rows",
+    "author": 9,
+    "archive": 9,
+    "independent": 9
+  },
+  {
+    "group": "fresh_ood",
+    "arm": "AB",
+    "metric": "output_changed_rate",
+    "author": 0.0429,
+    "archive": 0.0429,
+    "independent": 0.0429
+  }
+]

@@ -1,0 +1,155 @@
+{
+  "version": "pre001-v1.0",
+  "attempt": 1,
+  "start_sha": "5cd7c87b4ae5cb70f6f32357ffcf822530df596d",
+  "task_sha256": "7fc98a5f6095fb2cb5a9ce1b9e74185ed15fc34acec9078c54ffdba6ce4b50a6",
+  "upstream": "d7563c82513ef1643ba522d3a0ab7970749218cc",
+  "files": {
+    "results/System_B/ablation_predictions.jsonl": [
+      1415747,
+      "4503d66f027dfb4f1977a7742a201d80006fe11f"
+    ],
+    "results/System_C/abc_predictions.jsonl": [
+      2160741,
+      "ff1bebafcc1d9aa9f85a663805ac2fd1309a3af9"
+    ],
+    "results/System_B/ablation_metrics.json": [
+      7529,
+      "a684e43b7f8fd033a1d345cda712b0c02d3e8f7a"
+    ],
+    "results/System_C/run_metrics.json": [
+      18192,
+      "c48a519b16a95b85cf0a99de135d241d84fc489b"
+    ],
+    "data/schema.json": [
+      10010,
+      "de1ea3ab758be9e9f61bf8dd78192f90fdf8ac38"
+    ],
+    "results/System_B/tool_call_output_schema.json": [
+      10284,
+      "3d0767eba6e1c22857182eec00b30f81c51cf1f7"
+    ],
+    "results/System_C/tool_call_output_schema.json": [
+      10284,
+      "3d0767eba6e1c22857182eec00b30f81c51cf1f7"
+    ],
+    "notebooks/tool_calling_B.ipynb": [
+      146773,
+      "de290be6d1dcdc3af0bef88e0f4c3763e7ff2739"
+    ],
+    "notebooks/tool_calling_C.ipynb": [
+      147755,
+      "ffab52449ff02c9fce6073dbdfe0cc0bafe5f3fe"
+    ],
+    "LICENSE": [
+      11346,
+      "98eacc637fe3794ad2fafceac4257cf396dd9e25"
+    ]
+  },
+  "known": {
+    "old_ood": {
+      "N": 210,
+      "A_S": 164,
+      "B_S": 171,
+      "A_V": 182,
+      "B_V": 210,
+      "A_T": 189,
+      "B_T": 195,
+      "R": 8,
+      "H": 1,
+      "D": 30,
+      "E_B": 2,
+      "E": 13
+    },
+    "fresh_ood": {
+      "N": 210,
+      "A_S": 194,
+      "B_S": 195,
+      "A_V": 201,
+      "B_V": 210,
+      "A_T": 207,
+      "B_T": 209,
+      "R": 1,
+      "H": 0,
+      "D": 9,
+      "E_B": 0,
+      "E": 7
+    },
+    "old_id": {
+      "N": 210,
+      "A_S": 210,
+      "B_S": 210,
+      "A_V": 210,
+      "B_V": 210,
+      "A_T": 210,
+      "B_T": 210,
+      "R": 0,
+      "H": 0,
+      "D": 0,
+      "E_B": 0,
+      "E": 0
+    },
+    "fresh_id": {
+      "N": 210,
+      "A_S": 207,
+      "B_S": 207,
+      "A_V": 210,
+      "B_V": 210,
+      "A_T": 210,
+      "B_T": 210,
+      "R": 0,
+      "H": 0,
+      "D": 0,
+      "E_B": 0,
+      "E": 0
+    }
+  },
+  "predictions": {
+    "old": "results/System_B/ablation_predictions.jsonl",
+    "fresh": "results/System_C/abc_predictions.jsonl"
+  },
+  "metrics": {
+    "old": "results/System_B/ablation_metrics.json",
+    "fresh": "results/System_C/run_metrics.json"
+  },
+  "code": {
+    "aggregate.py": "e6f29f53a29d52ed5a36a4a597eed45b6ecbd28665d8082472bdec8c74cad438",
+    "audit.py": "4b08b8bbe941d490fd4d7017fbd0e442cc048d1c0116c953f43b5611cee7e53e",
+    "cross.py": "dbdaf1b57041f44421a0de3477f2aa9ef9ea8fab545fa845f76624647e6962bc",
+    "pairs.py": "fcfc4dd1526c4c86ae87f079c90bdf7bf7a14b9e36c678580ac3f058c8aa56d9",
+    "requirements.txt": "f0c03e5f529c46409a90a6632a6e981ef571d01e29e20c0712a2db5a4583cadf",
+    "score.py": "59356974d63f2f16f40c0568df23dc8f7baeb144ae8b358095015a8bb04b6c55",
+    "test_rules.py": "9ff5a396c8454074a8605c5a1ba849c3320da21314a257a8396dc43c72e9a5dd"
+  },
+  "dependencies": {
+    "attrs": "26.1.0",
+    "dnspython": "2.9.2",
+    "email-validator": "2.3.0",
+    "idna": "3.22",
+    "jsonschema": "4.26.0",
+    "jsonschema-specifications": "2025.9.1",
+    "referencing": "0.37.0",
+    "rfc3339-validator": "0.1.4",
+    "rpds-py": "2026.9.1",
+    "six": "1.17.0",
+    "sqlglot": "25.20.2"
+  },
+  "lock_time": "2026-12-22T09:11:11+08:00",
+  "raw_predictions_seen": false,
+  "role": "old_ood primary; fresh_ood separate; old_id/fresh_id negative controls; no pooling, no sampling, seed NA",
+  "design": "pair within batch/split by example_index 0..209; query literal; typed truth; count excluded third arm only. Report duplicates without removal. No regrouping.",
+  "scoring": "Independent v2.0.0; strict JSON then fence removal and balanced first object; V selected Draft202012+formats, email syntax only, parse-only SQL, two top keys; S V & name & required & stated optional & no extras. exact=False. Compare archived flags and four-place rates. No grammar acceptance test.",
+  "choices": "Before grading, persist F=A if V_A else B; P keeps valid, failed parse and shape exceptions, otherwise tries seven names and accepts unique V only. No change to arguments including key order. No gold or B in P.",
+  "primary": "D=strip raw inequality. E=parse_failed or (name correct and schema_invalid). R=S01 H=S10. Net R-H on V_A and complement, denominators stratum and all. NA for empty. F-B=-G_valid. All S,V,T cells 00 01 10 11. fallback cost counts only.",
+  "intersection": "B/P four outcomes among A errors and parsed invalid wrong name. coverage both/R. Typed object equality ignores dict order; ordered check preserves all order. P has no generated raw: diagnostic literal name splice only if unambiguous bare JSON, else NA. No repair using strings.",
+  "bounds": "S implies V; B valid; unchanged implies equal extraction,V,S; invalid implies D. Old OOD valid D=2, G_valid in {-1,0}, F in {171,172}; fresh OOD valid D=0, G_valid=0, F=195. H_P=E_P=0, overlap <= R - E_B - R_valid; ID D=R=H=0. Stop interpretation on conflict.",
+  "review": "Reinspect all D and flips plus P rescues, all failed clauses, truncation/EOS/length. Independently cross-check per-group weighted counts, rates, F, P, reference values. No bootstrap or latency evaluation.",
+  "limits": {
+    "cores": 2,
+    "ram_GiB": 4,
+    "cache_download_GiB": 1,
+    "hours": 4,
+    "deadline_bjt": "2026-12-22T13:03:57+08:00"
+  },
+  "notes": "Read only notebook source text. B/C extraction, equivalence, validation and scoring definitions agree. No upstream execution. Author reports maximum 219, ordered arguments then name, XGrammar 0.2.3, archived greedy controls; not independently verified generation."
+}
