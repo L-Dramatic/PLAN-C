@@ -1,0 +1,5 @@
+layout,left_multi,right_multi,common_other,n
+eq0,0,1,0,16
+eq0,1,1,1,36
+eq1,0,1,0,16
+eq1,1,1,1,36

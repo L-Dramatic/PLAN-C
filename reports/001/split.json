@@ -1,0 +1,13 @@
+{
+  "reference_ids": 200,
+  "question_ids": 200,
+  "equal_ids": true,
+  "normalization_matches_exact": true,
+  "normalization_matches_space": true,
+  "dev": 161,
+  "sealed": 39,
+  "components": 97,
+  "dev_families": 62,
+  "largest": 95,
+  "all_pairs_agree": true
+}

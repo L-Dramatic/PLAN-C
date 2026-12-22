@@ -1,0 +1,27 @@
+{
+  "q3": {
+    "base_vocab": 151643,
+    "extra": 26,
+    "special": 14,
+    "canonical": 916,
+    "positions": 1828,
+    "splits": 7964,
+    "alternates": 4698,
+    "sha256": "93338876b4dd52f4546daf1bb4ad40b9facba260c47fcf67b2b1893bc519c76a"
+  },
+  "q25": {
+    "base_vocab": 151643,
+    "extra": 22,
+    "special": 14,
+    "canonical": 916,
+    "positions": 1828,
+    "splits": 7964,
+    "alternates": 4698,
+    "sha256": "93338876b4dd52f4546daf1bb4ad40b9facba260c47fcf67b2b1893bc519c76a"
+  },
+  "base_bytes_equal": true,
+  "normalized_merges_equal": true,
+  "all_paths_equal": true,
+  "development": 161,
+  "views": 1
+}

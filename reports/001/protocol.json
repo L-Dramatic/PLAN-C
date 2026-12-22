@@ -1,0 +1,64 @@
+{
+  "round": "plan-c-001",
+  "task_sha256": "1bef4d0206b52c07b18faf17dcbf20d3f5d51a3f0abf6ecdbbcffdfc59537797",
+  "snapshot": "d3aa7834ba792634aa80773838e352049f1b148a",
+  "limits": {
+    "start_bjt": "2026-12-22T09:39:56+08:00",
+    "hours": 48,
+    "cpu": 2,
+    "memory_GB": 4,
+    "cache_download_limit": 1073741824,
+    "gpu": false,
+    "network_publication": false
+  },
+  "dataset": "61fc0608cfd831fcfbbaa676ebdfef0ed963eeda",
+  "tokenizers": {
+    "q3": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "q25": "a09a35458c702b33eeacc393d103063234e8bc28"
+  },
+  "group": {
+    "edges": "exact native full tool name overlap OR normalized question equal. Compare only role/content and nested question structure; NFKC, whitespace collapse, casefold, sorted object keys. Check exact and whitespace-only variants for sensitivity.",
+    "order": "lexicographic id strings joined by LF with no trailing LF",
+    "salt_hex": "706c616e642d422d3030317c",
+    "hash": "SHA256 first 16 hex mod 100",
+    "development": [
+      0,
+      59
+    ],
+    "sealed": [
+      60,
+      99
+    ],
+    "gold": "id uniqueness, format only; no values exported, no ground truth passed to grouping or structural code",
+    "sealed_access": "counts and grouping only"
+  },
+  "formats": [
+    "compact",
+    "space",
+    "union"
+  ],
+  "json": "UTF-8 compact escaped string, ensure_ascii=False, include trailing comma. One full encode, no special tokens, terminal sentinel distinct from all ids.",
+  "metrics": {
+    "first": "at a mixed-format node two format-pure children share >=2 tools. main additionally requires each such child has a reachable tool requiring >=1 further token to identify.",
+    "second": "same format distinct tools share a token prefix reaching a full nonempty native name character, not merely JSON delimiters; tool identity still needs another token.",
+    "third": "different formats for a single tool first diverge at a prefix with singleton reachability; report any and only separately.",
+    "switch": "one global pre-name fork; two pure format children cover all tools; each subtree equals standalone residual tokens, terminals and tool mapping. Both branch tokens end before any name character. Compare prefix actions and greedy separately.",
+    "equivalence": "each format separately, no crossing format. For each of first two nonempty ordinary token spans wholly within escaped name with complete UTF-8 character endpoints try every two ordinary token replacement, one position at a time. Byte slices cross-checked on decoder. No additional combinations. Report boundary-spanning cases.",
+    "diagnostic": "in augmented same-format trie two paths of same action diverge at a multi-tool node and share an informative (at least one name character) token prefix with another tool. Record whether shared before fork or along a child, both children competing, and whether other path canonical. No common JSON-only prefix counted.",
+    "remainder": "one vote per development question: (main and not direct switch) OR independent equivalent-path witness. Also show main minus switch alone and stronger nested conditions separately. No double counting replicated tokenizers. Shared prefix length alone insufficient to prove effect.",
+    "steps": "number of actual generated tokens from root to first singleton per path; min/max over paths; counts trie incl terminal; sum canonical token lengths = unshared full candidate scoring cost, distinct nonterminal edges = shared cost. No EOS cost."
+  },
+  "bootstrap": {
+    "seed": 20261222,
+    "replicates": 2000,
+    "unit": "development connected component, sample K components with replacement, keep all members per draw; ratio of sums, linear percentile 2.5/97.5; sorted families; Python random.Random.randrange"
+  },
+  "threshold": {
+    "questions": 40,
+    "families": 10,
+    "stop": "covered by previous work, only post-identity, duplicated paths only, or all switches and no equivalent multi-step witness",
+    "insufficient": "missing evidence, unresolved neighbors, controls fail, count<40 or families<10",
+    "candidate": "only if checks pass, coverage, multi-step mechanism and distinguishing control all met. No automatic escalation."
+  },
+  "math": "double precision 1e-10; path products vs recursive sums; duplicate and permutation invariance, posterior-only control, deterministic transition switch equality; exact conditioning only on complete finite synthetic trees."
+}

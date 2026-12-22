@@ -1,5 +1,17 @@
 # 当前交接
 
+2026-12-22 北京时间。**001 CPU 结构筛选已完成，v2 交付已有结果。证据不足，等待研究者与 ChatGPT 独立复核。** 未启动 002。
+
+- 基线为 [d3aa7834ba792634aa80773838e352049f1b148a](https://github.com/L-Dramatic/PLAN-C/commit/d3aa7834ba792634aa80773838e352049f1b148a)。以 `git log -1 --diff-filter=A --format=%H -- reports/001/REPORT.md` 固定本次研究提交。交接只从开发缓存导出并独立核对公开表，未重跑历史程序。
+- 先查[任务摘要](reports/001/TASK.md)、[协议](reports/001/protocol.json)、[来源与版本](reports/001/manifest.json)、[文件清单](reports/001/FILES.csv)和[原始代码](tools/001/README.md)。再按[数据字典](reports/001/DATA.md)检查[逐题](reports/001/structure.csv)、[工具族](reports/001/families.csv)、[分支](reports/001/supplement/forks.csv)、[主表](reports/001/summary.csv)、[原检查](reports/001/checks.json)和[交接复算](reports/001/supplement/README.md)。最后查[文献](reports/001/PRIOR_ART.md)和[报告](reports/001/REPORT.md)。
+- 原主指标 161 题 / 62 族，全部可归约，剔除后 0 / 0。独立等价分词口径 52 / 27，仅过数量门槛。请复核多替代路径同时可用这一前提、最大族集中、严格条件下的变化、与近邻的区分，以及结构证据能否外推。字节和完整子树核查需私有输入。未测正确率和真实计算成本。
+- [交流索引](对话记录/INDEX.md)独立维护。交接检查时此前三次为本地私密，本次仍在进行，无交流 SHA。原监听未变更。仅本批脱敏成果获单独授权，不授予新实验权限。
+
+## 前序交接快照
+
+研究者确认 pre001 已经 ChatGPT 复核通过。以下为当时的原状态记录，保留历史上下文。
+
+
 2026-12-22 09:15 北京时间。**pre001 已交接，001 未启动，等研究者复核。**
 
 - [任务摘要](reports/pre001/TASK.md) · [冻结协议](reports/pre001/protocol.json) · [清单](reports/pre001/manifest.json) · [代码与命令](tools/pre001/README.md)

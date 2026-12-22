@@ -1,0 +1,501 @@
+{
+  "round": "plan-c-001",
+  "status": "completed, scientific review pending",
+  "snapshot": "d3aa7834ba792634aa80773838e352049f1b148a",
+  "task_bytes": 13562,
+  "task_sha256": "1bef4d0206b52c07b18faf17dcbf20d3f5d51a3f0abf6ecdbbcffdfc59537797",
+  "protocol_sha256": "0ac58c814912d024dd03d777644eddf5ebb287ae8f733753fee2a7cdbe3a048c",
+  "protocol_frozen": "2026-12-22T09:45:08+08:00",
+  "code_lock": {
+    "time": "2026-12-22T09:49:18.439878+08:00",
+    "sha256": {
+      "src\\acquire.py": "f124d947044ec0af7fe8ce94ee3e88b459631b6a17757087294b66df1a31bcd0",
+      "src\\codec.py": "7c338cb3b7a5d28e9dec636dbb2ee05dbc244d55d7e11769ce5bde7aefc7951c",
+      "src\\encode.py": "3e3b2dd893c37599b7bafdf519e2cb2fdd2981425fa372e428aedb371e628cd5",
+      "src\\finite.py": "ca922ea1792a8ee0e200926d0dbc3549f6b459beb657529a3dc7bf9e57be4b0f",
+      "src\\split.py": "c34207d22709f6e8d34a1f07baec8431ab406cc2b06d5a1c3c5e2111bce0573f",
+      "src\\structure.py": "56a6b3af7f9db99c029d97c163dd6a1b30ad19cd1a59535dd18d6a25e3958dbd",
+      "src\\summary.py": "252c83ab7c4db4c23f1371ecf3ebdb02344ab742beda1353230b18bb4a22134c",
+      "src\\tree.py": "167264e2212a02bd6889e0f2d53833abb55c1b2b8f11eb62c364006e3c5c3887",
+      "src\\verify.py": "8c3d7ad9efa31382f0c8ba88501b651f5f738d16ec0fdf2c43a1ded4b03d928f",
+      "tests\\test_tree.py": "e62db843e25720018005ac28188a0224da3a70c3c024597e9838ca34eede6ed1",
+      "reports\\001\\protocol.json": "0ac58c814912d024dd03d777644eddf5ebb287ae8f733753fee2a7cdbe3a048c"
+    }
+  },
+  "environment": {
+    "python": "3.14.0",
+    "os": "Windows",
+    "deps": {
+      "tokenizers": "0.22.1",
+      "PyMuPDF": "1.26.7",
+      "psutil": "7.2.2"
+    },
+    "affinity": 2,
+    "rayon": 2,
+    "blas": 1,
+    "remote_code": false
+  },
+  "failures": [
+    "literature/proposal.pdf HTTPError HTTP Error 404: Not Found",
+    "literature/draft.pdf HTTPError HTTP Error 404: Not Found",
+    "sources/tree_surface.json HTTPError HTTP Error 403: rate limit exceeded",
+    "sources/tree_gad.json HTTPError HTTP Error 403: rate limit exceeded",
+    "sources/tree_proposal.json HTTPError HTTP Error 403: rate limit exceeded",
+    "sources/tree_draft.json HTTPError HTTP Error 403: rate limit exceeded",
+    "sources/tree_pa.json HTTPError HTTP Error 403: rate limit exceeded",
+    "sources/tree_interface.json HTTPError HTTP Error 403: rate limit exceeded",
+    "sources/tree_shape.json HTTPError HTTP Error 403: rate limit exceeded",
+    "sources/tree_marginal.json HTTPError HTTP Error 403: rate limit exceeded",
+    "struct01 PowerShell quoting before Python launch; struct02 corrected quoting, no code changes"
+  ],
+  "resources": {
+    "static_bytes": 38624869,
+    "gpu_seconds": 0,
+    "cost": 0,
+    "metrics": [
+      {
+        "elapsed": 1.4947329,
+        "cpu_sample": 1.28125,
+        "peak_bytes": 200503296.0,
+        "exit": 0,
+        "start": "2026-12-22T09:49:23.9217933+08:00"
+      },
+      {
+        "elapsed": 0.2743649,
+        "cpu_sample": 0.21875,
+        "peak_bytes": 21651456.0,
+        "start": "2026-12-22T09:49:29.3829609+08:00",
+        "exit": 0
+      },
+      {
+        "elapsed": 1.0213516,
+        "peak_bytes": 145408000.0,
+        "exit": 0,
+        "cpu_sample": 0.90625,
+        "start": "2026-12-22T09:52:16.1142938+08:00"
+      }
+    ]
+  },
+  "commands": [
+    "python -I -B src/acquire.py sources",
+    "python -I -B src/acquire.py papers",
+    "fixed BFCL question and reference via acquire.get at pinned revision",
+    "python -I -B src/split.py",
+    "python -I -B -c \"import sys;sys.path.insert(0,'src');import finite;print(finite.selftest())\"",
+    "python -I -B -c \"import sys;sys.path.insert(0,'src');import encode;encode.main()\"",
+    "python -I -B tests/test_tree.py -v",
+    "python -I -B -c \"import sys,runpy;sys.path.insert(0,'src');runpy.run_path('src/structure.py',run_name='__main__')\"",
+    "python -I -B src/summary.py",
+    "python -I -B src/sensitivity.py",
+    "python -I -B src/recheck.py"
+  ],
+  "assembled": "2026-12-22T09:56:43.277710+08:00",
+  "source_receipts": [
+    {
+      "time": "2026-12-22T09:41:00+08:00",
+      "url": "https://huggingface.co/api/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard",
+      "path": "sources/bfcl.json",
+      "size": 3709,
+      "sha256": "2df896545f6aba6421c2ce463a565b5cba3a5d69791d515e4f74b2a1bb795037",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:41:01+08:00",
+      "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/README.md",
+      "path": "inputs/bfcl/README.md",
+      "size": 15282,
+      "sha256": "22234ad32a0bb921809278d01ed65e932b4e611690dfa17d1e0eb6ba74ab4e27",
+      "header": "61fc0608cfd831fcfbbaa676ebdfef0ed963eeda"
+    },
+    {
+      "time": "2026-12-22T09:41:02+08:00",
+      "url": "https://huggingface.co/api/models/Qwen/Qwen3-4B-Instruct-2507",
+      "path": "sources/q3.json",
+      "size": 7724,
+      "sha256": "ba579d5aa4c9a0d6ddebb52317d8d99957921b07924d99b00575c5c00f2623a8",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:41:03+08:00",
+      "url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/resolve/cdbee75f17c01a7cc42f958dc650907174af0554/tokenizer_config.json",
+      "path": "inputs/q3/tokenizer_config.json",
+      "size": 9377,
+      "sha256": "a62ff0a2472a0fa1b8eaabcb57c59b58afa42a22831dc141400b6e0cf2b65ce3",
+      "header": "cdbee75f17c01a7cc42f958dc650907174af0554"
+    },
+    {
+      "time": "2026-12-22T09:41:08+08:00",
+      "url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/resolve/cdbee75f17c01a7cc42f958dc650907174af0554/tokenizer.json",
+      "path": "inputs/q3/tokenizer.json",
+      "size": 11422654,
+      "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:41:09+08:00",
+      "url": "https://huggingface.co/api/models/Qwen/Qwen2.5-7B-Instruct",
+      "path": "sources/q25.json",
+      "size": 8020,
+      "sha256": "37adc57931c416710adfa8a325f3031943ed187cef8c127e1ee707a113a4cfec",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:41:10+08:00",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct/resolve/a09a35458c702b33eeacc393d103063234e8bc28/tokenizer_config.json",
+      "path": "inputs/q25/tokenizer_config.json",
+      "size": 7305,
+      "sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+      "header": "a09a35458c702b33eeacc393d103063234e8bc28"
+    },
+    {
+      "time": "2026-12-22T09:41:13+08:00",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct/resolve/a09a35458c702b33eeacc393d103063234e8bc28/tokenizer.json",
+      "path": "inputs/q25/tokenizer.json",
+      "size": 7031645,
+      "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "header": "a09a35458c702b33eeacc393d103063234e8bc28"
+    },
+    {
+      "time": "2026-12-22T09:41:15+08:00",
+      "url": "https://aclanthology.org/2021.emnlp-main.564.pdf",
+      "path": "literature/surface.pdf",
+      "size": 4687349,
+      "sha256": "c32c3b626219a8d579fc06d380c78fc6b50a260cb68f358a9b8e0300bb960e50",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:41:17+08:00",
+      "url": "https://arxiv.org/pdf/2405.21047",
+      "path": "literature/gad.pdf",
+      "size": 2405758,
+      "sha256": "a5cb8a149be6e006c2e24307e419bbabd15be3b96e267fd7397c3cdf27bf32b4",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:41:20+08:00",
+      "url": "https://arxiv.org/pdf/2612.20920v2",
+      "path": "literature/cligen.pdf",
+      "size": 4202646,
+      "sha256": "85dee21a2583d4c778b8bbda3e9306757cc8ab0427322e474ecd7004e6efb384",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:41:22+08:00",
+      "url": "https://aclanthology.org/2026.acl-long.948.pdf",
+      "path": "literature/pa.pdf",
+      "size": 1418115,
+      "sha256": "f90a0f04cf46672b8abbd3f91217700f0c1ca47a6df790b810e00528a1437947",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:41:24+08:00",
+      "url": "https://arxiv.org/pdf/2610.20576",
+      "path": "literature/interface.pdf",
+      "size": 1002043,
+      "sha256": "3cc40fc486e6d605bb2f851902de6957f71fd2727bd231143fd8b2f221e33a1f",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:41:25+08:00",
+      "url": "https://arxiv.org/pdf/2609.34971",
+      "path": "literature/shape.pdf",
+      "size": 688049,
+      "sha256": "0ca990c3b1d62c75872710504a9e6f20404078a43e425cad0113a97d94267a2f",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:41:27+08:00",
+      "url": "https://arxiv.org/pdf/2608.10137",
+      "path": "literature/parser.pdf",
+      "size": 582305,
+      "sha256": "6d052d25c8a8453f8a673b0f0286bd2f858426d3f9005ffe30467aaf27ffe6b8",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:41:28+08:00",
+      "url": "https://arxiv.org/pdf/2608.12574",
+      "path": "literature/trie.pdf",
+      "size": 368891,
+      "sha256": "49a84beee61aef03cbcced97bdff3a9fe64aea7ddcd4780e57a0673ffaee2e17",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:41:43+08:00",
+      "url": "https://proceedings.mlr.press/v306/dang26c.html",
+      "path": "literature/proposal.html",
+      "size": 16942,
+      "sha256": "8bc51b019e83e599d27a83504ebd32da97a5ace0e99ee060e7b2a8882a2dd4c0",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:41:43+08:00",
+      "url": "https://proceedings.mlr.press/v306/reddy26a.html",
+      "path": "literature/draft.html",
+      "size": 16597,
+      "sha256": "633c6a86fb8cefdefbc3d5539989484ec2d8d7be0c494f78ed965f72dd87e4cd",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:41:54+08:00",
+      "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/dang26c/dang26c.pdf",
+      "path": "literature/proposal.pdf",
+      "size": 504616,
+      "sha256": "3e612cf42712e5a87967b3e8146f5b1e03f5b48deb0725ca013d823f96725828",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:41:56+08:00",
+      "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/reddy26a/reddy26a.pdf",
+      "path": "literature/draft.pdf",
+      "size": 1033100,
+      "sha256": "3661b1c94509e7ffb60f424ba99955d8a9c112ebd4d0471d8b877f0f789a35de",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:41:57+08:00",
+      "url": "https://arxiv.org/pdf/2510.20208",
+      "path": "literature/marginal.pdf",
+      "size": 1159941,
+      "sha256": "12811fdf9ed11743410bdb767b3d8f2093ff2102381b89ffc9dc333b82b07796",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:41:59+08:00",
+      "url": "https://arxiv.org/pdf/2406.16829",
+      "path": "literature/byte.pdf",
+      "size": 997225,
+      "sha256": "0e5c4109af28d6c0f73637f6a6657d9533262db0b6154b8a9d4a0630c1d035b7",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:42:41+08:00",
+      "url": "https://raw.githubusercontent.com/peterwestuw/surface-form-competition/ffc22c6352f41ae1519c370564c9f4cb993fed75/README.md",
+      "path": "sources/surface.md",
+      "size": 1838,
+      "sha256": "cd589ae0bd20d72096d41065938f850d8f5d097a84f6e8040e1cad0002bb220a",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:42:42+08:00",
+      "url": "https://raw.githubusercontent.com/ebmoon/transformers-GAD/bc062c68e0d7b34e543898c9de300d62ee8d99a8/README.md",
+      "path": "sources/gad.md",
+      "size": 5475,
+      "sha256": "1d1fbc3b324de9c1afa7b6cc9baa9fdbc1c6a7ddd01e38ae03f4d3d0426ec44d",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:42:44+08:00",
+      "url": "https://raw.githubusercontent.com/MhDang/gelatwo/d974a70b9c0ae72d414467057676bc2a9a26aa41/README.md",
+      "path": "sources/proposal.md",
+      "size": 4706,
+      "sha256": "73621aa08a2182456ca6c31378f1e3567bad916fca91310edb5e895dd3a7c376",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:42:46+08:00",
+      "url": "https://raw.githubusercontent.com/avinashreddydev/dccd/701e4ecb78637b65204ac9b2ad21cb1bc600a4eb/README.md",
+      "path": "sources/draft.md",
+      "size": 3438,
+      "sha256": "09aebe49bc14dcfa86f0622478326e9f91e27d10789c4ecd30e2a7e87bf4bfa7",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:42:48+08:00",
+      "url": "https://raw.githubusercontent.com/holi-lab/PA-Tool/a5d4be86923b57904e45f709b3da43a7741541bc/README.md",
+      "path": "sources/pa.md",
+      "size": 2575,
+      "sha256": "c13a47c7d2314fd39264f6f292917de8f802537bde7ccd85f3773dea74225f96",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:42:50+08:00",
+      "url": "https://raw.githubusercontent.com/ArtinTD/cross-interface-policy-regularization/0465909ce219cdd1202affff75e41330697e4862/README.md",
+      "path": "sources/interface.md",
+      "size": 31310,
+      "sha256": "97a6c6a0dc32934ace6617c7f94bc6ac5b346b08a93158029cbf091eb2793ac4",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:42:52+08:00",
+      "url": "https://raw.githubusercontent.com/williamLyh/ToolSchemaSpace/d266b7879fd840292770f69e260450866b7b0512/README.md",
+      "path": "sources/shape.md",
+      "size": 25616,
+      "sha256": "6a14d5001440b31680afc86378537c08d08330637e39e8c960ab024946fa9c47",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:42:54+08:00",
+      "url": "https://raw.githubusercontent.com/naver/marginalization/6839d89c99dd5e2a3db9fa25284ab9e4700b6f5e/README.md",
+      "path": "sources/marginal.md",
+      "size": 4087,
+      "sha256": "0d76c9aa486f842af19a024ae1052bf9c961e0beb14bd18bc9692005c053c5aa",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:42:56+08:00",
+      "url": "https://raw.githubusercontent.com/DMIRLAB-Group/CliGen/584b91e4665445b4743314f3def1920c8ba2e61d/README.md",
+      "path": "sources/cligen.md",
+      "size": 179,
+      "sha256": "0aa748964c49c8ccaf830bd9a0ce46157918d84d9d3a0f20ca954abe0724faf4",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:43:22+08:00",
+      "url": "https://raw.githubusercontent.com/peterwestuw/surface-form-competition/ffc22c6352f41ae1519c370564c9f4cb993fed75/score.py",
+      "path": "sources/surface-score.py.txt",
+      "size": 7045,
+      "sha256": "b8ed5630001d711e77137da936380427f90f37331b3250960da1f0c27841ee23",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:43:23+08:00",
+      "url": "https://raw.githubusercontent.com/MhDang/gelatwo/d974a70b9c0ae72d414467057676bc2a9a26aa41/main.py",
+      "path": "sources/proposal-main.py.txt",
+      "size": 11747,
+      "sha256": "225b646154abf01ecfeff4934e7f8be3cc21c02f59ae0b699698755d19f03244",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:43:24+08:00",
+      "url": "https://raw.githubusercontent.com/avinashreddydev/dccd/701e4ecb78637b65204ac9b2ad21cb1bc600a4eb/generate.py",
+      "path": "sources/draft-generate.py.txt",
+      "size": 10950,
+      "sha256": "2a9c63f768caa9f26f2c6d9a3367cab7027b78364b2c502cea5c6f2dff0ccd76",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:43:24+08:00",
+      "url": "https://raw.githubusercontent.com/ArtinTD/cross-interface-policy-regularization/0465909ce219cdd1202affff75e41330697e4862/perturb/build_bfcl_twin.py",
+      "path": "sources/interface-build_bfcl_twin.py.txt",
+      "size": 6628,
+      "sha256": "1ade004abe9b1add5ace5f3a0aec8799575d2dd6fd3aad2b1cf81b409fc74ec4",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:43:26+08:00",
+      "url": "https://raw.githubusercontent.com/ArtinTD/cross-interface-policy-regularization/0465909ce219cdd1202affff75e41330697e4862/verl_patch/verl/workers/actor/dp_actor.py",
+      "path": "sources/interface-dp_actor.py.txt",
+      "size": 60825,
+      "sha256": "725ae0a10855cc66fd1a8a5f4b6e3805d77313537d11a676fcf1d05b4cdba246",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:43:26+08:00",
+      "url": "https://raw.githubusercontent.com/naver/marginalization/6839d89c99dd5e2a3db9fa25284ab9e4700b6f5e/tokenizations.py",
+      "path": "sources/marginal-tokenizations.py.txt",
+      "size": 21262,
+      "sha256": "160945478fe4a895308b420f4e359663c0e316ec496e73c850f9ca291ba79624",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:43:27+08:00",
+      "url": "https://raw.githubusercontent.com/williamLyh/ToolSchemaSpace/d266b7879fd840292770f69e260450866b7b0512/toolschema/operators.py",
+      "path": "sources/shape-operators.py.txt",
+      "size": 26819,
+      "sha256": "6245634d7dc496353a2cbfcdd9264bd691de52bc0c27f9a9d2674f444acedc38",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:43:28+08:00",
+      "url": "https://raw.githubusercontent.com/ebmoon/transformers-GAD/bc062c68e0d7b34e543898c9de300d62ee8d99a8/scripts/test_gad.py",
+      "path": "sources/gad-test_gad.py.txt",
+      "size": 2757,
+      "sha256": "0ca7a31ed6887811cfcb626b7724be940b6613181700ee7e4268700025bd6c3c",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:43:44+08:00",
+      "url": "https://raw.githubusercontent.com/ebmoon/transformers-GAD/bc062c68e0d7b34e543898c9de300d62ee8d99a8/transformers_gad/generation/logits_process.py",
+      "path": "sources/gad-detail.txt",
+      "size": 13456,
+      "sha256": "1fcfc305ec686905753fce33064ce0f0a7ce91d39f032fe24f3d6490fb559335",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:43:45+08:00",
+      "url": "https://raw.githubusercontent.com/MhDang/gelatwo/d974a70b9c0ae72d414467057676bc2a9a26aa41/gelatwo/decoding/__init__.py",
+      "path": "sources/proposal-detail.txt",
+      "size": 357,
+      "sha256": "3113e638d68479996851bf54e3b2eec1e053cfbf5044d1ed9e8b97c384743f10",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:43:54+08:00",
+      "url": "https://raw.githubusercontent.com/peterwestuw/surface-form-competition/ffc22c6352f41ae1519c370564c9f4cb993fed75/utils.py",
+      "path": "sources/surface-utils.py.txt",
+      "size": 20429,
+      "sha256": "1ddb7ad693bcc9dc4624904597e409b5f4be4aa08166323473ae644081fd0f10",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:43:55+08:00",
+      "url": "https://raw.githubusercontent.com/MhDang/gelatwo/d974a70b9c0ae72d414467057676bc2a9a26aa41/gelatwo/decoding/logits_processor.py",
+      "path": "sources/proposal-logits_processor.py.txt",
+      "size": 4793,
+      "sha256": "0f707be7533ca8996608c11abdbf402452a47f31d10d0e37737dadeb5274f528",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:43:56+08:00",
+      "url": "https://raw.githubusercontent.com/MhDang/gelatwo/d974a70b9c0ae72d414467057676bc2a9a26aa41/gelatwo/decoding/smc.py",
+      "path": "sources/proposal-smc.py.txt",
+      "size": 13344,
+      "sha256": "7e0c7b69f0a27f3155411bb9e5f498aceaaf1bfa5ba0c82eeb5d5b9694ecc065",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:44:18+08:00",
+      "url": "https://github.com/holi-lab/PA-Tool",
+      "path": "sources/pa.html",
+      "size": 210719,
+      "sha256": "0148499ac0c637f353dc8127bf8f8a334245f26078472191ae4deb5f2ed31062",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:44:20+08:00",
+      "url": "https://github.com/DMIRLAB-Group/CliGen",
+      "path": "sources/cligen.html",
+      "size": 196384,
+      "sha256": "433204d1734f4a8c55c4900f41b03346f94a0d5e3c6dc2190972da67459b7fd5",
+      "header": null
+    },
+    {
+      "time": "2026-12-22T09:45:16+08:00",
+      "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_multiple.json",
+      "path": "inputs/bfcl/BFCL_v3_multiple.json",
+      "size": 316583,
+      "sha256": "aef168155ebd74b7ac2401198b201343bc7d16d7a3d7e0d4e6d8ee82c6969b2a",
+      "header": "61fc0608cfd831fcfbbaa676ebdfef0ed963eeda"
+    },
+    {
+      "time": "2026-12-22T09:45:17+08:00",
+      "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/possible_answer/BFCL_v3_multiple.json",
+      "path": "inputs/bfcl/possible_answer/BFCL_v3_multiple.json",
+      "size": 32254,
+      "sha256": "244e00ce9395df948bcafc7bee64e8f9c87ef70887587d83cae45b13699f3047",
+      "header": "61fc0608cfd831fcfbbaa676ebdfef0ed963eeda"
+    }
+  ],
+  "original_result_hashes": {
+    "structure.csv": "51c8214a25df4cabfac9dafc93f964ca7dd7118e8b83cc3e0622e7e73de5d4e9",
+    "sensitivity.csv": "caddc230bdca16ad95aedc6a2810ceaa59d7314a6a7b4bac2842a408e1de12a3",
+    "checks.json": "c837dc2253923648d371707ed0c3cbfd19d89a3874114127e9b567eefa74785e",
+    "math.json": "c4ec67061a24d79c951def9c12cd53f6484c6974fc4a0b83070213345f74c665",
+    "summary.csv": "643122d2582d79d7dc93b15894bb79f63fddd5b3fa5aaeff7787709505106a59",
+    "cost.csv": "78be48fba649005558f750dfed9beb7cdac736c94fb13efff30c4fdf249676db",
+    "cluster_counts.csv": "be89eb74d0c6aad973e041704b22e795279f567d3236af1f1bb106c2e00d5cd4",
+    "traversal_A.json": "85bbb624e81c95ee80719efa75dce2ed4888139836fad5d6c1ca9c520c134765",
+    "traversal_B.json": "1007ea5b8c5d817b80102d5031a4cfd12cb5a8d28796e29f6bb6e78a130c508b",
+    "counterexamples.json": "469d808c4b511448f40c51f348a67685c38452c8242fac4c2737dc31086e96fe",
+    "REPORT.md": "ffc358d95fe6e055df58eab92e6bab08554248679df57e5d91d2efd30c923d34",
+    "encoding.json": "4aa2ebfecdcefa882330503cfbf0eb973360760b25b43f5a60e3f4ea5eb06179",
+    "bootstrap.json": "878c172d8dc92abb921a86f1ad4afd3d9a55529b381433dfa27e6015105e1072"
+  },
+  "release": {
+    "version": "001 sync v2",
+    "scope": "development only",
+    "original_changed": false,
+    "historical_commands_only": true,
+    "public_hashes": "FILES.csv"
+  }
+}

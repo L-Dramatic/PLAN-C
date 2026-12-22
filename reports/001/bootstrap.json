@@ -1,0 +1,9 @@
+{
+  "giant": "gd84e4c26b98847a2",
+  "largest": 95,
+  "HHI": 0.3515682265344701,
+  "min_resample_N": 62,
+  "max_resample_N": 543,
+  "resamples": 2000,
+  "seed": 20261222
+}

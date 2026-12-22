@@ -1,0 +1,232 @@
+{
+  "verified_code": {
+    "acquire.py": "f124d947044ec0af7fe8ce94ee3e88b459631b6a17757087294b66df1a31bcd0",
+    "codec.py": "7c338cb3b7a5d28e9dec636dbb2ee05dbc244d55d7e11769ce5bde7aefc7951c",
+    "encode.py": "3e3b2dd893c37599b7bafdf519e2cb2fdd2981425fa372e428aedb371e628cd5",
+    "finite.py": "ca922ea1792a8ee0e200926d0dbc3549f6b459beb657529a3dc7bf9e57be4b0f",
+    "recheck.py": "e195b2aa91e13bfdb0f01f9c66ca295339d235584c42b04e761a2451373b377e",
+    "sensitivity.py": "5af54c2dd6ee52cbba7a84ac5bab410adad4e9881bb9df071abec6ca53e6102b",
+    "split.py": "c34207d22709f6e8d34a1f07baec8431ab406cc2b06d5a1c3c5e2111bce0573f",
+    "structure.py": "56a6b3af7f9db99c029d97c163dd6a1b30ad19cd1a59535dd18d6a25e3958dbd",
+    "summary.py": "252c83ab7c4db4c23f1371ecf3ebdb02344ab742beda1353230b18bb4a22134c",
+    "tree.py": "167264e2212a02bd6889e0f2d53833abb55c1b2b8f11eb62c364006e3c5c3887",
+    "verify.py": "8c3d7ad9efa31382f0c8ba88501b651f5f738d16ec0fdf2c43a1ded4b03d928f",
+    "test_tree.py": "e62db843e25720018005ac28188a0224da3a70c3c024597e9838ca34eede6ed1"
+  },
+  "encoding": {
+    "q3": {
+      "surfaces": 916,
+      "positions": 1828,
+      "alternative_paths": 4698
+    },
+    "q25": {
+      "surfaces": 916,
+      "positions": 1828,
+      "alternative_paths": 4698
+    }
+  },
+  "split": {
+    "reference_ids": 200,
+    "question_ids": 200,
+    "equal_ids": true,
+    "normalization_matches_exact": true,
+    "normalization_matches_space": true,
+    "dev": 161,
+    "sealed": 39,
+    "components": 97,
+    "dev_families": 62,
+    "largest": 95,
+    "all_pairs_agree": true
+  },
+  "math": {
+    "local": {
+      "leaves": [
+        [
+          [
+            "x",
+            "a"
+          ],
+          "A",
+          0.6
+        ],
+        [
+          [
+            "y",
+            "b"
+          ],
+          "B",
+          0.4
+        ]
+      ],
+      "dist": {
+        "A": 0.6,
+        "B": 0.4
+      },
+      "recursive": {
+        "A": 0.6,
+        "B": 0.4
+      },
+      "max_error": 0.0
+    },
+    "exact": {
+      "leaves": [
+        [
+          [
+            "x",
+            "a"
+          ],
+          "A",
+          0.06
+        ],
+        [
+          [
+            "y",
+            "b"
+          ],
+          "B",
+          0.36000000000000004
+        ]
+      ],
+      "dist": {
+        "A": 0.14285714285714285,
+        "B": 0.8571428571428572
+      },
+      "recursive": {
+        "A": 0.14285714285714285,
+        "B": 0.8571428571428572
+      },
+      "max_error": 0.0
+    },
+    "f_only": {
+      "leaves": [
+        [
+          [
+            "f",
+            "A"
+          ],
+          "A",
+          0.9
+        ],
+        [
+          [
+            "f",
+            "B"
+          ],
+          "B",
+          0.1
+        ]
+      ],
+      "dist": {
+        "A": 0.9,
+        "B": 0.1
+      },
+      "recursive": {
+        "A": 0.9,
+        "B": 0.1
+      },
+      "max_error": 2.7755575615628914e-17
+    },
+    "f_g": {
+      "leaves": [
+        [
+          [
+            "f",
+            "A"
+          ],
+          "A",
+          0.45
+        ],
+        [
+          [
+            "f",
+            "B"
+          ],
+          "B",
+          0.05
+        ],
+        [
+          [
+            "g",
+            "A"
+          ],
+          "A",
+          0.025
+        ],
+        [
+          [
+            "g",
+            "B"
+          ],
+          "B",
+          0.475
+        ]
+      ],
+      "dist": {
+        "A": 0.47500000000000003,
+        "B": 0.525
+      },
+      "recursive": {
+        "A": 0.47500000000000003,
+        "B": 0.525
+      },
+      "max_error": 5.551115123125783e-17
+    },
+    "post": {
+      "leaves": [
+        [
+          [
+            "x",
+            "a",
+            "p"
+          ],
+          "A",
+          0.01714285714285714
+        ],
+        [
+          [
+            "x",
+            "a",
+            "q"
+          ],
+          "A",
+          0.5828571428571429
+        ],
+        [
+          [
+            "y",
+            "b",
+            "p"
+          ],
+          "B",
+          0.4
+        ]
+      ],
+      "dist": {
+        "A": 0.6,
+        "B": 0.4
+      },
+      "recursive": {
+        "A": 0.6,
+        "B": 0.4
+      },
+      "max_error": 0.0
+    },
+    "post_difference": 0.0,
+    "greedy": "A"
+  },
+  "summary_metrics": 30,
+  "verified_trie_pairs": 805,
+  "sentinel_nodes": 48048,
+  "leaves": 7446,
+  "reached_mismatches": 0,
+  "leaf_mismatches": 0,
+  "depth_mismatches": 0,
+  "posthoc_triples_agree": true,
+  "mixture_max_error": 1.1102230246251565e-16,
+  "permutation_and_dedup": true,
+  "pure_post_negative": true,
+  "switch_greedy_agreement": true,
+  "primary_minus_switch": 0,
+  "tests_passed": 6,
+  "score_or_gold_access_in_evaluation": false
+}
