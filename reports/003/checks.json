@@ -1,0 +1,46 @@
+{
+ "history": 4839,
+ "allowed_scores": 19149,
+ "paths_replayed": 322,
+ "paths_consistent": 322,
+ "common_candidates": 1,
+ "position_groups": 1,
+ "shell_first": 161,
+ "chains": 161,
+ "verified_prior": [
+  [
+   154,
+   7
+  ],
+  [
+   63,
+   3
+  ]
+ ],
+ "J1_identified": true,
+ "predicted_max": 0.0007193964632183243,
+ "predicted_mean": 3.6833662088275526e-05,
+ "survival_min": 2.1830398376417427e-06,
+ "m_max": 4,
+ "formula_comparisons": 161,
+ "formula_max_error": 2.3852447794681098e-18,
+ "independent_comparisons": 644,
+ "max_error": 1.5432100042289676e-14,
+ "max_conservation": 7.348507390496383e-16,
+ "space_rB_max": 0.00038605231791491175,
+ "space_rB_mean": 1.483338623610655e-05,
+ "records": 322,
+ "archive_hashes": 805,
+ "active_checkpoints": 322,
+ "parents": 322,
+ "python": "3.14.0",
+ "wall": 4.008001900045201,
+ "cpu": 3.640625,
+ "forwards": 0,
+ "conditional_cross_ceiling": 0.0010986578095184545,
+ "conditional_thresholds": [
+  true,
+  true,
+  true
+ ]
+}

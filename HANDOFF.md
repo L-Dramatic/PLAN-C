@@ -1,5 +1,13 @@
 # 当前交接
 
+**003 离线反事实核查已完成。** J1 单边和 J2 外壳限制均使原 7 次改选全部回到规范分词的贪心工具，新增改选和未决均为 0。条件预测通过。原 002 名称内部多工具首出假说 STOP 保持不变。等待研究者与 ChatGPT 复核，未授权 004。
+
+[003 报告](reports/003/REPORT.md) · [任务摘要](reports/003/TASK.md) · [来源锁](reports/003/lock.json) · [数据字典](reports/003/DATA.md) · [公开复算](tools/003/README.md)
+
+2026-12-27 北京时间。用 `git log -1 --format=%H -- reports/003/REPORT.md` 固定本轮研究提交。已核验交流快照 301688c28bc814719ce88ce255a0a89dd88d5025。先读任务摘要和来源锁，检查代码、[分母](reports/003/summary.csv)、[触发](reports/003/coverage.csv)、[数值界](reports/003/metrics.csv)、[核验](reports/003/checks.json)与[异常](reports/003/RESOURCES.md)，独立复算后再读报告。本轮使用同一批已保存的分数，仅回放至工具身份唯一。交流记录另查[索引](对话记录/INDEX.md)。
+
+## 002-R1A 历史快照
+
 **002-R1A 离线补充核查完成。** 规范分词跨布局改选 0/161，全部合法普通分词改选 7/161。7 题均为仅后者改选。两组首处分歧都在外壳。原 002-R1 名称内部多工具首出假说维持 STOP。等待研究者与 ChatGPT 复核，无 003 授权。
 
 [002-R1A 报告](reports/002-R1A/REPORT.md) · [授权摘要](reports/002-R1A/TASK.md) · [来源锁](reports/002-R1A/lock.json) · [数据字典](reports/002-R1A/DATA.md) · [复核入口](tools/002-R1A/README.md)

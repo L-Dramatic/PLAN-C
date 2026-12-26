@@ -1,0 +1,5 @@
+strategy,group,n,families,original_changed,restored,original_B,third,changed_unknown,original_same,maintained,new,same_unknown,cross_known,cross_changed,cross_unknown,cross_lo,cross_hi
+J1,all,161,62,7,7,0,0,0,154,154,0,0,161,0,0,0,0
+J1,rest,66,61,3,3,0,0,0,63,63,0,0,66,0,0,0,0
+J2,all,161,62,7,7,0,0,0,154,154,0,0,161,0,0,0,0
+J2,rest,66,61,3,3,0,0,0,63,63,0,0,66,0,0,0,0

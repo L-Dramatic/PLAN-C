@@ -1,0 +1,80 @@
+{
+ "round": "003",
+ "kind": "post_hoc_offline",
+ "task_sha256": "e1e6222949c329ec05ef04b073db8beadd5f55ac05ec1abba3be92f744a5a74a",
+ "start": "2026-12-27T06:06:33+08:00",
+ "deadline": "2026-12-27T07:06:33+08:00",
+ "frozen": "2026-12-27T06:07:31+08:00",
+ "authorization": "003 local evidence only",
+ "scoring": "1f10d539a2a264fd4acada670922b897e1de4714",
+ "audit": "8cff3869cfdfc170e6a2c9f26c0a1597164dc78f",
+ "snapshot": "301688c28bc814719ce88ce255a0a89dd88d5025",
+ "source": {
+  "002-R1": {
+   "files": 43,
+   "manifest_sha256": "2b572def45e07bdc4803ea7457e3970fa91a11ad5d5ffd46b22f970deeadb445",
+   "lock_sha256": "462bd02acfe23bc39a99d7341fd632bb5a49f259672f24c5b877f957f339e6ab"
+  },
+  "002-R1A": {
+   "files": 20,
+   "manifest_sha256": "311817b393c7c510c75042d48df03ef516e3e83f44b1c5824f29cb13f5430a8f",
+   "lock_sha256": "c86866698471566598c6d76e52ca7c0f89834fdeb05c8b1905cd850017620d46"
+  }
+ },
+ "source_lock_sha256": "43080138d1325395fce5f959697f4158951ddda1a73a8f32e301986914a9b77e",
+ "protocol_sha256": "55074c9a386e694bee226f3452f7380ad6e5da500f6220f3a73db1995cf2e6a8",
+ "source_attempt": 1,
+ "inputs": {
+  "order": "6c3fa3dda0143efb580ffa9f312c4dae253fa0676c7976cba0c8c58dba107495",
+  "paths": "93338876b4dd52f4546daf1bb4ad40b9facba260c47fcf67b2b1893bc519c76a",
+  "structure": "51c8214a25df4cabfac9dafc93f964ca7dd7118e8b83cc3e0622e7e73de5d4e9",
+  "development": "5e558df508306813acc7732d6f134186cee9807d6296d6d9de597530d2766115"
+ },
+ "model_digests": {
+  "config.json": "660db3b73d788119c04535e48cf9be5f55bc3100841a718637ae695b442f27dd",
+  "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+  "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+  "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+  "model.safetensors": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b"
+ },
+ "groups": {
+  "all": [
+   161,
+   62
+  ],
+  "rest": [
+   66,
+   61
+  ]
+ },
+ "population": "same development questions",
+ "strategies": [
+  "J1",
+  "J2"
+ ],
+ "comparison": [
+  "space:8",
+  "compact:8"
+ ],
+ "consistency": [
+  "space:0",
+  "compact:0"
+ ],
+ "J1": "one verified compact extra edge at identical token history; shell only",
+ "J2": "all extra edges ending before or at each reachable name start",
+ "fallback": "keep B outside canonical histories; unresolved if insufficient history and no certificate",
+ "tie": "lowest token ID",
+ "temperature": 1,
+ "precision": "FP64",
+ "tolerance": 1e-10,
+ "conditional_bounds": [
+  0.0402,
+  0.00025,
+  0.001312
+ ],
+ "prior_decision": "stop",
+ "forward_calls": 0,
+ "seed": null,
+ "cpu_threads": 2,
+ "target_MiB": 512
+}

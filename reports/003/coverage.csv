@@ -1,0 +1,9 @@
+strategy,group,n,families,layout,direct,certificate_only,unknown,matches_C,differs_C,leaf_cert,count_cert,trigger,locations,removed,visited,diverted,complete,missing,off_tree,hit_questions,changed_local_winner
+J1,all,161,62,space,161,0,0,161,0,161,161,0,0,0,0,0,0,0,0,0,0
+J1,all,161,62,compact,161,0,0,161,0,161,161,161,161,161,161,161,0,0,0,161,161
+J1,rest,66,61,space,66,0,0,66,0,66,66,0,0,0,0,0,0,0,0,0,0
+J1,rest,66,61,compact,66,0,0,66,0,66,66,66,66,66,66,66,0,0,0,66,66
+J2,all,161,62,space,161,0,0,161,0,161,161,161,644,966,644,0,0,0,0,161,0
+J2,all,161,62,compact,161,0,0,161,0,161,161,161,483,966,483,161,0,0,0,161,161
+J2,rest,66,61,space,66,0,0,66,0,66,66,66,264,396,264,0,0,0,0,66,0
+J2,rest,66,61,compact,66,0,0,66,0,66,66,66,198,396,198,66,0,0,0,66,66
