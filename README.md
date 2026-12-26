@@ -1,5 +1,11 @@
 # plan-c
 
+**002-R1A 离线补充核查完成。** 规范分词跨布局改选 0/161，全部合法普通分词改选 7/161。7 题均为仅后者改选。两组首处分歧都在外壳。原 002-R1 名称内部多工具首出假说维持 STOP。等待研究者与 ChatGPT 复核，无 003 授权。
+
+[002-R1A 报告](reports/002-R1A/REPORT.md) · [授权摘要](reports/002-R1A/TASK.md) · [来源锁](reports/002-R1A/lock.json) · [数据字典](reports/002-R1A/DATA.md) · [复核入口](tools/002-R1A/README.md)
+
+## 002-R1 历史快照
+
 **002-R1 真实评分和本地复算完成。** 五档各 161 题，主格式按冻结规则建议停止该假说。等待研究者与 ChatGPT 复核，未启动 003。
 
 [002-R1 报告](reports/002-R1/REPORT.md) · [匿名表与字典](reports/002-R1/DATA.md) · [资源与中断](reports/002-R1/RESOURCES.md) · [独立复算](tools/002-R1/README.md)

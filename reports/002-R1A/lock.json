@@ -1,0 +1,65 @@
+{
+ "id": "002-R1A",
+ "kind": "post_hoc_offline",
+ "attempt": 1,
+ "source": "1f10d539a2a264fd4acada670922b897e1de4714",
+ "snapshot": "56f08dd1537f3159f1ce94b7b9ec8403c767d513",
+ "task_sha256": "a3faa91f5e77776fa63005b475858c497e0e94ef337e69e2386b994b0bed1434",
+ "protocol_sha256": "55074c9a386e694bee226f3452f7380ad6e5da500f6220f3a73db1995cf2e6a8",
+ "source_lock_sha256": "43080138d1325395fce5f959697f4158951ddda1a73a8f32e301986914a9b77e",
+ "public_lock_sha256": "462bd02acfe23bc39a99d7341fd632bb5a49f259672f24c5b877f957f339e6ab",
+ "input_digests": {
+  "order": "6c3fa3dda0143efb580ffa9f312c4dae253fa0676c7976cba0c8c58dba107495",
+  "paths": "93338876b4dd52f4546daf1bb4ad40b9facba260c47fcf67b2b1893bc519c76a",
+  "structure": "51c8214a25df4cabfac9dafc93f964ca7dd7118e8b83cc3e0622e7e73de5d4e9",
+  "development": "5e558df508306813acc7732d6f134186cee9807d6296d6d9de597530d2766115"
+ },
+ "model_digests": {
+  "config.json": "660db3b73d788119c04535e48cf9be5f55bc3100841a718637ae695b442f27dd",
+  "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+  "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+  "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+  "model.safetensors": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b"
+ },
+ "start": "2026-12-27T05:13:57+08:00",
+ "deadline": "2026-12-27T06:13:57+08:00",
+ "frozen": "2026-12-27T05:14:58+08:00",
+ "cpu_threads": 2,
+ "target_MiB": 512,
+ "forward_calls": 0,
+ "deterministic": true,
+ "primary": [
+  "space:8",
+  "compact:8"
+ ],
+ "consistency": [
+  "space:0",
+  "compact:0"
+ ],
+ "historical_only": "space:32",
+ "certify": "lo strictly above all other hi",
+ "tv_cut": 0.05,
+ "tolerance": 1e-10,
+ "groups": [
+  "all",
+  "rest"
+ ],
+ "sensitivity": "descriptive only",
+ "prior_decision": "stop",
+ "missing": "no imputation",
+ "population": [
+  161,
+  62,
+  95,
+  66,
+  61
+ ],
+ "old_code": {
+  "records.py": "d50e9c4823cc1d55ceef6770ef1160a3db3fa066a682a1a1f4cf90a155bc647a",
+  "freeze.py": "1a913696de8f845ed335d5c9396ad855513517cc72ada20d49611fc445e11083",
+  "replay.py": "5eb97dd35402a51f111274fa734b0a6748f25db02c30ba5d01c4d9384f8d4f63",
+  "language.py": "f8dc7dc8718d548434f7c20a1da4af4dc0128c3703807216685993d77e3b6b72",
+  "calculus.py": "bf8fb41c2de2201df2c32f72010a1f202859d89d8801b7eb204af6892290438e",
+  "export.py": "5129e22c99853902d6182a5158286b78de0446dd6155909539e0a381051bc378"
+ }
+}

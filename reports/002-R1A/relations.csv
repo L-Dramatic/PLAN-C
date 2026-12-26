@@ -1,0 +1,11 @@
+group,planned,valid,families,relation,count,rate,represented_families
+all,161,161,62,a,154,0.9565217391304348,withheld
+all,161,161,62,b,0,0.0,0
+all,161,161,62,c,7,0.043478260869565216,withheld
+all,161,161,62,d,0,0.0,0
+all,161,161,62,e,0,0.0,0
+rest,66,66,61,a,63,0.9545454545454546,withheld
+rest,66,66,61,b,0,0.0,0
+rest,66,66,61,c,3,0.045454545454545456,withheld
+rest,66,66,61,d,0,0.0,0
+rest,66,66,61,e,0,0.0,0

@@ -1,0 +1,45 @@
+{
+ "records": 805,
+ "trajectory_histories": 16437,
+ "candidates": 458,
+ "formats": 2,
+ "order_mismatches": 0,
+ "distinct_envelopes": 805,
+ "max_existing_cache_error": 7.672545973003153e-07,
+ "original": [
+  1.0920226471722851e-17,
+  4.832359883570084e-06,
+  0,
+  0,
+  "stop"
+ ],
+ "space_identical": 161,
+ "S_identical": 322,
+ "phase_consistency": 322,
+ "triangles": 161,
+ "min_triangle_slack": 7.869419032753519e-09,
+ "new_forwards": 0,
+ "python": "3.14.0",
+ "wall": 3.30617790017277,
+ "cpu": 3.140625,
+ "compact_certified": 160,
+ "compact_C_matches": 161,
+ "compact_B_matches": 160,
+ "remaining_above": 9,
+ "min_threshold_distance": 0.0017863199168890453,
+ "old_strata_confirmed": true,
+ "independent": {
+  "verified": 805,
+  "maximum_absolute_error": 1.4099832412739488e-14,
+  "classes": {
+   "c": 7,
+   "a": 154
+  },
+  "switch_patterns": 1,
+  "reroute_patterns": 1,
+  "shared_patterns": 1,
+  "elapsed": 0.8761435998603702,
+  "cpu": 0.90625
+ },
+ "tests": 6
+}
