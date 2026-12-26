@@ -1,0 +1,11 @@
+budget,comparison,space,compact,n
+0,CB,identical,reroute,154
+0,CB,identical,switch,7
+0,CS,identical,identical,161
+0,SB,identical,reroute,154
+0,SB,identical,switch,7
+8,CB,identical,reroute,154
+8,CB,identical,switch,7
+8,CS,identical,identical,161
+8,SB,identical,reroute,154
+8,SB,identical,switch,7

@@ -1,0 +1,20 @@
+{
+ "lock_sha256": "462bd02acfe23bc39a99d7341fd632bb5a49f259672f24c5b877f957f339e6ab",
+ "controls": true,
+ "backend": true,
+ "integrity": true,
+ "trajectory": true,
+ "structures": 106933,
+ "S_questions": 52,
+ "B_questions": 58,
+ "exit_edges": 17960,
+ "math_checks": 14,
+ "mask_errors": 0,
+ "records": 805,
+ "failures": 0,
+ "masks": 17564,
+ "cached_checks": 39,
+ "max_probability_error": 7.672545973003153e-07,
+ "public_tests_linux": 5,
+ "checkpoint_replays": 805
+}

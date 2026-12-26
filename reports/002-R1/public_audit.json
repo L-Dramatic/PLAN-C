@@ -1,0 +1,95 @@
+{
+ "n": 161,
+ "families": 62,
+ "rest": 66,
+ "rest_families": 61,
+ "stages": [
+  {
+   "stage": "space:0",
+   "valid": 161,
+   "failed": 0,
+   "missing": 0,
+   "switches": {
+    "CS": 0,
+    "CB": 0,
+    "SB": 0
+   },
+   "G_K": [
+    1.0920226471722851e-17,
+    4.832359883570084e-06,
+    0,
+    0
+   ]
+  },
+  {
+   "stage": "space:8",
+   "valid": 161,
+   "failed": 0,
+   "missing": 0,
+   "switches": {
+    "CS": 0,
+    "CB": 0,
+    "SB": 0
+   },
+   "G_K": [
+    1.0920226471722851e-17,
+    4.832359883570084e-06,
+    0,
+    0
+   ]
+  },
+  {
+   "stage": "space:32",
+   "valid": 161,
+   "failed": 0,
+   "missing": 0,
+   "switches": {
+    "CS": 0,
+    "CB": 0,
+    "SB": 0
+   },
+   "G_K": [
+    1.0920226471722851e-17,
+    4.832359883570084e-06,
+    0,
+    0
+   ]
+  },
+  {
+   "stage": "compact:0",
+   "valid": 161,
+   "failed": 0,
+   "missing": 0,
+   "switches": {
+    "CS": 0,
+    "CB": 7,
+    "SB": 7
+   },
+   "G_K": [
+    0.0,
+    2.1906024157650127e-10,
+    0,
+    0
+   ]
+  },
+  {
+   "stage": "compact:8",
+   "valid": 161,
+   "failed": 0,
+   "missing": 0,
+   "switches": {
+    "CS": 0,
+    "CB": 7,
+    "SB": 7
+   },
+   "G_K": [
+    1.001020759907928e-17,
+    2.1906024157650127e-10,
+    0,
+    0
+   ]
+  }
+ ],
+ "primary": "space:32",
+ "decision": "stop"
+}

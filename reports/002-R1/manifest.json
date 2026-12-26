@@ -1,0 +1,157 @@
+{
+ "protocol": "../002/protocol.json",
+ "model": "Qwen/Qwen3-0.6B",
+ "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+ "dataset": "BFCL v3 Multiple 61fc0608cfd831fcfbbaa676ebdfef0ed963eeda",
+ "resources": {
+  "preflight": [
+   {
+    "time": "2026-12-27T03:15:04+08:00",
+    "available": 7030943744,
+    "required": 5068554240,
+    "stage": "preflight"
+   },
+   {
+    "time": "2026-12-27T03:16:13+08:00",
+    "available": 6572892160,
+    "required": 4397465600,
+    "stage": "tokenizer"
+   },
+   {
+    "time": "2026-12-27T03:36:25+08:00",
+    "available": 7007481856,
+    "required": 5068554240,
+    "stage": "preflight"
+   },
+   {
+    "time": "2026-12-27T03:36:39+08:00",
+    "available": 6610333696,
+    "required": 4397465600,
+    "stage": "tokenizer"
+   },
+   {
+    "time": "2026-12-27T03:51:22+08:00",
+    "available": 6982848512,
+    "required": 5068554240,
+    "stage": "preflight"
+   },
+   {
+    "time": "2026-12-27T03:51:35+08:00",
+    "available": 6603833344,
+    "required": 4397465600,
+    "stage": "tokenizer"
+   },
+   {
+    "time": "2026-12-27T04:17:11+08:00",
+    "available": 6249537536,
+    "required": 5068554240,
+    "stage": "preflight"
+   },
+   {
+    "time": "2026-12-27T04:17:25+08:00",
+    "available": 5703651328,
+    "required": 4397465600,
+    "stage": "tokenizer"
+   },
+   {
+    "time": "2026-12-27T04:30:05+08:00",
+    "available": 6013140992,
+    "required": 5068554240,
+    "stage": "preflight"
+   },
+   {
+    "time": "2026-12-27T04:30:19+08:00",
+    "available": 5507960832,
+    "required": 4397465600,
+    "stage": "tokenizer"
+   }
+  ],
+  "usage": [
+   {
+    "stage": "setup",
+    "start": "2026-12-27T03:11:21+08:00",
+    "peak_rss": 138395648,
+    "min_available": 6666592256,
+    "peak_disk": 2107817984,
+    "exit": 1,
+    "end": "2026-12-27T03:12:19+08:00",
+    "elapsed": 57.262886309999885
+   },
+   {
+    "stage": "setup",
+    "start": "2026-12-27T03:13:41+08:00",
+    "peak_rss": 122089472,
+    "min_available": 6959558656,
+    "peak_disk": 3731697664,
+    "exit": 0,
+    "end": "2026-12-27T03:14:29+08:00",
+    "elapsed": 48.08546594600011
+   },
+   {
+    "stage": "score",
+    "start": "2026-12-27T03:14:58+08:00",
+    "peak_rss": 6189694976,
+    "min_available": 832143360,
+    "peak_disk": 3737899008,
+    "exit": -15,
+    "end": "2026-12-27T03:34:29+08:00",
+    "elapsed": 1171.4009858049994
+   },
+   {
+    "stage": "score",
+    "start": "2026-12-27T03:36:18+08:00",
+    "peak_rss": 6188929024,
+    "min_available": 837644288,
+    "peak_disk": 3739471872,
+    "exit": -15,
+    "end": "2026-12-27T03:50:08+08:00",
+    "elapsed": 830.1341209739994
+   },
+   {
+    "stage": "score",
+    "start": "2026-12-27T03:51:16+08:00",
+    "peak_rss": 5738999808,
+    "min_available": 828190720,
+    "peak_disk": 3748433920,
+    "exit": -15,
+    "end": "2026-12-27T04:15:54+08:00",
+    "elapsed": 1478.0107236290005
+   },
+   {
+    "stage": "score",
+    "start": "2026-12-27T04:17:03+08:00",
+    "peak_rss": 5249241088,
+    "min_available": 826761216,
+    "peak_disk": 3749732352,
+    "exit": -15,
+    "end": "2026-12-27T04:28:55+08:00",
+    "elapsed": 712.0505900930002
+   },
+   {
+    "stage": "score",
+    "start": "2026-12-27T04:29:59+08:00",
+    "peak_rss": 3815546880,
+    "min_available": 2217852928,
+    "peak_disk": 3754233856,
+    "exit": 0,
+    "end": "2026-12-27T04:44:38+08:00",
+    "elapsed": 879.4803955199986
+   }
+  ],
+  "cloud_download": 1992777794,
+  "project_upload": 127689,
+  "project_return": 3662373,
+  "returned_files": 1010,
+  "checkpoints_reused": 1401,
+  "terminal": "2026-12-27T04:44:36+08:00",
+  "estimate_first_three": [
+   12617.295697619333,
+   2.1795988873545866,
+   2.105926857990198,
+   12284.138162040632,
+   2945.0391987472817
+  ]
+ },
+ "setup1_wheels_sha256": "92c58c0340596b6cb1b3bbc5bff18c409ce67d3d4d61b5b3fa966f4cce312bb6",
+ "setup2_wheels_sha256": "ab65e16c67a5f82e9568f7b9f673b8dccf39f66c84ec4e83d32db018900c09e1"
+}

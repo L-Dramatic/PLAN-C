@@ -1,5 +1,15 @@
 # 当前交接
 
+2026-12-27 北京时间。**002-R1 五档完成，主格式触发停止判据。** 主格式 C/B 贪心切换 0/161，紧凑格式 7/161。仅限同一短名称语言上的无标签行为。两核临时实例已回传、停机和删除。四次进程中断均有同锁恢复记录，信号来源未确定。
+
+[002-R1 报告](reports/002-R1/REPORT.md) · [匿名表与字典](reports/002-R1/DATA.md) · [资源与中断](reports/002-R1/RESOURCES.md) · [独立复算](tools/002-R1/README.md)
+
+用 `git log -1 --format=%H -- reports/002-R1/REPORT.md` 固定本轮研究提交。先查[授权摘要](reports/002-R1/TASK.md)、[原协议](reports/002/protocol.json)、[执行锁](reports/002-R1/lock.json)、[检查](reports/002-R1/checks.json)、[匿名输入](reports/002-R1/bounds.csv)和[清单](reports/002-R1/FILES.csv)，独立复算后再看报告。最高完整主档为 space 32。等待研究者和 ChatGPT 复核，未进入 003。
+
+[交流索引](对话记录/INDEX.md)独立维护。此前中断交流提交 af39c13d91e15619b174ae6c7ecbeebc83b07ef0，仅变更记录和索引。当前回合以结束后实际回执为准。
+
+## 002 历史交接快照
+
 2026-12-22。**002 结构核验完成，真实评分受阻，主判未决。** 研究者已确认 001 通过 ChatGPT 独立复核。基线为 [05ce2f5e380e92d6642dd94ba8e6893abd38c7cf](https://github.com/L-Dramatic/PLAN-C/commit/05ce2f5e380e92d6642dd94ba8e6893abd38c7cf)。用 `git log -1 --diff-filter=A --format=%H -- reports/002/REPORT.md` 定位 002 研究提交。
 
 1. 对照[授权摘要](reports/002/TASK.md)、[冻结协议](reports/002/protocol.json)、[执行锁](reports/002/lock.json)、[清单](reports/002/manifest.json)和[资源证据](reports/002/RESOURCES.md)。

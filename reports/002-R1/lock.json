@@ -1,0 +1,67 @@
+{
+ "base": "c6375686b0bcdcc47f220c1ba7c644d1703a9bbc",
+ "protocol": "55074c9a386e694bee226f3452f7380ad6e5da500f6220f3a73db1995cf2e6a8",
+ "task": "f05ebf0c773c28f2fc93976cb2040dd44c8fce7b4d69b9417d89efeea7ba7df3",
+ "attempt": 1,
+ "source_lock_sha256": "43080138d1325395fce5f959697f4158951ddda1a73a8f32e301986914a9b77e",
+ "locked_at": "2026-12-27T03:15:04+08:00",
+ "deadline": {
+  "start": "2026-12-27T03:07:41+08:00",
+  "end": "2026-12-27T15:07:41+08:00",
+  "stop_scoring": "2026-12-27T14:22:41+08:00"
+ },
+ "changes": "Linux CPU, isolated paths, clock, memory and process guards, lock, trajectory checks, export",
+ "budget": {
+  "rss": 8589934592,
+  "disk": 8589934592,
+  "download": 3221225472
+ },
+ "python": "3.12.3",
+ "system": "Linux x86_64",
+ "threads": {
+  "torch": 2,
+  "other": 1
+ },
+ "seed": 20261222,
+ "model": {
+  "config.json": "660db3b73d788119c04535e48cf9be5f55bc3100841a718637ae695b442f27dd",
+  "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+  "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+  "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+  "model.safetensors": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b"
+ },
+ "inputs": {
+  "order": "6c3fa3dda0143efb580ffa9f312c4dae253fa0676c7976cba0c8c58dba107495",
+  "paths": "93338876b4dd52f4546daf1bb4ad40b9facba260c47fcf67b2b1893bc519c76a",
+  "structure": "51c8214a25df4cabfac9dafc93f964ca7dd7118e8b83cc3e0622e7e73de5d4e9",
+  "development": "5e558df508306813acc7732d6f134186cee9807d6296d6d9de597530d2766115"
+ },
+ "wheels_sha256": "ab65e16c67a5f82e9568f7b9f673b8dccf39f66c84ec4e83d32db018900c09e1",
+ "pip": "25.1.1",
+ "patch": {
+  "synthetic.py": "59214276abdc55cbd5b4577eb1706eb9d6159d6fbf02708539e26c34758a33ce",
+  "calculus.py": "bf8fb41c2de2201df2c32f72010a1f202859d89d8801b7eb204af6892290438e",
+  "export.py": "5129e22c99853902d6182a5158286b78de0446dd6155909539e0a381051bc378",
+  "language.py": "f8dc7dc8718d548434f7c20a1da4af4dc0128c3703807216685993d77e3b6b72",
+  "exit_masks.py": "67d0cc2fe3937e18a1d5c8dd83d2aad4d31836b5506eef8a2cb09a89804b7179",
+  "run.py": "f5fcdf85a3909c3b4f699bac8e4270b63e92ab2df34428c6f6839f06b4981290",
+  "controls.py": "23d4808fc3fa3be04b7bbca1fb76c47b76cd168d988855d7344d1ef09a57bebb",
+  "structure.py": "6b57e719aaaeb3b579b5e2419e569ecd8d7fa8ee7b5069d9a00879b3d329a9d5",
+  "watch.py": "aafa70f14cc188b8a2bd5964ff6afdfa5128c0f8c4bdbe7946a18916b433ce42",
+  "audit_structure.py": "1e8db2e08b7223a89a2c3c367bb7dd379ad2515c682402c97361ce52e444177f",
+  "probe.py": "6dfba5f41c89b89cd53994b10177355b52b588ce63f89e8238c273252b18ab21",
+  "records.py": "d50e9c4823cc1d55ceef6770ef1160a3db3fa066a682a1a1f4cf90a155bc647a",
+  "test_public.py": "7eb6d5e236d337d9535f1cd483c5827fa1a33da4af05d384eec4e1fd01b411b9",
+  "weights.py": "ac04c61582615e4e92fc0aca3ceda542f702439a110ca15dd3f7edecaf3b1fab",
+  "bootstrap.py": "819842d576cd2743b3d32663103df36cddb4d17858432aa5b64639f435f3b9e2",
+  "audit_exits.py": "bb025d1ecc53196291e6e10ab3f527c0dc12543b634ce1774c03c0f05c29c120",
+  "setup_cpu.py": "63c1feeefc89e6b6026c9e80a498e090e1c6180550cbd77c1ef0140f8b241cd8",
+  "verify_public.py": "addb25f2d00beee631e2cac7d54a9b6bcc0d635a5c72e820e4357a8f052f7c85",
+  "freeze.py": "1a913696de8f845ed335d5c9396ad855513517cc72ada20d49611fc445e11083"
+ },
+ "post_run_tools": [
+  "replay.py",
+  "breakdown.py",
+  "verify_public.py"
+ ]
+}
