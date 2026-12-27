@@ -1,0 +1,143 @@
+{
+  "correct": {
+    "E": 154,
+    "I": 111,
+    "I.g": 199,
+    "L4.I": 185,
+    "L4.N": 181,
+    "N": 76,
+    "N.g": 197,
+    "N.m": 197,
+    "frequency": 164,
+    "joint": 194,
+    "position": 198
+  },
+  "gates": {
+    "N.g": {
+      "criteria": [
+        true,
+        true,
+        true
+      ],
+      "domain": {
+        "Buses": -1,
+        "Flights": -3,
+        "Homes": 10,
+        "Hotels": 9,
+        "Restaurants": 1
+      },
+      "drop": {
+        "Buses": 17,
+        "Flights": 19,
+        "Homes": 6,
+        "Hotels": 7,
+        "Restaurants": 15
+      },
+      "passes": true,
+      "vs_I": -2,
+      "vs_I_nonempty": 4,
+      "vs_L4": 16,
+      "vs_L4_nonempty": 16
+    },
+    "N.m": {
+      "criteria": [
+        true,
+        true,
+        true
+      ],
+      "domain": {
+        "Buses": -1,
+        "Flights": -3,
+        "Homes": 10,
+        "Hotels": 9,
+        "Restaurants": 1
+      },
+      "drop": {
+        "Buses": 17,
+        "Flights": 19,
+        "Homes": 6,
+        "Hotels": 7,
+        "Restaurants": 15
+      },
+      "passes": true,
+      "vs_I": -2,
+      "vs_I_nonempty": 4,
+      "vs_L4": 16,
+      "vs_L4_nonempty": 16
+    },
+    "joint": {
+      "criteria": [
+        true,
+        true,
+        false
+      ],
+      "domain": {
+        "Buses": -3,
+        "Flights": -1,
+        "Homes": 9,
+        "Hotels": 8,
+        "Restaurants": 0
+      },
+      "drop": {
+        "Buses": 16,
+        "Flights": 14,
+        "Homes": 4,
+        "Hotels": 5,
+        "Restaurants": 13
+      },
+      "passes": false,
+      "vs_I": -5,
+      "vs_I_nonempty": -3,
+      "vs_L4": 13,
+      "vs_L4_nonempty": 9
+    },
+    "position": {
+      "criteria": [
+        true,
+        false,
+        false
+      ],
+      "domain": {
+        "Buses": -3,
+        "Flights": 0,
+        "Homes": 8,
+        "Hotels": 13,
+        "Restaurants": -1
+      },
+      "drop": {
+        "Buses": 20,
+        "Flights": 17,
+        "Homes": 9,
+        "Hotels": 4,
+        "Restaurants": 18
+      },
+      "passes": false,
+      "vs_I": -1,
+      "vs_I_nonempty": -4,
+      "vs_L4": 17,
+      "vs_L4_nonempty": 8
+    }
+  },
+  "recovery": {
+    "field_shift": {
+      "opened": 6,
+      "passes": false,
+      "recalled": 55
+    },
+    "global_shift": {
+      "opened": 16,
+      "passes": false,
+      "recalled": 56
+    },
+    "orig": {
+      "opened": 0,
+      "passes": true,
+      "recalled": 62
+    },
+    "raw": {
+      "opened": 0,
+      "passes": false,
+      "recalled": 0
+    }
+  }
+}
