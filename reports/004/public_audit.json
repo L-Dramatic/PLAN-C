@@ -1,0 +1,60 @@
+{
+  "correct": {
+    "O": 112,
+    "F": 60,
+    "H": 52,
+    "H_rate": 0.4642857142857143,
+    "by_tool": [
+      6,
+      6,
+      7,
+      6,
+      7,
+      7,
+      7,
+      6
+    ],
+    "positive": 8,
+    "drop_largest": 45,
+    "always": 0,
+    "never": 0,
+    "mixed": 112
+  },
+  "keys": {
+    "O": 112,
+    "F": 60,
+    "H": 52,
+    "H_rate": 0.4642857142857143,
+    "by_tool": [
+      6,
+      6,
+      7,
+      6,
+      7,
+      7,
+      7,
+      6
+    ],
+    "positive": 8,
+    "drop_largest": 45,
+    "always": 0,
+    "never": 0,
+    "mixed": 112
+  },
+  "scores": {
+    "RAB": 48,
+    "RBA": 46,
+    "ARB": 36,
+    "ABR": 30,
+    "BRA": 37,
+    "BAR": 33,
+    "U": 32,
+    "display": 53,
+    "vote": 60,
+    "literal": 19
+  },
+  "gap": {
+    "vote": 52,
+    "literal": 93
+  }
+}

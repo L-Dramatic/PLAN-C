@@ -1,0 +1,58 @@
+{
+  "base": "26cf23026e53f7fdb3b68d4a14e4011810b9df7a",
+  "prior": "d6ad61d5ef468a4e7ba4d8ed89747a94e0a53acd",
+  "task_sha256": "cf2d5f0df5a0c758ec25f12c3938e436f45c97de68b811daa772f8c3423e4f3d",
+  "generator": "757fc6fdc2a0933c0adbf24090439d27dfa5605238fa3f5724b26632b4a19eef",
+  "input": "286f5e0bf1391088b105c8025770b64de35da58bccc2adb47b3302eee0a6a6d0",
+  "answers": "73dd0bf1c62170221244f6fffbc0c42ba5d07d61f7345d04d4fac895c2a25f68",
+  "layout": "32b7770379aecaa376a2ad8ff7596485faf7ba6a649b337d7bfd370e27deda4c",
+  "run_lock": "caa38f43384cbe694e2078daf5da9e5f1957183559c7dc0970454a11d525e5a8",
+  "frozen_bjt": "2026-12-27T07:31:21+08:00",
+  "start": 1798327485,
+  "end": 1798349085,
+  "stop_scoring": 1798347285,
+  "model": "Qwen/Qwen3-0.6B",
+  "files": {
+    "config.json": "660db3b73d788119c04535e48cf9be5f55bc3100841a718637ae695b442f27dd",
+    "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+    "model.safetensors": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b"
+  },
+  "template": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+  "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "seed": 20261227,
+  "language": "six ordered subsequences and exact union, all ordinary tokenizations plus EOS",
+  "order": [
+    "RAB",
+    "RBA",
+    "ARB",
+    "ABR",
+    "BRA",
+    "BAR"
+  ],
+  "inference": "FP32 eager CPU eval deterministic max logit then min token id, non-thinking",
+  "sample_order": "ascending SHA256(UTF8 user), text tie",
+  "budget": "fixed 6, U, all 63. O F H. thresholds 6 3 3 6. no next. CPU 2 7.8 GiB. 3 download 8 disk",
+  "thresholds": {
+    "near": 0.0001,
+    "full_H": 6,
+    "full_tools": 3,
+    "key_tools": 3,
+    "better_dynamic_gap": 6
+  },
+  "code": {
+    "src/watch.py": "27d02274dcc1a7bb36d5d33bd3ca16d2c710d02646cf6d4b47f68189e0c4c877",
+    "src/bootstrap.py": "819842d576cd2743b3d32663103df36cddb4d17858432aa5b64639f435f3b9e2",
+    "src/setup_cpu.py": "11e54a765bece6235316fd24e5601b25c6e054c969f3214f764c8bf54873e3ec",
+    "src/linux312.json": "ab65e16c67a5f82e9568f7b9f673b8dccf39f66c84ec4e83d32db018900c09e1",
+    "src/weights.py": "d9a426947533d80a794632962797c4a9cc2e2921d1a43d9d7835ed0bfa64d5d9",
+    "src/core.py": "352d3ed455396020ffdc8b776727c47c6a94661582b4dbad46cf1478fb4a95bd",
+    "src/backend.py": "d0f57886167bbdc67867b6551068468952204922709990dfeccb993dc6f23bcb",
+    "src/run.py": "bb2e5df29b1b889597d4346f54b18ef337cabb91175cf1b933622a2469143baa",
+    "clock.json": "a478d5739cf6a83cd6495cc1360a1fbe62213f1d55886bb034b2e8638174f5fe",
+    "config.json": "f2a9a3a0aa40bbe91c8a074f15551429e961e645efd69a5224950ae2e466b97f",
+    "input.json": "286f5e0bf1391088b105c8025770b64de35da58bccc2adb47b3302eee0a6a6d0",
+    "layout.json": "32b7770379aecaa376a2ad8ff7596485faf7ba6a649b337d7bfd370e27deda4c"
+  }
+}

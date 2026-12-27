@@ -1,0 +1,40 @@
+{
+  "tools": 8,
+  "requests": 112,
+  "pairs": 48,
+  "negative": 16,
+  "optional_requested": 128,
+  "optional_absent": 96,
+  "seven_equal_inputs": 112,
+  "ordinary_byte_coverage": 256,
+  "synthetic_exhaustive": 4725,
+  "positive_negative_H": [
+    1,
+    0
+  ],
+  "preflight": {
+    "masks": 22786,
+    "schema_candidates": 528,
+    "schema_accepted": 144,
+    "schema_diff": 0,
+    "invalid": 32,
+    "invalid_accepted": 0
+  },
+  "direct": 784,
+  "unresolved": 0,
+  "live_masks": 11987,
+  "mask_differences": 0,
+  "uncached_checks": 329,
+  "uncached_conflicts": 0,
+  "near": 0,
+  "union_matches": 112,
+  "offline": 7056,
+  "offline_conflicts": 0,
+  "identical_path_conflicts": 0,
+  "trace_independent": 672,
+  "errors_with_unknown_reachability": 0,
+  "first_question_checks": 8,
+  "evidence_verified": 122,
+  "remote_compute_deleted": true,
+  "paid": false
+}
