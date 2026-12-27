@@ -1,0 +1,7 @@
+score,scope,n,both,left,right,neither,orig_extra,orig_ok,orig_wrong,forced_extra,forced_ok,forced_wrong
+g,all,448,0,62,0,386,121,17,1,1,22,0
+b,all,448,1,18,0,429,120,61,1,1,21,0
+m,all,448,0,62,0,386,121,17,1,1,22,0
+g,same_value,23,0,23,0,0,0,0,0,1,22,0
+b,same_value,23,1,6,0,16,1,15,0,1,21,0
+m,same_value,23,0,23,0,0,0,0,0,1,22,0

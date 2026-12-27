@@ -1,0 +1,2 @@
+near_calls,near_tokens,prompts,prompt_tokens,forward,tokens,cold_paths,cold_tokens,cold_positions,paths,generated,nominal_input,shared_steps,seconds,peak_kib,IA,IB,N
+0,0,672,210958,8795,219081,35,11180,353,1120,11323,344834,2528,4787.153814077377,3436696,1463.7071516513824,1493.0806703567505,1830.2297151088715

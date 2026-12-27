@@ -1,0 +1,87 @@
+{
+  "all": {
+    "E": 154,
+    "I": 111,
+    "L4.I": 185,
+    "L4.N-BA": 181,
+    "N-BA": 76,
+    "X.I": 172,
+    "X.L4.I": 168,
+    "X.b": 155,
+    "X.g": 154,
+    "X.m": 154,
+    "b": 161,
+    "frequency": 166,
+    "g": 199,
+    "m": 199,
+    "oracle.I": 220,
+    "oracle.N-BA": 221,
+    "oracle.X.I": 173
+  },
+  "boundary_alarm": true,
+  "empty": {
+    "E": 154,
+    "I": 67,
+    "L4.I": 146,
+    "L4.N-BA": 143,
+    "N-BA": 47,
+    "X.I": 153,
+    "X.L4.I": 154,
+    "X.b": 154,
+    "X.g": 154,
+    "X.m": 154,
+    "b": 150,
+    "frequency": 146,
+    "g": 149,
+    "m": 149,
+    "oracle.I": 154,
+    "oracle.N-BA": 154,
+    "oracle.X.I": 154
+  },
+  "gain": {
+    "E": 45,
+    "I": 88,
+    "L4.I": 14,
+    "L4.N-BA": 18,
+    "N-BA": 123,
+    "frequency": 33
+  },
+  "main": true,
+  "nonempty": {
+    "E": 0,
+    "I": 44,
+    "L4.I": 39,
+    "L4.N-BA": 38,
+    "N-BA": 29,
+    "X.I": 19,
+    "X.L4.I": 14,
+    "X.b": 1,
+    "X.g": 0,
+    "X.m": 0,
+    "b": 11,
+    "frequency": 20,
+    "g": 50,
+    "m": 50,
+    "oracle.I": 66,
+    "oracle.N-BA": 67,
+    "oracle.X.I": 19
+  },
+  "old": {
+    "I": 54,
+    "b": 78,
+    "frequency": 81,
+    "g": 103,
+    "m": 103
+  },
+  "position_advantage": true,
+  "robust": {
+    "L4.I": {
+      "min_drop": 3,
+      "positive": 4
+    },
+    "L4.N-BA": {
+      "min_drop": 4,
+      "positive": 4
+    }
+  }
+}

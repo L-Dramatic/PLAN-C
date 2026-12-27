@@ -1,5 +1,11 @@
 # plan-c
 
+**007 已完成，等待研究者与 ChatGPT 独立复核。** 006 已复核，动态选序主方法路线正式结束。保留 003 的停止和 005 的原始筛查判断。007 只使用同一数据来源与七个原服务的新对话。旧阈值在原分词条件下答对 199/224，比两条词面过滤分别多 14、18 题，达到迁移投入线。强制分词边界后所有非空候选均被原阈值删除，非空目标 0/70，触发敏感性警报。专用实例回收已核验，未启动 008。
+
+[007 摘要](reports/007/TASK.md) · [冻结与修复](reports/007/lock.json) · [复算入口](tools/007/README.md) · [数据字典](reports/007/DATA.md) · [主表](reports/007/summary.csv) · [配对](reports/007/paired.csv) · [边界变化](reports/007/changes.csv) · [保留翻转](reports/007/flips.csv) · [资源](reports/007/RESOURCES.md) · [报告](reports/007/REPORT.md)
+
+## 006 历史快照
+
 **006 本机离线复核完成，等待研究者和 ChatGPT 独立复核。** 005 已验收，保留 P 通过、Q 未通过及 003 历史停止决定。本轮没有新增模型前向。L4 下 N-BA 和 I 过滤均对 83/112，逐题覆盖 P* 的 82 题。非空 P 的 G 为 5，去公交为 0。主层分差在 5 个服务字段、3 个有效领域上等权 AUC 为 296/297，但全部 79 处分差均与普通前两名分差相等。仅为已见样本追查，尚未授权新实验。未启动 007。
 
 [006 摘要](reports/006/TASK.md) · [锁](reports/006/lock.json) · [实现与复算](tools/006/README.md) · [数据字典](reports/006/DATA.md) · [主表](reports/006/summary.csv) · [配对](reports/006/pairs.csv) · [字段胜负](reports/006/fields.csv) · [领域核验](reports/006/auc.csv) · [资源和异常](reports/006/RESOURCES.md) · [报告](reports/006/REPORT.md)

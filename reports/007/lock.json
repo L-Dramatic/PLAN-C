@@ -1,0 +1,83 @@
+{
+  "task": "df16481c3bd837f046ea545f25a4fcf2ed980eadba178874fade9adf8bec8802",
+  "base": "68c3d1603b4893152e2c83dcf510dde3fbe02e59",
+  "old005": "c6dc50429093c2725aa805d432b4ed7470cb8932",
+  "old006": "4e7608a9bf3cdf0fee98eada85a505a390af5c40",
+  "prior_tasks": [
+    "353db5e5b3e108cbdbacd8aab15e1833d7208840f5478bc0f3a10cd44b096e1e",
+    "e02f26b8fa86e51c503e3ba2cfe6171d5f30132b28333950e578661b086c756d"
+  ],
+  "source": "e852981ae34990f4358979625854259302feaa78",
+  "source_manifest": "3aee1ff595e8fd87ba5dd0d0575dc2fa53c75421312937df902122af1e82556a",
+  "code": {
+    "boundary.py": "577b85edcbdaf00ef7faf9b8397b0e2b242a7cfb02568aedc76da5d4be3b5dbd",
+    "evaluate.py": "f9b557366d93d613cb35d40a3e2017eed244f2562160a005d525db1bea194d43",
+    "fit.py": "5ffcfdd30e6c5bf21fbafc9db448aaf4ec71efb97407d895012cb81eadc88501",
+    "predict.py": "6204d66e4c3066ac581a843573721ec4ded318d0735ab9d1d385a0cd1641d7fb",
+    "run.py": "b4ca9d7d26c47af88f207c2877fb9f66fa4e9009492b151dd639841cd6e8a219",
+    "select_new.py": "891b1f265452a5c2617084b473a857ee0f0d43511b39a849c77d67eb33da0102",
+    "test_rules.py": "508b029c6a777f3bda0f23dffc5510ef140be97ab6ca1150a4979ff34bee3270",
+    "verify_public.py": "a2d3530d291b0a593eb5904917ad8bf241a412e34ea3dc335b8e8e33389ff047"
+  },
+  "shared": {
+    "bootstrap.py": "819842d576cd2743b3d32663103df36cddb4d17858432aa5b64639f435f3b9e2",
+    "setup_cpu.py": "e116ec9347b62507d2f3f22390b452f2127a3a5a273df8b4e1d336ea9fd864f9",
+    "linux312.json": "ab65e16c67a5f82e9568f7b9f673b8dccf39f66c84ec4e83d32db018900c09e1",
+    "weights.py": "d9a426947533d80a794632962797c4a9cc2e2921d1a43d9d7835ed0bfa64d5d9",
+    "core.py": "8edbc6f40ac69cbbcc6c5bae50e0d300166603d307aa1ec9be59e1f1f8b53ec8",
+    "protocol.py": "9c3b2f97ca972e218d439ed6a5b0bf48b5cc4ec752a00746687ead39d6578970",
+    "backend.py": "df635e98cda68ea4ac7bb700637dd168310a10c51a12dd9aa57b722b7a0a2e2f",
+    "watch.py": "fb9fa94d8fceae617f60f745a898b12348e6f997854a8b1b454a37069f4b16bc",
+    "rebuild.py": "d981994a69a5a306ac18e6da070779cf99d1c01fbbbc7cce29ffe74f95bb9899",
+    "controls.py": "801dfd81d2f93e224aa0d6439b7b59accddde01097cb65c7212f362a130d628e"
+  },
+  "shared006": {
+    "generate.py": "6781104e904d14da806db30616597e34f4e43b21bc1f4562d211e91c2a8eadd6",
+    "rules.py": "99c0a5210b745f75887f850ebb3c63c1b4666e34b20d00a7a7732c42734d4598",
+    "diagnosis.py": "d8080f360410c0adc08aa4aebcd13a208e7556414906a62ab265bd0071fe5941",
+    "margin.py": "4f07d10c3f7be8fad337e9854654489982e5cb11f125d2e7467cfa53f730c0e1"
+  },
+  "clock": {
+    "start": 1798388088,
+    "stop_scoring": 1798407888,
+    "end": 1798409688
+  },
+  "cpu": 2,
+  "peak_GiB": 7.8,
+  "disk_GiB": 8,
+  "download_GiB": 3,
+  "model": "Qwen/Qwen3-0.6B",
+  "config": {
+    "files": {
+      "config.json": "660db3b73d788119c04535e48cf9be5f55bc3100841a718637ae695b442f27dd",
+      "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+      "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+      "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+      "model.safetensors": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b"
+    },
+    "template": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+    "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+    "seed": 20261227,
+    "stop": 1798407888,
+    "prior_bytes": 0
+  },
+  "template": "93741f1e58626ee86d710c0940b32815c60d0061060ce36cc6fd4d18160330d7",
+  "frozen": "2026-12-28T00:23:10.862202+08:00",
+  "policy": [
+    "CPU float32 eager eval, deterministic, no thinking, min id ties, EOS 151645, XGrammar 0.2.3",
+    "old I strings only, global strict gt, minimize FP+FN then FP then largest threshold; b minimum gap, m uses g; majority strict",
+    "SHA256 PLAN-C-007|k then k; disjoint source and folded, 7 x 32, no substitutions",
+    "IA IB N-BA and two forced boundaries; full cold per service, near gap <=1e-4",
+    "primary g object exact; >=12 over each E I N-BA L4.I L4.N-BA frequency, both L4 nonempty strict, extra below I, >=3 positive domains and positive all deletions vs both L4",
+    "g vs b >=5 and nonempty not worse; X.g > X.L4.I overall and nonempty, g minus X.g <12 or alarm",
+    "Random(7) joint 10000 service blocks 32, order stats 250 and 9750"
+  ],
+  "repair": {
+    "at": 1798395133.7739763,
+    "initial_lock": "634c67c9a0b68e46092e2a6ef0dfcdd417090e252fc570f3f330098731077fc0",
+    "initial_predict": "a67447844cc85ece3f0c2bd6d8e9e34627e40f53f83b77693e8a5540b88dcdc8",
+    "new_predict": "6204d66e4c3066ac581a843573721ec4ded318d0735ab9d1d385a0cd1641d7fb",
+    "scope": "Before labels, normalize zero counts for cost consistency check only. No prediction or input changes."
+  },
+  "supplemental_audit": "653bd93ce426318dc593f9d3939c76a019b312f40bbda5478bc786762c3abd7f"
+}
