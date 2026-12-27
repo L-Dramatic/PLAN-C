@@ -1,0 +1,53 @@
+{
+  "additional_branch": false,
+  "association": {
+    "F_AB": {
+      "active_domains": 5,
+      "min_deleted": -0.5,
+      "pass_screen": false,
+      "positive": 3
+    },
+    "F_BA": {
+      "active_domains": 3,
+      "min_deleted": 1.45,
+      "pass_screen": true,
+      "positive": 3
+    },
+    "g_AB": {
+      "active_domains": 5,
+      "min_deleted": -1.4,
+      "pass_screen": false,
+      "positive": 2
+    },
+    "g_BA": {
+      "active_domains": 3,
+      "min_deleted": -0.3,
+      "pass_screen": false,
+      "positive": 2
+    }
+  },
+  "explains_AB_loss": true,
+  "matrix": {
+    "007_F.AB.BA": 193,
+    "007_F.BA.BA": 203,
+    "007_J.AB.BA": 189,
+    "007_J.BA.BA": 194,
+    "007_K.AB.BA": 193,
+    "007_K.BA.BA": 197,
+    "009_F.AB.AB": 113,
+    "009_F.AB.BA": 121,
+    "009_F.BA.AB": 103,
+    "009_F.BA.BA": 129,
+    "009_J.AB.AB": 112,
+    "009_J.AB.BA": 125,
+    "009_J.BA.AB": 113,
+    "009_J.BA.BA": 124,
+    "009_K.AB.AB": 113,
+    "009_K.AB.BA": 122,
+    "009_K.BA.AB": 103,
+    "009_K.BA.BA": 127
+  },
+  "pair_rows": 946,
+  "stable_007": false,
+  "summary_rows": 1144
+}

@@ -1,5 +1,11 @@
 # 当前交接
 
+**010 已完成，等待研究者与 ChatGPT 独立复核。** 009 已验收，主检验未通过，机制筛查通过。维持暂停固定阈值稳定迁移及停止固定前键直接改后键主方法的决定。010 仅做历史事后复核。AB 同序逐字段校准从 103 提至 113，仍低于 L4 的 116 与 BA 同序的 129。007 总分上升而非空下降。固定 g 两方向均未达到跨领域线，原 F 的 BA 敏感性通过。逐题中心未过观察线。无新增模型前向。未授权 011。
+
+从 009 交流快照 3bccf57041d5714f3819f5d53d8fd2043787e6f8 起核对 main 和[交流索引](对话记录/INDEX.md)。研究与交流按各自路径查提交，分别以远端回读为准。固定同一快照，依次检查 [010 摘要](reports/010/TASK.md)、[来源](reports/010/SOURCE.md)、[冻结](reports/010/lock.json)、[代码与核验命令](tools/010/README.md)、[文件清单](reports/010/FILES.csv)、[字典](reports/010/DATA.md)、[交叉矩阵](reports/010/matrix.csv)、[前文效应](reports/010/effect.csv)、[资源与异常](reports/010/RESOURCES.md)，最后读[报告](reports/010/REPORT.md)。
+
+## 以下为 009 交接时的历史快照
+
 **009 已完成，等待研究者与 ChatGPT 独立复核。** 008 已验收。保留历史判定。009 主检验未通过，按原判据暂停当前迁移主张。新对话中 BA.g 全对 124/140，较 L4.BA 多 7 题，但只有两个领域净增，删除酒店后净差为 0。去掉预先指定两服务后净差 +2。旧题逐字段校准答对 129/140。首键干预使无状态后键过滤后多填净增 41/238，达到独立机制筛查线。专用实例已停止和删除。没有进入 010。
 
 [009 摘要](reports/009/TASK.md) · [008 勘误](reports/009/ERRATA.md) · [来源](reports/009/SOURCE.md) · [冻结与修复](reports/009/lock.json) · [公开复算](tools/009/README.md) · [主表](reports/009/summary.csv) · [配对](reports/009/paired.csv) · [机制](reports/009/mechanism.csv) · [数据字典](reports/009/DATA.md) · [资源与异常](reports/009/RESOURCES.md) · [检查](reports/009/checks.json) · [清单](reports/009/FILES.csv) · [报告](reports/009/REPORT.md)

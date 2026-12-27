@@ -1,0 +1,118 @@
+{
+  "cloud": 0,
+  "cores_limit": 2,
+  "cpu_s": 10.296875,
+  "downloads_data_weights": 0,
+  "elapsed_to_last_test_s": 741.497644662857,
+  "local_before_staging_bytes": 17534049,
+  "model_loads": 0,
+  "new_forwards": 0,
+  "paid": 0,
+  "steps": [
+    {
+      "attempt": 1,
+      "cpu": 0.078125,
+      "exit": 0,
+      "name": "test_rules",
+      "start": 1798409963.1282952,
+      "wall": 0.3851161003112793
+    },
+    {
+      "attempt": 1,
+      "cpu": 0.25,
+      "exit": 0,
+      "name": "evidence_freeze",
+      "start": 1798409963.5138526,
+      "wall": 0.27553796768188477
+    },
+    {
+      "attempt": 1,
+      "cpu": 1.09375,
+      "exit": 0,
+      "name": "oldfit",
+      "start": 1798409963.789787,
+      "wall": 1.158247470855713
+    },
+    {
+      "attempt": 1,
+      "cpu": 0.25,
+      "exit": 0,
+      "name": "evidence_stage",
+      "start": 1798409964.9486387,
+      "wall": 0.330855131149292
+    },
+    {
+      "attempt": 1,
+      "cpu": 2.390625,
+      "exit": 0,
+      "name": "blind_009_forward_1",
+      "start": 1798409965.2799134,
+      "wall": 3.324667453765869
+    },
+    {
+      "attempt": 1,
+      "cpu": 2.28125,
+      "exit": 0,
+      "name": "blind_009_reverse_1",
+      "start": 1798409968.6052985,
+      "wall": 2.3812971115112305
+    },
+    {
+      "attempt": 1,
+      "cpu": 0.09375,
+      "exit": 0,
+      "name": "blind_007_forward_1",
+      "start": 1798409970.9870148,
+      "wall": 0.13650226593017578
+    },
+    {
+      "attempt": 1,
+      "cpu": 0.125,
+      "exit": 0,
+      "name": "blind_007_reverse_1",
+      "start": 1798409971.1239107,
+      "wall": 0.11830592155456543
+    },
+    {
+      "attempt": 1,
+      "cpu": 0.109375,
+      "exit": 0,
+      "name": "diagnostic_seal_1",
+      "start": 1798409971.2426474,
+      "wall": 0.16376018524169922
+    },
+    {
+      "attempt": 1,
+      "cpu": 2.8125,
+      "exit": 0,
+      "name": "diagnostic_score",
+      "start": 1798409976.4292781,
+      "wall": 3.0415401458740234
+    },
+    {
+      "attempt": 1,
+      "cpu": 0.078125,
+      "exit": 0,
+      "name": "crosscheck",
+      "start": 1798410048.6622818,
+      "wall": 0.12349772453308105
+    },
+    {
+      "attempt": 1,
+      "cpu": 0.109375,
+      "exit": 0,
+      "name": "verify_public",
+      "start": 1798410109.7028375,
+      "wall": 0.14368033409118652
+    },
+    {
+      "attempt": 1,
+      "cpu": 0.625,
+      "exit": 0,
+      "name": "trace_audit",
+      "start": 1798410203.7941859,
+      "wall": 0.7034587860107422
+    }
+  ],
+  "wall_s": 12.286466598510742
+}
