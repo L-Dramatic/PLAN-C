@@ -1,0 +1,17 @@
+group,service,n,lost,live,success,shared
+P,all,112,110,0,0,0
+P,Buses_2,16,14,0,0,0
+P,Flights_1,16,16,0,0,0
+P,Homes_1,16,16,0,0,0
+P,Hotels_1,16,16,0,0,0
+P,Hotels_2,16,16,0,0,0
+P,Hotels_3,16,16,0,0,0
+P,Restaurants_1,16,16,0,0,0
+Q,all,112,110,0,0,0
+Q,Buses_2,16,14,0,0,0
+Q,Flights_1,16,16,0,0,0
+Q,Homes_1,16,16,0,0,0
+Q,Hotels_1,16,16,0,0,0
+Q,Hotels_2,16,16,0,0,0
+Q,Hotels_3,16,16,0,0,0
+Q,Restaurants_1,16,16,0,0,0

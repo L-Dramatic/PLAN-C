@@ -1,5 +1,14 @@
 # 当前交接
 
+**005 已执行并交付，等待研究者和 ChatGPT 独立科研复核。** 004 已验收，模板捷径限制其外推，003 历史 STOP 保留。单服务 SGD 训练集 112 题、7 个服务、5 个领域，1,568 条直接解码，7,392 个离线集合结果。完整对象 P 组 G=15、W=5，Q 组 G=−75、W=0。只有保留固定意图键的 P 组达到资源线。两组显示序错误的同前缀并集可达数均为零。没有启动 006。
+
+[005 任务摘要](reports/005/TASK.md) · [来源锁](reports/005/lock.json) · [取样漏斗](reports/005/funnel.csv) · [实现与复算](tools/005/README.md) · [字典](reports/005/DATA.md) · [主表](reports/005/summary.csv) · [分组判据](reports/005/diagnostics.csv) · [报告](reports/005/REPORT.md)
+
+从 004 复核点 208a97a26f16b17763d8ff686bfbba036b28da99 到 3b09437173f5bb6a8ea16359f5d747c084806b5e 仅更新中断及恢复交流。研究提交用 git log -1 --format=%H -- reports/005/REPORT.md 定位。本回合另查[交流索引](对话记录/INDEX.md)。先核对抽样与准入、提示隔离、[配对](reports/005/pairs.csv)、[静态集合](reports/005/static.csv)、[覆盖计数](reports/005/coverage.csv)和[资源](reports/005/RESOURCES.md)，再查判据和报告。优先审查固定意图键和空目标基率的影响。
+
+## 004 历史快照
+
+
 **004 已完成，等待研究者和 ChatGPT 独立复核。** 003 已复核通过，原干预支线结束。004 使用 112 个合成请求，完成 784 条直接解码及 7,056 个离线集合预测。完整对象与键集合分别得到 O=112、F=60、H=52。U 正确 32，显示顺序 53，投票 60，枚举词序 19。仅为合成诊断，未启动 005。
 
 [004 授权摘要](reports/004/TASK.md) · [来源锁](reports/004/lock.json) · [代码与复算](tools/004/README.md) · [数据字典](reports/004/DATA.md) · [联合模式](reports/004/patterns.csv) · [主表](reports/004/summary.csv) · [检查](reports/004/checks.json) · [报告](reports/004/REPORT.md)

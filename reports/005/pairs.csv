@@ -1,0 +1,8 @@
+stratum,a,b,n,both,left,right,neither
+all,P-RAB,P-U,112,2,0,0,110
+all,Q-AB,Q-U,112,2,0,0,110
+all,D,P-U,112,1,74,1,36
+all,Dn,N-AB,112,46,0,11,55
+all,N-AB,P-U,112,2,55,0,55
+all,N-AB,Q-U,112,2,55,0,55
+all,I,N-AB,112,42,12,15,43
