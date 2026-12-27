@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "base": "be8fc98fed9f79deb136972ee466202d205b07d9",
+  "prior": "c6dc50429093c2725aa805d432b4ed7470cb8932",
+  "prior_task": "353db5e5b3e108cbdbacd8aab15e1833d7208840f5478bc0f3a10cd44b096e1e",
+  "prior_freeze": "1e8ce6e65ad1553f5b11dcf7a5fe87dff66b67b72c7ff2d49728d6fb22284eaf",
+  "prior_manifest": "3fbc1974c9994bf62f146d771f8b5bb83b197528dc4315dab30921215757c76a",
+  "task": "e02f26b8fa86e51c503e3ba2cfe6171d5f30132b28333950e578661b086c756d",
+  "tokenizer": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+  "python": "3.14.0",
+  "code": {
+    "diagnosis.py": "d8080f360410c0adc08aa4aebcd13a208e7556414906a62ab265bd0071fe5941",
+    "generate.py": "6781104e904d14da806db30616597e34f4e43b21bc1f4562d211e91c2a8eadd6",
+    "margin.py": "4f07d10c3f7be8fad337e9854654489982e5cb11f125d2e7467cfa53f730c0e1",
+    "paired.py": "954099812d61fbb2a83ead1fd1ec44292e2aafe761504286d414114bb21df6fe",
+    "rules.py": "99c0a5210b745f75887f850ebb3c63c1b4666e34b20d00a7a7732c42734d4598",
+    "score.py": "d077e6c346f67216bb4a7dd194e963865ef3637d1b394562fae8391245e103e4",
+    "test_rules.py": "afadaedc7c4e5576bb7bcae00be064f5fbc8f999957889a3bfb0cfcf1ac299c3",
+    "verify_public.py": "75b7d6e6bc7b2019fc7f2b2011e93776f905041bf1b337770a8a4cbd7af65f43"
+  },
+  "start_bjt": "2026-12-27T23:28:26+08:00",
+  "deadline_bjt": "2026-12-28T00:58:26+08:00",
+  "frozen": "2026-12-27T23:36:24.785976+08:00",
+  "minutes": 90,
+  "cpu": 2,
+  "disk_MiB": 256,
+  "forwards": 0,
+  "rules": [
+    "005 fixed cohort, exact projections, service-first O/F/B/G, C16, W plus P-ARB",
+    "L4,N-AB,I x 8; oracle isolated; no skipping unfiltered P arms; source dedup",
+    "IA/IB first decisive step, max V minus max Z, ties min id, pair ties half, exact",
+    "field L4 miss AND I present; compare gap,votes; field then domain equal",
+    "complete; comparable pos/neg >=12 each, fields>=4 domains>=3; AUC>=.65, three >.50, drop >.55"
+  ],
+  "expected_source": "private task section 3.3, post hoc only; no fitting or threshold selection",
+  "private_lock_sha256": "927d3e1407e7cbcbd42b1863309a4fd29e3592dc70ea45910369bfc89e499075",
+  "repair": {
+    "at": "2026-12-27T23:37:22.834198+08:00",
+    "original": "e3fe3484a7338234be1d7c395bb1f5eb532540887727733cc691798a7c7fd672",
+    "replacement": "d077e6c346f67216bb4a7dd194e963865ef3637d1b394562fae8391245e103e4",
+    "reason": "Restore schema key iteration after sorted JSON roundtrip for label shuffle check only. No change to sealed data, decisions, aggregation or budget."
+  }
+}

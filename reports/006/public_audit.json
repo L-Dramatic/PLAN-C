@@ -1,0 +1,150 @@
+{
+  "cover": {
+    "I": true,
+    "N-BA": true
+  },
+  "diagnostics": {
+    "allP": {
+      "B": 91,
+      "F": 70,
+      "G": 15,
+      "O": 106,
+      "W": 5,
+      "W_only_B": 5,
+      "Wplus": 0,
+      "drop": {
+        "Buses": 7,
+        "Flights": 15,
+        "Homes": 14,
+        "Hotels": 10,
+        "Restaurants": 14
+      },
+      "n": 112
+    },
+    "allQ": {
+      "B": 91,
+      "F": 14,
+      "G": -75,
+      "O": 16,
+      "W": 0,
+      "W_only_B": 0,
+      "Wplus": 0,
+      "drop": {
+        "Buses": -74,
+        "Flights": -60,
+        "Homes": -62,
+        "Hotels": -39,
+        "Restaurants": -65
+      },
+      "n": 112
+    },
+    "nonemptyP": {
+      "B": 31,
+      "F": 25,
+      "G": 5,
+      "O": 36,
+      "W": 5,
+      "W_only_B": 5,
+      "Wplus": 0,
+      "drop": {
+        "Buses": 0,
+        "Flights": 5,
+        "Homes": 4,
+        "Hotels": 6,
+        "Restaurants": 5
+      },
+      "n": 42
+    },
+    "nonemptyQ": {
+      "B": 31,
+      "F": 14,
+      "G": -15,
+      "O": 16,
+      "W": 0,
+      "W_only_B": 0,
+      "Wplus": 0,
+      "drop": {
+        "Buses": -17,
+        "Flights": -12,
+        "Homes": -14,
+        "Hotels": -3,
+        "Restaurants": -14
+      },
+      "n": 42
+    }
+  },
+  "gate": "consider",
+  "macro_exact": {
+    "all/gap": "107621/115500",
+    "all/m": "2713/2750",
+    "all/votes": "4825169/6006000",
+    "exclusive/gap": "197/198",
+    "exclusive/m": "197/198",
+    "exclusive/votes": "8/11",
+    "main/gap": "296/297",
+    "main/m": "296/297",
+    "main/votes": "8/11",
+    "miss/gap": "34297/36960",
+    "miss/m": "659/660",
+    "miss/votes": "306167/369600",
+    "value/gap": "173/176",
+    "value/m": "173/176",
+    "value/votes": "9577/14080"
+  },
+  "mismatch_P": {
+    "correctness": 0,
+    "keys": 0,
+    "objects": 0,
+    "paths": 0
+  },
+  "mismatch_Q": {
+    "correctness": 0,
+    "keys": 0,
+    "objects": 0,
+    "paths": 0
+  },
+  "oracle": {
+    "oracle.Dmap": 87,
+    "oracle.I": 108,
+    "oracle.N-AB": 103,
+    "oracle.N-BA": 109,
+    "oracle.P-U": 103,
+    "oracle.Ps": 106,
+    "oracle.Q-U": 102,
+    "oracle.Qs": 106
+  },
+  "summary": {
+    "D": 75,
+    "Dn": 46,
+    "E": 70,
+    "I": 54,
+    "I.Dmap": 43,
+    "I.I": 54,
+    "I.N-AB": 68,
+    "I.N-BA": 57,
+    "I.P-U": 52,
+    "I.Ps": 52,
+    "I.Q-U": 51,
+    "I.Qs": 51,
+    "L4.Dmap": 75,
+    "L4.I": 83,
+    "L4.N-AB": 81,
+    "L4.N-BA": 83,
+    "L4.P-U": 80,
+    "L4.Ps": 82,
+    "L4.Q-U": 80,
+    "L4.Qs": 82,
+    "N-AB": 57,
+    "N-BA": 40,
+    "N.Dmap": 46,
+    "N.I": 68,
+    "N.N-AB": 57,
+    "N.N-BA": 67,
+    "N.P-U": 56,
+    "N.Ps": 56,
+    "N.Q-U": 57,
+    "N.Qs": 57,
+    "P-L4": 80,
+    "Q-L4": 80
+  }
+}

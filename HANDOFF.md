@@ -1,5 +1,13 @@
 # 当前交接
 
+**006 本机离线复核完成，等待研究者和 ChatGPT 独立复核。** 005 已验收，保留 P 通过、Q 未通过及 003 历史停止决定。本轮没有新增模型前向。L4 下 N-BA 和 I 过滤均对 83/112，逐题覆盖 P* 的 82 题。非空 P 的 G 为 5，去公交为 0。主层分差在 5 个服务字段、3 个有效领域上等权 AUC 为 296/297，但全部 79 处分差均与普通前两名分差相等。仅为已见样本追查，尚未授权新实验。未启动 007。
+
+[006 摘要](reports/006/TASK.md) · [锁](reports/006/lock.json) · [实现与复算](tools/006/README.md) · [数据字典](reports/006/DATA.md) · [主表](reports/006/summary.csv) · [配对](reports/006/pairs.csv) · [字段胜负](reports/006/fields.csv) · [领域核验](reports/006/auc.csv) · [资源和异常](reports/006/RESOURCES.md) · [报告](reports/006/REPORT.md)
+
+先固定 main 最新快照，核对 005 复核点 be8fc98fed9f79deb136972ee466202d205b07d9 后的[交流](对话记录/INDEX.md)与授权。用 git log -1 --format=%H -- reports/006/REPORT.md 定位研究提交。先查代码、掩码、真键隔离、可比分母和简易参照，再查报告。交流按独立回执核对，不能用研究提交代替交流回执。
+
+## 005 历史快照
+
 **005 已执行并交付，等待研究者和 ChatGPT 独立科研复核。** 004 已验收，模板捷径限制其外推，003 历史 STOP 保留。单服务 SGD 训练集 112 题、7 个服务、5 个领域，1,568 条直接解码，7,392 个离线集合结果。完整对象 P 组 G=15、W=5，Q 组 G=−75、W=0。只有保留固定意图键的 P 组达到资源线。两组显示序错误的同前缀并集可达数均为零。没有启动 006。
 
 [005 任务摘要](reports/005/TASK.md) · [来源锁](reports/005/lock.json) · [取样漏斗](reports/005/funnel.csv) · [实现与复算](tools/005/README.md) · [字典](reports/005/DATA.md) · [主表](reports/005/summary.csv) · [分组判据](reports/005/diagnostics.csv) · [报告](reports/005/REPORT.md)
