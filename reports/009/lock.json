@@ -1,0 +1,104 @@
+{
+  "task": "d5246592df351b379c9fdadbc684678f07707c6645ccf14b1b9e58327bfe750d",
+  "base": "f6da5eb070de6d2d76f8b8dc9260b0cc78401b06",
+  "prior": {
+    "5": "3fbc1974c9994bf62f146d771f8b5bb83b197528dc4315dab30921215757c76a",
+    "6": "5b5bd4f153dd2324539e787ec208072ca71dd3ce60aa09f1e836cc2d12cf32a4",
+    "7": "ec21bc0a3d25b345f5e9fd0eb84b24cdb9c592d46e4139accd1536a3831d9425",
+    "8": "103e7406bfcb8031584850471abb0c20ec5d72633dca08e7cfeeadfdb1da8611"
+  },
+  "source": "e852981ae34990f4358979625854259302feaa78",
+  "manifest": "3aee1ff595e8fd87ba5dd0d0575dc2fa53c75421312937df902122af1e82556a",
+  "model": "Qwen/Qwen3-0.6B",
+  "config": {
+    "files": {
+      "config.json": "660db3b73d788119c04535e48cf9be5f55bc3100841a718637ae695b442f27dd",
+      "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+      "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+      "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+      "model.safetensors": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b"
+    },
+    "template": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+    "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+    "seed": 20261227,
+    "stop": 1798420190,
+    "prior_bytes": 0
+  },
+  "template": "93741f1e58626ee86d710c0940b32815c60d0061060ce36cc6fd4d18160330d7",
+  "environment": "Linux x86_64 Python 3.12 CPU FP32 eager eval XGrammar 0.2.3",
+  "code": {
+    "branch.py": "09a38fdacfa7b67c2dfa74e271cdbb30890dae4d5972e099a0a7c3660f1a9451",
+    "fit_old.py": "5ca175eb4117389068651abe3dbe6e24b341aceaa6c141b996c70cc27d1090ea",
+    "historical.py": "9c7a19349bee53d740d33eceac9a4e637e0200540194122c0e98e8da0d59c1a0",
+    "mechanism.py": "f4dde044aed6e5fdd93fc915a70569783d49265f16f61b348d37c4dbc139c22f",
+    "paths.py": "ee144a0c8dbc73ef9232ffbca2af65b14217a9e503a3a6f1d43f7eb118ab309e",
+    "replay.py": "c657aabd88b84aa840c02880117f5c8da1874bcd8c10c1b37cf0e35967686a57",
+    "run.py": "66dc21ea826c64ff1995e1a04e407819d058abd77d28069d8fa5c128153a116e",
+    "sample009.py": "f648c6b5a99463829e9600aadc5cdcf507b22dbd48b6dee600776ca1e0a26d96",
+    "scorer.py": "61d81efab4273d789db6dd1eb7932228f3618e6427d865d317d817a82dd9501e",
+    "stats.py": "8beb0afd99b38ae5a4337fffd2150868852b0d3ee2fb940817aec293fb44c398",
+    "test_rules.py": "9ae1454ea00a1007bd6b229d6a8b20a81939b274282af6a21cb9b19dce7c9afc",
+    "verify_public.py": "0d4a47e87c65d7003fc354bf54423d03f51ff04c2f8900ef82a1444afc6d6711"
+  },
+  "worker": {
+    "src/watch.py": "fb9fa94d8fceae617f60f745a898b12348e6f997854a8b1b454a37069f4b16bc",
+    "src/bootstrap.py": "819842d576cd2743b3d32663103df36cddb4d17858432aa5b64639f435f3b9e2",
+    "src/setup_cpu.py": "e116ec9347b62507d2f3f22390b452f2127a3a5a273df8b4e1d336ea9fd864f9",
+    "src/linux312.json": "ab65e16c67a5f82e9568f7b9f673b8dccf39f66c84ec4e83d32db018900c09e1",
+    "src/weights.py": "d9a426947533d80a794632962797c4a9cc2e2921d1a43d9d7835ed0bfa64d5d9",
+    "src/core.py": "8edbc6f40ac69cbbcc6c5bae50e0d300166603d307aa1ec9be59e1f1f8b53ec8",
+    "src/protocol.py": "9c3b2f97ca972e218d439ed6a5b0bf48b5cc4ec752a00746687ead39d6578970",
+    "src/backend.py": "df635e98cda68ea4ac7bb700637dd168310a10c51a12dd9aa57b722b7a0a2e2f",
+    "src/boundary.py": "577b85edcbdaf00ef7faf9b8397b0e2b242a7cfb02568aedc76da5d4be3b5dbd",
+    "src/branch.py": "09a38fdacfa7b67c2dfa74e271cdbb30890dae4d5972e099a0a7c3660f1a9451",
+    "src/run.py": "66dc21ea826c64ff1995e1a04e407819d058abd77d28069d8fa5c128153a116e"
+  },
+  "clock": {
+    "start": 1798400390,
+    "stop": 1798420190,
+    "end": 1798421990
+  },
+  "created": 1798402376.8292878,
+  "python": "3.14.0",
+  "resource": {
+    "cores": 2,
+    "peak_GiB": 7.8,
+    "download_GiB": 3,
+    "disk_GiB": 8,
+    "instances": 1,
+    "paid": 0
+  },
+  "rules": [
+    "Only 005 BA nonnull, 007 choose; field min 2 per class else tauI, avg exp mean winner logprob overlapping value",
+    "Only SGD train, exact old 112+224 exclusion, source + folded exclusion, PLAN-C-009|, 7 services x20",
+    "BA.g fixed 0x1.a58ee80000000p+2, 20 deployments. AB diagnostics only. prompt/schema invariant",
+    "first key opposite branch at decision prefix; string minus null on absent last; shared whole dialogues",
+    "Random(9) sorted services and keys, 20 draws, 10000 shared repeats, endpoints 250 and 9750",
+    "vs L4.BA >=7 and positive nonempty; vs I.g >=-3 and >=-1; extras below BA; 3 positive domains, all deletions positive",
+    "alert if reduced <=0 excluding Homes_1 and Hotels_2; Dg>=5 both directions positive and 3 positive domains",
+    "field avg pos joint vs BA.g: both >=0 matches, >=-2 close; no tuning or order selection; stop at 009"
+  ],
+  "repair": {
+    "time": 1798402698.6604247,
+    "previous": "9e6ee8a2c25b0d83d37150f93981ffc2de3fd44990c49c90037b3372a970abcb",
+    "old_worker": "4d3d889ef1d276dcd94954fc3d08c1880099d7d9d30bf505f5f3d18ec760f2bc",
+    "old_code": {
+      "run.py": "228516c10da9a746c396cadc98f640216fd392c45f54b53eedd385ed47d5e18f",
+      "replay.py": "7f668ce929a5b38d75b67facd82908e6cced4cb75c0b161a47335ddc62311d6c"
+    },
+    "attempt": 2,
+    "scope": "IA/IB lookup of singleton A/B languages only. Attempt 1 before forward, no records, unchanged samples, fit and gates."
+  },
+  "replay_repair": {
+    "previous": "cff877b31c169eb4e21908e364fabf2624ff3f2f6b9618807cb5feef4d147962",
+    "before": "e03935e552e40186f652e66fed067c7732cd0f8f0ca2aae9fb6afafa54d1e622",
+    "at": 1798402731.955789,
+    "scope": "Offline replay: only _alt paths use a controlled prefix. No inference change."
+  },
+  "postfix1": {
+    "previous": "f9176e042e32da5c137c9a23f8f7cfa180b2d6f68ce097a29a2d48a53fc98e58",
+    "before": "e77b5a0a480a7c79d130ff0c9036af3e9022a1d468e09b2c5cdda13a21400abf",
+    "at": 1798402917.57413,
+    "scope": "Import singleton group table explicitly in offline reader. No model changes."
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "alert": false,
+  "baselines": {
+    "BA.avg": {
+      "close": false,
+      "diff": [
+        -9,
+        -13
+      ],
+      "matches": false
+    },
+    "BA.field": {
+      "close": true,
+      "diff": [
+        5,
+        3
+      ],
+      "matches": true
+    },
+    "BA.joint": {
+      "close": true,
+      "diff": [
+        0,
+        -1
+      ],
+      "matches": false
+    },
+    "BA.pos": {
+      "close": false,
+      "diff": [
+        1,
+        -3
+      ],
+      "matches": false
+    }
+  },
+  "correct": {
+    "AB": 74,
+    "AB.avg": 102,
+    "AB.field": 103,
+    "AB.g": 109,
+    "AB.joint": 113,
+    "AB.key": 113,
+    "AB.pos": 112,
+    "BA": 50,
+    "BA.avg": 115,
+    "BA.field": 129,
+    "BA.freq": 102,
+    "BA.g": 124,
+    "BA.joint": 124,
+    "BA.pos": 125,
+    "E": 102,
+    "I": 68,
+    "I.g": 123,
+    "L4.AB": 116,
+    "L4.BA": 117,
+    "L4.I": 118
+  },
+  "criteria": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+  ],
+  "domains": {
+    "Buses": 1,
+    "Flights": -1,
+    "Homes": 0,
+    "Hotels": 7,
+    "Restaurants": 0
+  },
+  "drop": {
+    "Buses": 6,
+    "Flights": 8,
+    "Homes": 7,
+    "Hotels": 0,
+    "Restaurants": 7
+  },
+  "intervals": {
+    "AB.g": {
+      "exact": [
+        6,
+        24
+      ],
+      "net": 15,
+      "sampled": [
+        6,
+        24
+      ]
+    },
+    "BA.avg": {
+      "exact": [
+        2,
+        17
+      ],
+      "net": 9,
+      "sampled": [
+        2,
+        17
+      ]
+    },
+    "BA.field": {
+      "exact": [
+        -11,
+        1
+      ],
+      "net": -5,
+      "sampled": [
+        -11,
+        0
+      ]
+    },
+    "BA.joint": {
+      "exact": [
+        -3,
+        3
+      ],
+      "net": 0,
+      "sampled": [
+        -3,
+        3
+      ]
+    },
+    "BA.pos": {
+      "exact": [
+        -6,
+        4
+      ],
+      "net": -1,
+      "sampled": [
+        -6,
+        4
+      ]
+    },
+    "D0": {
+      "exact": [
+        178,
+        204
+      ],
+      "net": 191,
+      "sampled": [
+        178,
+        204
+      ]
+    },
+    "Dg": {
+      "exact": [
+        31,
+        51
+      ],
+      "net": 41,
+      "sampled": [
+        31,
+        51
+      ]
+    },
+    "I.g": {
+      "exact": [
+        -6,
+        8
+      ],
+      "net": 1,
+      "sampled": [
+        -6,
+        8
+      ]
+    },
+    "L4.BA": {
+      "exact": [
+        -1,
+        15
+      ],
+      "net": 7,
+      "sampled": [
+        -1,
+        15
+      ]
+    },
+    "reduced": {
+      "exact": [
+        -3,
+        8
+      ],
+      "net": 2,
+      "sampled": [
+        -3,
+        8
+      ]
+    }
+  },
+  "main": false,
+  "mechanism": {
+    "D0": 191,
+    "Dg": 41,
+    "directions": {
+      "AB": 29,
+      "BA": 12
+    },
+    "domains": {
+      "Buses": 8,
+      "Flights": 8,
+      "Homes": 6,
+      "Hotels": 18,
+      "Restaurants": 1
+    },
+    "passes": true
+  },
+  "reduced": 2
+}

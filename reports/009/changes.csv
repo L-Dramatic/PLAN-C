@@ -1,0 +1,14 @@
+arm,base,opened,closed,changed
+AB.avg,AB.g,1,35,36
+AB.field,AB.g,6,12,18
+AB.g,AB.g,0,0,0
+AB.joint,AB.g,0,6,6
+AB.key,AB.g,0,22,22
+AB.pos,AB.g,0,7,7
+BA.avg,BA.g,0,19,19
+BA.field,BA.g,5,4,9
+BA.freq,BA.g,6,36,42
+BA.g,BA.g,0,0,0
+BA.joint,BA.g,0,3,3
+BA.pos,BA.g,0,8,8
+I.g,I.g,0,0,0
