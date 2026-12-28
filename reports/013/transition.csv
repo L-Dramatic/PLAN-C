@@ -1,0 +1,14 @@
+a,b,both_both,both_left,both_neither,both_right,left_both,left_left,left_neither,left_right,neither_both,neither_left,neither_neither,neither_right,right_both,right_left,right_neither,right_right,scope
+E,L,15,0,0,0,0,61,0,0,0,12,5,0,15,0,0,12,main
+E,U,20,0,0,0,0,56,0,0,17,9,9,0,1,0,0,8,main
+L,BA.LV,42,0,0,0,0,0,0,0,0,0,14,0,0,0,0,64,main
+L,V.LV,41,0,0,0,0,1,0,0,0,0,6,0,0,0,0,72,main
+U,BA.LV,25,0,0,0,0,4,0,0,0,0,10,0,17,0,0,64,main
+U,L,24,0,0,0,0,5,0,0,0,3,70,0,14,0,0,4,main
+U,V.LV,27,0,0,0,0,2,0,0,0,0,5,0,17,0,0,69,main
+V.F,V.C,64,0,0,0,23,19,0,0,5,1,6,1,1,0,0,0,main
+V.F,V.LV,102,0,0,0,0,4,0,0,0,0,3,0,7,0,0,4,main
+V.F,V.M,100,0,0,0,6,0,0,0,5,0,4,1,2,0,0,2,main
+V.F,V.R,100,0,0,0,6,0,0,0,4,1,3,1,2,0,0,3,main
+V.F,V.S,67,0,0,0,24,15,0,0,5,1,6,1,1,0,0,0,main
+V.LV,V.C,63,0,0,0,28,22,0,0,0,0,4,1,0,0,0,2,main

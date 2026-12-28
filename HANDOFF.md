@@ -1,5 +1,11 @@
 # 当前交接
 
+**013 完成，等待研究者和 ChatGPT 独立复核。** 012 已验收。保留分字段漂移发现，停止在旧 120 题继续优化规则，暂缓以 F 为主方法。013 未改旧预测。F 与 V.LV 严格全对 106、113，具体默认等效下均为 113。训练探索池 2,261 段，另留 547 段本轮未评分。H0 达到材料讨论门槛，H1 没有纯文本配对。未运行模型，无下一轮授权。
+
+从 012 交流复核点 74fba64f545269769439e917e2fb5612c0f2f566 起核对 main、[最新交流](对话记录/INDEX.md)和研究提交。固定研究快照，先看 [013 说明](reports/013/TASK.md)、[来源与隔离](reports/013/SOURCE.md)、[冻结](reports/013/lock.json)、[代码](tools/013/README.md)、[清单](reports/013/FILES.csv)、[字典](reports/013/DATA.md)、[主表](reports/013/summary.csv)、[配对](reports/013/paired.csv)、[独赢迁移](reports/013/transition.csv)、[下界](reports/013/bounds.csv)、[材料支持](reports/013/support.csv)、[核验](reports/013/checks.json)、[资源](reports/013/RESOURCES.md)、[异常](reports/013/ERRATA.md)，最后读[报告](reports/013/REPORT.md)。
+
+## 以下为 012 交接时的历史快照
+
 **012 离线探索已完成，等待研究者和 ChatGPT 独立复核。** 011 已验收，原版主筛查通过、字段专属和 v5 保持未通过的历史判断不变。012 发现同值分数排序随字段而异，航班 A 为 0.579 → 0.547，航班及目标酒店 B 在 v5 仍超过 0.99。分字段偏移 106/120，共享偏移 68/120，直接匹配候选值 113/120。前者通过探索筛查，收益集中且简单对照仍有竞争力。新增前向与费用均为零。没有下一轮授权。
 
 从 011 交流复核点 6e824b88d35c50474a6f47c3a1778c8fde164d20 起核查 main 与[交流索引](对话记录/INDEX.md)，按路径区分研究提交与交流提交。固定同一研究快照，先看 [012 授权概述](reports/012/TASK.md)、[证据](reports/012/SOURCE.md)、[锁](reports/012/lock.json)、[代码与复算](tools/012/README.md)、[文件清单](reports/012/FILES.csv)、[字典](reports/012/DATA.md)、[主表](reports/012/summary.csv)、[排序](reports/012/ranking.csv)、[配对](reports/012/paired.csv)、[检查](reports/012/checks.json)、[资源](reports/012/RESOURCES.md)和[澄清](reports/012/ERRATA.md)，最后看[报告](reports/012/REPORT.md)。

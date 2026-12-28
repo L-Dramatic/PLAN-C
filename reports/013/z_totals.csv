@@ -1,0 +1,13 @@
+scope,mode,kind,groups,two_sided,minimum,pairs
+all,raw,H0,39,14,157,143
+all,raw,H1,83,21,84,84
+all,template,H0,39,14,157,143
+all,template,H1,83,21,84,84
+nonbool,raw,H0,25,4,44,44
+nonbool,raw,H1,83,21,84,84
+nonbool,template,H0,25,4,44,44
+nonbool,template,H1,83,21,84,84
+text,raw,H0,13,3,39,39
+text,raw,H1,36,0,0,0
+text,template,H0,13,3,39,39
+text,template,H1,36,0,0,0

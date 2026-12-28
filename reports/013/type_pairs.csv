@@ -1,0 +1,12 @@
+scope,kind,field_type,minimum,pairs
+all,H0,bool,113,101
+all,H0,digit,5,5
+all,H0,text,39,37
+all,H1,digit,84,84
+all,H1,text,0,0
+nonbool,H0,digit,5,5
+nonbool,H0,text,39,39
+nonbool,H1,digit,84,84
+nonbool,H1,text,0,0
+text,H0,text,39,39
+text,H1,text,0,0

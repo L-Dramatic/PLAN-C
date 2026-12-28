@@ -1,0 +1,128 @@
+{
+ "start": 1798466755,
+ "freeze": "2026-12-28T22:14:11.667830+08:00",
+ "seal": "2026-12-28T22:14:15.736247+08:00",
+ "scored": "2026-12-28T22:14:27.077649+08:00",
+ "stop": 1798476055,
+ "end": 1798477555,
+ "stages": [
+  {
+   "name": "control13_audit",
+   "attempt": 1,
+   "start": 1798466925.1255236,
+   "wall": 3.5800154209136963,
+   "exit": 0,
+   "cpu": 0.734375
+  },
+  {
+   "name": "test_rules",
+   "attempt": 1,
+   "start": 1798467232.0848105,
+   "wall": 0.17554473876953125,
+   "exit": 1,
+   "cpu": 0.109375
+  },
+  {
+   "name": "test_rules",
+   "attempt": 2,
+   "start": 1798467239.1478336,
+   "wall": 0.325390100479126,
+   "exit": 0,
+   "cpu": 0.109375
+  },
+  {
+   "name": "control13_freeze",
+   "attempt": 1,
+   "start": 1798467248.7208977,
+   "wall": 2.9639289379119873,
+   "exit": 0,
+   "cpu": 0.96875
+  },
+  {
+   "name": "select13_select",
+   "attempt": 1,
+   "start": 1798467251.6852748,
+   "wall": 3.0247209072113037,
+   "exit": 0,
+   "cpu": 2.859375
+  },
+  {
+   "name": "lexical13_forward",
+   "attempt": 1,
+   "start": 1798467254.7104175,
+   "wall": 0.41701698303222656,
+   "exit": 0,
+   "cpu": 0.375
+  },
+  {
+   "name": "lexical13_reverse",
+   "attempt": 1,
+   "start": 1798467255.1278346,
+   "wall": 0.4988672733306885,
+   "exit": 0,
+   "cpu": 0.46875
+  },
+  {
+   "name": "control13_seal",
+   "attempt": 1,
+   "start": 1798467255.6271715,
+   "wall": 0.11832499504089355,
+   "exit": 0,
+   "cpu": 0.09375
+  },
+  {
+   "name": "score13",
+   "attempt": 1,
+   "start": 1798467265.53009,
+   "wall": 1.581516981124878,
+   "exit": 0,
+   "cpu": 1.40625
+  },
+  {
+   "name": "independent13",
+   "attempt": 1,
+   "start": 1798467267.1120894,
+   "wall": 3.6903300285339355,
+   "exit": 0,
+   "cpu": 3.46875
+  },
+  {
+   "name": "release13",
+   "attempt": 1,
+   "start": 1798467270.8031514,
+   "wall": 0.1116495132446289,
+   "exit": 0,
+   "cpu": 0.09375
+  },
+  {
+   "name": "verify_public",
+   "attempt": 1,
+   "start": 1798467270.9154444,
+   "wall": 0.2287147045135498,
+   "exit": 1,
+   "cpu": 0.125
+  },
+  {
+   "name": "package13",
+   "attempt": 1,
+   "start": 1798467347.5033007,
+   "wall": 0.13545799255371094,
+   "exit": 0,
+   "cpu": 0.09375
+  }
+ ],
+ "cpu_seconds": 10.90625,
+ "wall_stages_seconds": 16.851478576660156,
+ "wall_to_snapshot_seconds": 840.2395913600922,
+ "workspace_before_git_bytes": 4930114,
+ "cores_allowed": 2,
+ "serial": true,
+ "model_forward": 0,
+ "weights_opened": 0,
+ "downloads": 0,
+ "cloud": 0,
+ "paid": 0,
+ "release2_digest": "7e5b8674066c909a808f1f4a3cfc3341a8027d17db52f54151f6bc4d05670c64",
+ "public_retry_exit": 0,
+ "match_positions_verified": 5161
+}
