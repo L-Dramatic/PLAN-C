@@ -1,0 +1,35 @@
+{
+  "bootstrap": 31,
+  "counts": {
+    "AB": [
+      26,
+      4,
+      10
+    ],
+    "BA": [
+      26,
+      0,
+      29
+    ],
+    "V": [
+      25,
+      1,
+      24
+    ]
+  },
+  "dialogs": {
+    "Flights_3": 91,
+    "Hotels_1": 27,
+    "Hotels_4": 29,
+    "Restaurants_2": 44,
+    "main": 120
+  },
+  "gates": {
+    "BA": "pass",
+    "T": "fail",
+    "V": "fail"
+  },
+  "historical": 104,
+  "paired": 363,
+  "summary": 147
+}

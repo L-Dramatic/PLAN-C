@@ -1,0 +1,186 @@
+{
+ "at": "2026-12-28T18:51:44.146831+08:00",
+ "task": "d86334be10b681ec74125a2728179a45193adf88da2e6230b34167191eaebc1e",
+ "base": "68bce445c02904f9527fa69e7f3d8d54422701a5",
+ "clock": {
+  "start": 1798454632,
+  "stop": 1798474432,
+  "end": 1798476232
+ },
+ "config": {
+  "files": {
+   "config.json": "660db3b73d788119c04535e48cf9be5f55bc3100841a718637ae695b442f27dd",
+   "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+   "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+   "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+   "model.safetensors": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b"
+  },
+  "template": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+  "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "seed": 20261227,
+  "stop": 1798474432,
+  "prior_bytes": 188743680
+ },
+ "schema": "b2c16695ea58c48abdf72848732041493a26681704bc4d9c6acc987c8194fdcf",
+ "template": "93741f1e58626ee86d710c0940b32815c60d0061060ce36cc6fd4d18160330d7",
+ "original": {
+  "Flights_3": [
+   "SearchOnewayFlight",
+   "number_checked_bags",
+   "flight_class"
+  ],
+  "Hotels_4": [
+   "SearchHotel",
+   "smoking_allowed",
+   "star_rating"
+  ],
+  "Hotels_1": [
+   "SearchHotel",
+   "has_wifi",
+   "star_rating"
+  ],
+  "Restaurants_2": [
+   "FindRestaurants",
+   "price_range",
+   "has_seating_outdoors"
+  ]
+ },
+ "variant": {
+  "Flights_3": [
+   "Flights_35",
+   "OneWayFlightSearch",
+   "checkin_baggage_count",
+   "class_of_flights"
+  ],
+  "Hotels_4": [
+   "Hotels_45",
+   "FindAccommodations",
+   "allows_smoking",
+   "accommodation_rating"
+  ],
+  "Hotels_1": [
+   "Hotels_15",
+   "HotelFindWithLocale",
+   "wifi_availability",
+   "accommodation_rating"
+  ]
+ },
+ "prior": {
+  "prior": {
+   "005": {
+    "commit": "c6dc50429093c2725aa805d432b4ed7470cb8932",
+    "count": 42,
+    "manifest": "3fbc1974c9994bf62f146d771f8b5bb83b197528dc4315dab30921215757c76a",
+    "task": "353db5e5b3e108cbdbacd8aab15e1833d7208840f5478bc0f3a10cd44b096e1e"
+   },
+   "006": {
+    "commit": "4e7608a9bf3cdf0fee98eada85a505a390af5c40",
+    "count": 32,
+    "manifest": "5b5bd4f153dd2324539e787ec208072ca71dd3ce60aa09f1e836cc2d12cf32a4",
+    "task": "e02f26b8fa86e51c503e3ba2cfe6171d5f30132b28333950e578661b086c756d"
+   },
+   "007": {
+    "commit": "89f2baea24417d6ac01da39c19bce948e6b7a3a8",
+    "count": 38,
+    "manifest": "ec21bc0a3d25b345f5e9fd0eb84b24cdb9c592d46e4139accd1536a3831d9425",
+    "task": "df16481c3bd837f046ea545f25a4fcf2ed980eadba178874fade9adf8bec8802"
+   },
+   "008": {
+    "commit": "f571852e61c71704fe7976cfce406fbeb58018d0",
+    "count": 40,
+    "manifest": "103e7406bfcb8031584850471abb0c20ec5d72633dca08e7cfeeadfdb1da8611",
+    "task": "72d21e8d4bcb7f01f53381a95ad6d9257d18034005c5c5b42d42a9073aae7584"
+   },
+   "009": {
+    "commit": "bae77f7df075e2961d265845ac5ba220a454f215",
+    "count": 41,
+    "manifest": "fd8292f6f039ac6ca6904ebddd695b76fafb8161911a1120cc789d15eb7fffef",
+    "task": "d5246592df351b379c9fdadbc684678f07707c6645ccf14b1b9e58327bfe750d"
+   },
+   "010": {
+    "task": "ba548ae0ff824766f48b09f1842f6b319ab40336d3f14a55752b5111a38cfb37",
+    "manifest": "98cbaf920066461c13561d513be956b2be6fd43d9ad5a15ed159b295048a8038",
+    "commit": "65fa24aa9ab459b7bc5e725d27914ba67139fdf4",
+    "count": 39
+   }
+  },
+  "checked": "2026-12-28T18:46:33.839963+08:00",
+  "thresholds": {
+   "tau": "0x1.a58ee80000000p+2",
+   "b": "0x1.399e0a0000000p+3",
+   "a": "0x1.eeabe00000000p+2",
+   "j": "0x1.f82f780000000p+2",
+   "h": "0x1.3c29a00000000p+3",
+   "f": "0x1.9810c80000000p+3"
+  },
+  "blind": {
+   "007": "460e9943b67294aa875ef56d58f34961bbd1dbec90246ce6c1fe7829bf9948d9",
+   "009": "144ec693582740f7be12f9eb964d0a294aaef9ae00e56882eb11c5a7ad5d9e13"
+  }
+ },
+ "upper": {
+  "Flights_3": 94,
+  "Hotels_4": 29,
+  "Hotels_1": 27,
+  "Restaurants_2": 44
+ },
+ "listing": "beef4f2289e92b2e3571068bc91f8659708d76f86d5863bc4c06ed03b23e3b98",
+ "historical": {
+  "at": "2026-12-28T18:46:34.203612+08:00",
+  "historical": "27404bedec23f027b2d4a7f31ed39bb2f777857a9519aa8c2f74b3301035135c"
+ },
+ "history_seal": {
+  "at": "2026-12-28T18:46:34.074722+08:00",
+  "digest": "763178a7067134f07e42fbb2d6b8e56383e8afa6fbd1b8a013894cc9092d8e45"
+ },
+ "code": {
+  "fixed.py": "675994a7ee417e2781632c58d04dc6e820e2075bdc394f4452820e1c90ff2e79",
+  "historical.py": "388743dc70287267a35294a8dbe88c5b74978428912308d856cc96cfc5b7bae8",
+  "source.py": "7562259f0f44f7285baed092bf79a0635c85cce1a100f4878475a1842ee018c9",
+  "select011.py": "c88626f8427c9d85b53e200f9bfac104b1380a70659c4a1178d1a316d9788f02",
+  "run.py": "3389c7d33644751a60675bd722abac88694eea5a88cbc9478356caf040407916",
+  "blind011.py": "ffae4d3115880f74731dc93d15781423df88273ca3359aa6ac5cbc4d699bbcd9",
+  "metrics.py": "383986362b64dc65864cc622925d51b9ac38cca1e35fe333bee2f2fd2cf4bf81",
+  "pipeline.py": "1ba0f7dbea5b201ed1280174f9905da239a47d8a28e36b60a8a7c7400322e3d1",
+  "test_rules.py": "a2ae40346eca29bed83c8d9ca81a045d9bd345613c785b951d4d15cdb5a7745f"
+ },
+ "worker": {
+  "watch.py": "fb9fa94d8fceae617f60f745a898b12348e6f997854a8b1b454a37069f4b16bc",
+  "bootstrap.py": "819842d576cd2743b3d32663103df36cddb4d17858432aa5b64639f435f3b9e2",
+  "setup_cpu.py": "e116ec9347b62507d2f3f22390b452f2127a3a5a273df8b4e1d336ea9fd864f9",
+  "linux312.json": "ab65e16c67a5f82e9568f7b9f673b8dccf39f66c84ec4e83d32db018900c09e1",
+  "weights.py": "d9a426947533d80a794632962797c4a9cc2e2921d1a43d9d7835ed0bfa64d5d9",
+  "core.py": "8edbc6f40ac69cbbcc6c5bae50e0d300166603d307aa1ec9be59e1f1f8b53ec8",
+  "protocol.py": "9c3b2f97ca972e218d439ed6a5b0bf48b5cc4ec752a00746687ead39d6578970",
+  "backend.py": "df635e98cda68ea4ac7bb700637dd168310a10c51a12dd9aa57b722b7a0a2e2f",
+  "boundary.py": "577b85edcbdaf00ef7faf9b8397b0e2b242a7cfb02568aedc76da5d4be3b5dbd",
+  "run.py": "3389c7d33644751a60675bd722abac88694eea5a88cbc9478356caf040407916"
+ },
+ "modes": [
+  "BA",
+  "IA_IB",
+  "v5_BA",
+  "AB",
+  "references"
+ ],
+ "thresholds": {
+  "tau": 6.586847305297852,
+  "b": 9.800541877746582,
+  "a": 7.729240417480469,
+  "j": 7.877897262573242,
+  "h": 9.880081176757812,
+  "f": 12.75204849243164
+ },
+ "replicates": 10000,
+ "seed": 11,
+ "rules": "C vs G BA; service n>=15, B>=3 absent>=5 R>=3, sum R>=10; gain>=max(3,ceil(.04N)), both positive, nonempty not lower, L=0; secondary gates in metrics.py",
+ "limits": {
+  "cores": 2,
+  "peak": 7.8,
+  "paths": 713,
+  "cold": 60,
+  "download": 3,
+  "disk": 8,
+  "extra_paid": 0
+ }
+}

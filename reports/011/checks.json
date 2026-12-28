@@ -1,0 +1,55 @@
+{
+ "total": 2482,
+ "selected": 191,
+ "expected": 698,
+ "returned": 698,
+ "run_lock": "52f1aff8f5022560f9822b0436290d787d75eb6137c43d995838ec40a45f189f",
+ "ledger": "715550b6a8d46ffd52d5cc99b5d5e40b14354a465d09d41d84e7b44fd07ee0a6",
+ "returned_files": 724,
+ "sample_at": "2026-12-28T18:52:25.693601+08:00",
+ "terminal_at": "2026-12-28T20:30:23.986491+08:00",
+ "seal": {
+  "at": "2026-12-28T20:30:30.433946+08:00",
+  "terminal": "344316f13707e34374a2e69c60ea9744c0b132a1487a540d6b0f9110ce0d4d77",
+  "forecast": "166cf13955aba5f9e81909e7b1b302d0b1ac8603f6ad4dcdd68f95742a97c036",
+  "errors": 0,
+  "logs": [
+   "5880b885e4dcd5c27bb769dd51bc29712cbda7a102f9c5f344de9b74c86f0e8d",
+   "699c83f3033bed9ca3bd9c5df1258402f535891d2f34b268d61356f3aff73ba3"
+  ]
+ },
+ "score_at": "2026-12-28T20:33:01.138668+08:00",
+ "independent": {
+  "checked": 3933,
+  "errors": 0,
+  "primary": "pass",
+  "variant": "fail"
+ },
+ "preflight": {
+  "strings": 183,
+  "prefixes": 2720
+ },
+ "reverse_exact": true,
+ "synthetic_denials": 2,
+ "worker_project_inputs": {
+  "config.json": 2,
+  "lock.json": 2,
+  "input.json": 2,
+  "clock.json": 1,
+  "schema.json": 2,
+  "template.json": 2
+ },
+ "blind_allowed": 702,
+ "old_access": {
+  "007": 2,
+  "009": 2
+ },
+ "old_tests": true,
+ "previous_count": 232,
+ "installed": "f1a9a25a2e8e219fe030d37987173fe6d2eb9ea0db47494ab837348386930475",
+ "wheels": 34,
+ "freeze": "b1b82f12e180ce252f787219b3562a7cf4ec1bb0651a4d410c0c8e39938b019f",
+ "runtime_config": "55a56a0339f824ffd7306aae41bcdddaad455792cec16206d1875c0b6620dda6",
+ "clock_file": "7e78db12d54e5dc90c7b69cf8e3e04d7ba4637a220ce154f6cac6bfc5313b80f",
+ "task_digest": "d86334be10b681ec74125a2728179a45193adf88da2e6230b34167191eaebc1e"
+}

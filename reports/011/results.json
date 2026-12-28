@@ -1,0 +1,16 @@
+{
+ "BA": "pass",
+ "BA_Flights_3": "covered",
+ "BA_Hotels_4": "covered",
+ "V": "fail",
+ "V_Flights_3": "covered",
+ "V_Hotels_4": "harm",
+ "T": "fail",
+ "identical": [],
+ "competitive": [
+  "BA.T",
+  "BA.Uhigh",
+  "BA.Ulow",
+  "BA.X"
+ ]
+}

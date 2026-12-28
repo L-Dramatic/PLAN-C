@@ -1,5 +1,11 @@
 # 当前交接
 
+**011 已完成，等待研究者与 ChatGPT 独立科研复核。** 010 已验收，历史结论保留。011 在 SGD dev 两个目标服务的原版 BA 上，统一提高 B 保留门槛从 76/120 提至 105/120，非空 35/44 至 38/44，观察到误删 0/26。主筛查暂时通过，字段专属阈值与 v5 方向保持均未通过。AB 及另一新服务出现误删。实例已删除并核验。没有下一轮授权。
+
+从 010 复核快照 68bce445c02904f9527fa69e7f3d8d54422701a5 核查[交流索引](对话记录/INDEX.md)和 main 新增提交，按路径分开确认交流与研究提交。固定同一研究快照，依次看 [011 公开任务](reports/011/TASK.md)、[来源与隔离](reports/011/SOURCE.md)、[冻结](reports/011/lock.json)、[代码与复算](tools/011/README.md)、[文件清单](reports/011/FILES.csv)、[字典](reports/011/DATA.md)、[主表](reports/011/summary.csv)、[配对](reports/011/paired.csv)、[B 风险](reports/011/risk.csv)、[核验](reports/011/checks.json)、[资源与异常](reports/011/RESOURCES.md)，最后阅读[报告](reports/011/REPORT.md)。
+
+## 以下为 010 交接时的历史快照
+
 **010 已完成，等待研究者与 ChatGPT 独立复核。** 009 已验收，主检验未通过，机制筛查通过。维持暂停固定阈值稳定迁移及停止固定前键直接改后键主方法的决定。010 仅做历史事后复核。AB 同序逐字段校准从 103 提至 113，仍低于 L4 的 116 与 BA 同序的 129。007 总分上升而非空下降。固定 g 两方向均未达到跨领域线，原 F 的 BA 敏感性通过。逐题中心未过观察线。无新增模型前向。未授权 011。
 
 从 009 交流快照 3bccf57041d5714f3819f5d53d8fd2043787e6f8 起核对 main 和[交流索引](对话记录/INDEX.md)。研究与交流按各自路径查提交，分别以远端回读为准。固定同一快照，依次检查 [010 摘要](reports/010/TASK.md)、[来源](reports/010/SOURCE.md)、[冻结](reports/010/lock.json)、[代码与核验命令](tools/010/README.md)、[文件清单](reports/010/FILES.csv)、[字典](reports/010/DATA.md)、[交叉矩阵](reports/010/matrix.csv)、[前文效应](reports/010/effect.csv)、[资源与异常](reports/010/RESOURCES.md)，最后读[报告](reports/010/REPORT.md)。

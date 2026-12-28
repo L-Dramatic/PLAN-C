@@ -1,0 +1,6 @@
+scope,order,n,gain,loss,masked_extra,masked_correct,wrong,net
+Flights_3,BA,25,24,0,1,0,0,24
+Hotels_4,BA,5,5,0,0,0,0,5
+main,BA,30,29,0,1,0,0,29
+main,V,39,25,1,13,0,0,24
+main,AB,19,14,4,1,0,0,10

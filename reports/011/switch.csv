@@ -1,0 +1,8 @@
+scope,variant,n,raw_same,appear,vanish,different,decision,filter_flip,kept_change,new_win,old_win,raw_gain,raw_loss,G_gain,G_loss,C_gain,C_loss,O_gain,O_loss,delta_diff
+Flights_3,V,91,57,0,0,34,31,17,33,1,39,4,0,0,39,1,39,0,0,1
+Flights_3,AB,91,79,0,4,8,11,11,12,3,10,5,8,13,9,3,10,0,0,-11
+Hotels_4,V,29,27,0,1,1,1,1,2,0,2,1,3,5,1,0,2,0,1,-6
+Hotels_4,AB,29,15,0,13,1,4,4,4,1,3,14,0,6,0,1,3,0,0,-8
+Hotels_1,V,27,6,0,14,7,0,0,0,0,3,16,0,2,3,0,3,0,1,-2
+main,V,120,84,0,1,35,32,18,35,1,41,5,3,5,40,1,41,0,1,-5
+main,AB,120,94,0,17,9,15,15,16,4,13,19,8,19,9,4,13,0,0,-19

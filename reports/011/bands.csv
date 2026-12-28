@@ -1,0 +1,10 @@
+order,band,n,absent,ok,wrong,missing,A_absent,A_ok,A_wrong,A_missing
+BA,null_low,58,58,0,0,0,51,0,0,0
+BA,change,30,30,0,0,0,29,0,0,0
+BA,high,32,6,26,0,0,5,25,0,0
+V,null_low,19,19,0,0,0,17,0,0,0
+V,change,39,38,1,0,0,25,1,0,0
+V,high,62,37,24,1,0,35,23,1,0
+AB,null_low,64,64,0,0,0,61,0,0,0
+AB,change,19,15,4,0,0,14,4,0,0
+AB,high,37,15,22,0,0,13,21,0,0

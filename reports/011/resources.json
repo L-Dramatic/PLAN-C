@@ -1,0 +1,103 @@
+{
+ "local_available": 1798594560,
+ "setup": {
+  "start": "2026-12-28T18:54:07+08:00",
+  "cpus": [
+   0,
+   1
+  ],
+  "deadline": 1798474432,
+  "peak_rss": 152518656,
+  "min_available": 6977110016,
+  "peak_disk": 3731906560,
+  "disk": 3731906560,
+  "tightest": {
+   "host": 6977110016,
+   "levels": [
+    [
+     null,
+     2965172224
+    ],
+    [
+     null,
+     3016212480
+    ]
+   ],
+   "available": 6977110016
+  },
+  "exit": 0,
+  "end": "2026-12-28T18:55:49+08:00",
+  "elapsed": 101.60141078200002
+ },
+ "inference": {
+  "start": "2026-12-28T18:56:09+08:00",
+  "cpus": [
+   0,
+   1
+  ],
+  "deadline": 1798474432,
+  "peak_rss": 3514068992,
+  "min_available": 3769270272,
+  "peak_disk": 3736858624,
+  "disk": 3736858624,
+  "tightest": {
+   "host": 3769270272,
+   "levels": [
+    [
+     null,
+     4713267200
+    ],
+    [
+     null,
+     4750876672
+    ]
+   ],
+   "available": 3769270272
+  },
+  "exit": 0,
+  "end": "2026-12-28T20:29:03+08:00",
+  "elapsed": 5574.093374956
+ },
+ "start": 6909722624,
+ "post_preflight": 6693797888,
+ "loaded": 4348121088,
+ "costs": {
+  "calls": 698,
+  "inputs": 238745,
+  "generated": 10301,
+  "forward": 10301,
+  "tokens": 248348,
+  "cold": 13,
+  "cold_tokens": 4373,
+  "cached": 9603
+ },
+ "actual_forward": 10314,
+ "near": 0,
+ "attempts": 1,
+ "pilot": {
+  "seconds": 7568.046839237213,
+  "remaining": 18994.229472875595
+ },
+ "worker_download_bytes": 1992777794,
+ "source_reserved": 67066798,
+ "retrieved_payloads": 22579999,
+ "uploads": 62015,
+ "batches": 20,
+ "local_pre_stage_bytes": 71759363,
+ "create_request": "2026-12-28T18:52:44.641594+08:00",
+ "stop": {
+  "state": "Shutdown",
+  "at": 1798461171.4270823
+ },
+ "deleted": {
+  "single": 404,
+  "listed": false,
+  "at": 1798461175.0200403
+ },
+ "request_to_deleted_seconds": 6010.378445863724,
+ "core_hours_upper_estimate": 3.3390991365909577,
+ "personal_free_confirmed": true,
+ "paid_operations": 0,
+ "final_invoice": "not_checked",
+ "wall_until_scored": 6549.138668060303
+}
