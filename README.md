@@ -1,5 +1,11 @@
 # plan-c
 
+**015 完成，等待研究者与 ChatGPT 独立复核。** 014 已验收。保留 009 至 014 判定。组合 J 得 316/343 与 26/44，落在理论区间。R-U 修对原 14 个错值中的 10 个，净增均来自餐馆。G-U 救回两个原漏填，新增 21 次误填。四个短语方法均未达到综合覆盖要求。停止在本批调规则，H1 暂停，不开展下一轮。
+
+从 014 交流复核点 33779776a5d5a42c7f8afad3d5166cbeae30a7d5 起核查 main 和[交流索引](对话记录/INDEX.md)。研究与交流提交分别核验。固定快照后依次阅读 [015 摘要](reports/015/TASK.md)、[来源](reports/015/SOURCE.md)、[冻结](reports/015/lock.json)、[代码与复算](tools/015/README.md)、[清单](reports/015/FILES.csv)、[字典](reports/015/DATA.md)、[主表](reports/015/summary.csv)、[配对](reports/015/H0.csv)、[修复](reports/015/repairs.csv)、[上界](reports/015/oracle.csv)、[核查](reports/015/checks.json)、[资源](reports/015/RESOURCES.md)、[异常](reports/015/ERRATA.md)，最后读[报告](reports/015/REPORT.md)。
+
+## 以下为 014 交接时的历史快照
+
 **014 已完成，等待研究者与 ChatGPT 独立复核。** 013 已验收，009 至 013 原判保留。旧题不再调阈值，H1 暂停。343 段主组上，较早 USER 使别名法净增 36 段、分折监督近邻净增 31 段。原 H0 的 44 对上分别净增 11、10 对。系统历史主比较净减 8 段和 1 对。四项简单覆盖均未达线。未读取保留池内容，无新增神经前向。不启动后续任务。
 
 从 013 交流复核点 382be491dc7db696b2d40627c643d5e2be27600b 起核对 main 与[交流索引](对话记录/INDEX.md)。分别按研究路径和交流路径核查提交。固定快照后依次看 [014 摘要](reports/014/TASK.md)、[来源](reports/014/SOURCE.md)、[冻结](reports/014/lock.json)、[代码与复算](tools/014/README.md)、[清单](reports/014/FILES.csv)、[字典](reports/014/DATA.md)、[全体](reports/014/summary.csv)、[困难对](reports/014/H0.csv)、[恢复与误填](reports/014/recovery.csv)、[核查](reports/014/checks.json)、[异常](reports/014/ERRATA.md)、[资源](reports/014/RESOURCES.md)，最后看[报告](reports/014/REPORT.md)。
