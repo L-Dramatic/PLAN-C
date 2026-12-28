@@ -1,0 +1,6 @@
+T,T_alias,T_earlier,T_not_U,T_system,U_not_T,earlier_any,earlier_only,earlier_system,n,no_cue,residual,scope,system_alias,system_direct,system_only,triple
+5,5,0,0,0,11,11,11,0,44,28,28,all,0,0,0,0
+4,4,0,0,0,3,3,3,0,12,5,5,RentalCars,0,0,0,0
+5,5,0,0,0,11,11,11,0,39,23,23,text,0,0,0,0
+1,1,0,0,0,8,8,8,0,27,18,18,Restaurants,0,0,0,0
+0,0,0,0,0,0,0,0,0,5,5,5,Music,0,0,0,0

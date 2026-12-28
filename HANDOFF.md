@@ -1,5 +1,11 @@
 # 当前交接
 
+**014 已完成，等待研究者与 ChatGPT 独立复核。** 013 已验收，009 至 013 原判保留。旧题不再调阈值，H1 暂停。343 段主组上，较早 USER 使别名法净增 36 段、分折监督近邻净增 31 段。原 H0 的 44 对上分别净增 11、10 对。系统历史主比较净减 8 段和 1 对。四项简单覆盖均未达线。未读取保留池内容，无新增神经前向。不启动后续任务。
+
+从 013 交流复核点 382be491dc7db696b2d40627c643d5e2be27600b 起核对 main 与[交流索引](对话记录/INDEX.md)。分别按研究路径和交流路径核查提交。固定快照后依次看 [014 摘要](reports/014/TASK.md)、[来源](reports/014/SOURCE.md)、[冻结](reports/014/lock.json)、[代码与复算](tools/014/README.md)、[清单](reports/014/FILES.csv)、[字典](reports/014/DATA.md)、[全体](reports/014/summary.csv)、[困难对](reports/014/H0.csv)、[恢复与误填](reports/014/recovery.csv)、[核查](reports/014/checks.json)、[异常](reports/014/ERRATA.md)、[资源](reports/014/RESOURCES.md)，最后看[报告](reports/014/REPORT.md)。
+
+## 以下为 013 交接时的历史快照
+
 **013 完成，等待研究者和 ChatGPT 独立复核。** 012 已验收。保留分字段漂移发现，停止在旧 120 题继续优化规则，暂缓以 F 为主方法。013 未改旧预测。F 与 V.LV 严格全对 106、113，具体默认等效下均为 113。训练探索池 2,261 段，另留 547 段本轮未评分。H0 达到材料讨论门槛，H1 没有纯文本配对。未运行模型，无下一轮授权。
 
 从 012 交流复核点 74fba64f545269769439e917e2fb5612c0f2f566 起核对 main、[最新交流](对话记录/INDEX.md)和研究提交。固定研究快照，先看 [013 说明](reports/013/TASK.md)、[来源与隔离](reports/013/SOURCE.md)、[冻结](reports/013/lock.json)、[代码](tools/013/README.md)、[清单](reports/013/FILES.csv)、[字典](reports/013/DATA.md)、[主表](reports/013/summary.csv)、[配对](reports/013/paired.csv)、[独赢迁移](reports/013/transition.csv)、[下界](reports/013/bounds.csv)、[材料支持](reports/013/support.csv)、[核验](reports/013/checks.json)、[资源](reports/013/RESOURCES.md)、[异常](reports/013/ERRATA.md)，最后读[报告](reports/013/REPORT.md)。

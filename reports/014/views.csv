@@ -1,0 +1,8 @@
+multi,n,positive,previous,scope,single,sys_any,sys_early_only,sys_last
+291,343,87,291,all,52,0,0,0
+177,177,50,177,RentalCars,0,0,0,0
+114,115,32,114,Restaurants,1,0,0,0
+0,51,5,0,Music,51,0,0,0
+78,88,44,78,H0,10,0,0,0
+39,44,44,39,positive,5,0,0,0
+39,44,0,39,negative,5,0,0,0

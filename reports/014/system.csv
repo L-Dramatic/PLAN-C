@@ -1,0 +1,5 @@
+distinct,n,peak,repeated,scope,side,signature,with_system
+17,17,1,0,all,left,last,17
+17,17,1,0,all,left,all,17
+25,25,1,0,all,right,last,25
+25,25,1,0,all,right,all,25
