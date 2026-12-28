@@ -1,0 +1,5 @@
+scope,arm,field,n,pos,neg,extra,missing,supplied,wrong,lost,restored,changed_value,changed_correct,native_absent,native_wrong,new_miss,deleted_correct,removed_extra,rescue_blocked,loss_blocked,extra_rate,missing_rate,wrong_rate
+Flights_3,BA.ZL,A,91,19,72,0,0,19,0,0,6,0,0,0,0,0,0,60,1,0,0.0,0.0,0.0
+Flights_3,BA.ZL,B,91,14,77,3,0,14,0,0,0,0,0,0,0,0,0,74,0,0,0.03896103896103896,0.0,0.0
+Flights_3,V.ZL,A,91,19,72,0,0,19,0,0,18,0,0,0,0,0,0,6,0,0,0.0,0.0,0.0
+Flights_3,V.ZL,B,91,14,77,3,0,14,0,0,0,0,0,0,0,0,0,74,0,0,0.03896103896103896,0.0,0.0

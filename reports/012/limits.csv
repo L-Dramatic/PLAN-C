@@ -1,0 +1,7 @@
+service,test,n,sign,missed_A,extra_B,O,bound,S,F,C
+Flights_3,0,46,nonnegative,9,18,46,37,20,40,20
+Flights_3,1,45,nonnegative,9,18,45,36,21,39,19
+Hotels_4,0,15,negative,0,1,15,14,14,14,13
+Hotels_4,1,14,negative,0,0,13,13,13,13,13
+Hotels_1,0,14,negative,0,0,14,14,12,13,14
+Hotels_1,1,13,negative,3,0,12,12,10,9,10

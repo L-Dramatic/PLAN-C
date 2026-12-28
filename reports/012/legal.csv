@@ -1,0 +1,15 @@
+service,field,version,nv,nz,shared,n
+Flights_3,A,BA,2,4,1,91
+Flights_3,A,V,2,4,1,91
+Flights_3,B,BA,2,4,1,91
+Flights_3,B,V,2,4,1,91
+Hotels_4,A,BA,2,4,1,29
+Hotels_4,A,V,2,4,1,29
+Hotels_4,B,BA,2,4,1,29
+Hotels_4,B,V,2,4,1,29
+Hotels_1,A,BA,2,4,1,27
+Hotels_1,A,V,2,4,1,27
+Hotels_1,B,BA,2,4,1,27
+Hotels_1,B,V,2,4,1,27
+Restaurants_2,A,BA,2,4,1,44
+Restaurants_2,B,BA,2,4,1,44

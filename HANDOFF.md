@@ -1,5 +1,11 @@
 # 当前交接
 
+**012 离线探索已完成，等待研究者和 ChatGPT 独立复核。** 011 已验收，原版主筛查通过、字段专属和 v5 保持未通过的历史判断不变。012 发现同值分数排序随字段而异，航班 A 为 0.579 → 0.547，航班及目标酒店 B 在 v5 仍超过 0.99。分字段偏移 106/120，共享偏移 68/120，直接匹配候选值 113/120。前者通过探索筛查，收益集中且简单对照仍有竞争力。新增前向与费用均为零。没有下一轮授权。
+
+从 011 交流复核点 6e824b88d35c50474a6f47c3a1778c8fde164d20 起核查 main 与[交流索引](对话记录/INDEX.md)，按路径区分研究提交与交流提交。固定同一研究快照，先看 [012 授权概述](reports/012/TASK.md)、[证据](reports/012/SOURCE.md)、[锁](reports/012/lock.json)、[代码与复算](tools/012/README.md)、[文件清单](reports/012/FILES.csv)、[字典](reports/012/DATA.md)、[主表](reports/012/summary.csv)、[排序](reports/012/ranking.csv)、[配对](reports/012/paired.csv)、[检查](reports/012/checks.json)、[资源](reports/012/RESOURCES.md)和[澄清](reports/012/ERRATA.md)，最后看[报告](reports/012/REPORT.md)。
+
+## 以下为 011 交接时的历史快照
+
 **011 已完成，等待研究者与 ChatGPT 独立科研复核。** 010 已验收，历史结论保留。011 在 SGD dev 两个目标服务的原版 BA 上，统一提高 B 保留门槛从 76/120 提至 105/120，非空 35/44 至 38/44，观察到误删 0/26。主筛查暂时通过，字段专属阈值与 v5 方向保持均未通过。AB 及另一新服务出现误删。实例已删除并核验。没有下一轮授权。
 
 从 010 复核快照 68bce445c02904f9527fa69e7f3d8d54422701a5 核查[交流索引](对话记录/INDEX.md)和 main 新增提交，按路径分开确认交流与研究提交。固定同一研究快照，依次看 [011 公开任务](reports/011/TASK.md)、[来源与隔离](reports/011/SOURCE.md)、[冻结](reports/011/lock.json)、[代码与复算](tools/011/README.md)、[文件清单](reports/011/FILES.csv)、[字典](reports/011/DATA.md)、[主表](reports/011/summary.csv)、[配对](reports/011/paired.csv)、[B 风险](reports/011/risk.csv)、[核验](reports/011/checks.json)、[资源与异常](reports/011/RESOURCES.md)，最后阅读[报告](reports/011/REPORT.md)。

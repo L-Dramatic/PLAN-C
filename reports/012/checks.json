@@ -1,0 +1,122 @@
+{
+ "at": "2026-12-28T21:24:23.988411+08:00",
+ "history": {
+  "summary": 147,
+  "fields": 294,
+  "differences": []
+ },
+ "proof": {
+  "A_zero": 19,
+  "B_default": 9,
+  "AB_B_risk": 26,
+  "AB_B_loss": 4,
+  "A_bound": 73,
+  "B_bound": 55,
+  "hotel_O": 28,
+  "total_A": 101,
+  "total_B": 83,
+  "M_floor": 104,
+  "M_loss": 1,
+  "M": 104,
+  "states": 46,
+  "nonempty": 44
+ },
+ "gates": {
+  "screen": true,
+  "lost": 0,
+  "simple": [
+   "LN",
+   "LV"
+  ],
+  "old": [],
+  "ranks": {
+   "Flights_3.A": "reversal",
+   "Flights_3.B": "reversal",
+   "Hotels_4.A": "insufficient",
+   "Hotels_4.B": "reversal",
+   "Hotels_1.A": "insufficient",
+   "Hotels_1.B": "insufficient"
+  }
+ },
+ "seal": "f9bbb83479ddd79b46dd169826fb775ba3022759fa79073410b01e92a8a31e98",
+ "tables": "008927420ef2e2896cb3dbcd3f6c8c633b4c095c179c3b1b7a097c3d8675c3be",
+ "freeze": "1789cd87e086e3d39f9f45ccbd4d3009b34dbc42ff63ebe062524407da5ec22b",
+ "blind": {
+  "at": "2026-12-28T21:24:16.222880+08:00",
+  "freeze": "1789cd87e086e3d39f9f45ccbd4d3009b34dbc42ff63ebe062524407da5ec22b",
+  "forecast": "69643d5d39807c659e47ab2793ce1b05fc5237b8d93b614a82d9ed5e7add7e2f",
+  "access": "bdb9c4f99555cfe84034513ec806c9f000fe302e602c8d0241105ba6aece75eb"
+ },
+ "independent": {
+  "lexical_paths": 294,
+  "cut_checks": 588,
+  "summary": 129,
+  "auc": 100,
+  "histograms": 18,
+  "differences": 0
+ },
+ "tests": "OK synthetic, denied twice",
+ "logs": [
+  "2f4360dba55674ff446614575aa9580bc8d2fa04527a44837d51f6474f417e15",
+  "cda7c59a2b71e4c472a87144a466c67a887377eb83a7c0e08ba47e81bac49ccb"
+ ],
+ "old_programs": [
+  9,
+  3
+ ],
+ "before": {
+  "lexical": 6,
+  "states": 5,
+  "summary": 129,
+  "risk": 240,
+  "objects": 120,
+  "diagnostic": 4,
+  "zl_risk": 4,
+  "cross": 8,
+  "defaults": 448,
+  "damage": 4,
+  "subsets": 546,
+  "paired": 381,
+  "zl_pairs": 4,
+  "masked": 36,
+  "macro": 31,
+  "tokens": 14,
+  "legal": 14,
+  "single": 28,
+  "ranking": 36,
+  "shift": 72,
+  "folds": 24,
+  "limits": 6,
+  "cost": 72,
+  "intervals": 18,
+  "histogram": 643
+ },
+ "public": {
+  "lexical": 6,
+  "states": 1,
+  "summary": 129,
+  "risk": 240,
+  "objects": 120,
+  "diagnostic": 4,
+  "zl_risk": 4,
+  "cross": 8,
+  "defaults": 56,
+  "damage": 4,
+  "subsets": 124,
+  "paired": 141,
+  "zl_pairs": 4,
+  "masked": 36,
+  "macro": 31,
+  "tokens": 14,
+  "legal": 14,
+  "single": 28,
+  "ranking": 36,
+  "shift": 15,
+  "folds": 24,
+  "limits": 6,
+  "cost": 72,
+  "intervals": 18,
+  "histogram": 643,
+  "one_bounds": 31
+ }
+}

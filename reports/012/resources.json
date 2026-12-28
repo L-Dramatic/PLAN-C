@@ -1,0 +1,104 @@
+{
+ "start": 1798463754,
+ "freeze": "2026-12-28T21:24:06.247709+08:00",
+ "seal": "2026-12-28T21:24:16.222880+08:00",
+ "scored": "2026-12-28T21:24:23.988411+08:00",
+ "clock": {
+  "start": 1798463754,
+  "stop": 1798471554,
+  "end": 1798472754
+ },
+ "stages": [
+  {
+   "name": "control12_stage",
+   "attempt": 1,
+   "start": 1798463892.01395,
+   "wall": 1.3291311264038086,
+   "exit": 0,
+   "cpu": 0.78125
+  },
+  {
+   "name": "test_rules",
+   "attempt": 1,
+   "start": 1798464237.1354337,
+   "wall": 0.5949552059173584,
+   "exit": 0,
+   "cpu": 0.140625
+  },
+  {
+   "name": "control12_freeze",
+   "attempt": 1,
+   "start": 1798464243.5157378,
+   "wall": 2.7583162784576416,
+   "exit": 0,
+   "cpu": 0.21875
+  },
+  {
+   "name": "blind12_forward",
+   "attempt": 1,
+   "start": 1798464246.2744832,
+   "wall": 5.6786181926727295,
+   "exit": 0,
+   "cpu": 5.59375
+  },
+  {
+   "name": "blind12_reverse",
+   "attempt": 1,
+   "start": 1798464251.953668,
+   "wall": 4.125969409942627,
+   "exit": 0,
+   "cpu": 3.984375
+  },
+  {
+   "name": "control12_seal",
+   "attempt": 1,
+   "start": 1798464256.080117,
+   "wall": 0.15758204460144043,
+   "exit": 0,
+   "cpu": 0.125
+  },
+  {
+   "name": "scoring12",
+   "attempt": 1,
+   "start": 1798464262.2612238,
+   "wall": 1.7483086585998535,
+   "exit": 0,
+   "cpu": 1.703125
+  },
+  {
+   "name": "independent",
+   "attempt": 1,
+   "start": 1798464343.5240393,
+   "wall": 1.2110381126403809,
+   "exit": 0,
+   "cpu": 1.171875
+  },
+  {
+   "name": "release12",
+   "attempt": 1,
+   "start": 1798464377.9863713,
+   "wall": 0.14585518836975098,
+   "exit": 0,
+   "cpu": 0.140625
+  },
+  {
+   "name": "verify_public",
+   "attempt": 1,
+   "start": 1798464426.6500747,
+   "wall": 0.34284281730651855,
+   "exit": 0,
+   "cpu": 0.171875
+  }
+ ],
+ "cpu_seconds": 14.03125,
+ "wall_stages_seconds": 18.09261703491211,
+ "wall_to_snapshot_seconds": 1304.1700599193573,
+ "workspace_before_git_bytes": 19502931,
+ "cores_allowed": 2,
+ "serial": true,
+ "model_forward": 0,
+ "weights_opened": 0,
+ "downloads": 0,
+ "cloud": 0,
+ "paid": 0
+}

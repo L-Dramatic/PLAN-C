@@ -1,0 +1,91 @@
+{
+ "at": "2026-12-28T21:24:06.247709+08:00",
+ "task": "2979cde8f23a02b408e5b3f4dfeb1b2a87aacfa7dce1f77a3fa0fed244288cc3",
+ "base": "6e824b88d35c50474a6f47c3a1778c8fde164d20",
+ "code": {
+  "base12.py": "44633663cbf22775599db5f43a033c1c798609a11e31b6ac05d45dfef12a4581",
+  "control12.py": "2230571591f0c49e488d50ac4a84cb9debb91a674fddc4fb93d686f8c91e1d09",
+  "blind12.py": "00c66e5b7b2d3de9f127e24ad871817ffdd2ccce844a3069bc269aa5f6df50b2",
+  "stats12.py": "e7d4be61af6bbb739407c988d816024989df7b526b24722c78c50d634afa6fcb",
+  "rank12.py": "d2a4f3c9beea288fb3614872a9bb1347b7aa5cb25bf615f61c958e4747312589",
+  "scoring12.py": "0a5f329e41ff40cd603ba42c4853c278dc1f155e6cb1ca43580aa04cf7995ebe",
+  "test_rules.py": "f246c889876defc57198291255550a3df3f278a878dd6fe8b5d8b88e8cd6fdd0"
+ },
+ "previous": {
+  "manifest": "7f58ba55272e6253ad373b3373295496799db960a3b9310215ea828b6ba37d2c",
+  "old_files": 36,
+  "old_code": {
+   "fixed.py": "675994a7ee417e2781632c58d04dc6e820e2075bdc394f4452820e1c90ff2e79",
+   "historical.py": "388743dc70287267a35294a8dbe88c5b74978428912308d856cc96cfc5b7bae8",
+   "source.py": "7562259f0f44f7285baed092bf79a0635c85cce1a100f4878475a1842ee018c9",
+   "select011.py": "c88626f8427c9d85b53e200f9bfac104b1380a70659c4a1178d1a316d9788f02",
+   "run.py": "3389c7d33644751a60675bd722abac88694eea5a88cbc9478356caf040407916",
+   "blind011.py": "ffae4d3115880f74731dc93d15781423df88273ca3359aa6ac5cbc4d699bbcd9",
+   "metrics.py": "383986362b64dc65864cc622925d51b9ac38cca1e35fe333bee2f2fd2cf4bf81",
+   "pipeline.py": "1ba0f7dbea5b201ed1280174f9905da239a47d8a28e36b60a8a7c7400322e3d1",
+   "test_rules.py": "a2ae40346eca29bed83c8d9ca81a045d9bd345613c785b951d4d15cdb5a7745f"
+  },
+  "later": {
+   "independent.py": "c2912c9d1caddd0441ecc228516c3c7c8d77689b421a8e2c041d307773343585",
+   "release011.py": "031335d49a2f77ecc0ffa6972a990715905aa13149a3b8975e5244a08f3f063d",
+   "verify_public.py": "ef0bbb36ccda42f5c1b1f217120969ee62fb1d8d66161659409be12da23b3bc0"
+  },
+  "forecast": "166cf13955aba5f9e81909e7b1b302d0b1ac8603f6ad4dcdd68f95742a97c036",
+  "old_task": "d86334be10b681ec74125a2728179a45193adf88da2e6230b34167191eaebc1e",
+  "old_lock": "b1b82f12e180ce252f787219b3562a7cf4ec1bb0651a4d410c0c8e39938b019f",
+  "ledger": "715550b6a8d46ffd52d5cc99b5d5e40b14354a465d09d41d84e7b44fd07ee0a6",
+  "run": "52f1aff8f5022560f9822b0436290d787d75eb6137c43d995838ec40a45f189f",
+  "tokenizer": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+  "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "config": "55a56a0339f824ffd7306aae41bcdddaad455792cec16206d1875c0b6620dda6",
+  "template": "93741f1e58626ee86d710c0940b32815c60d0061060ce36cc6fd4d18160330d7",
+  "cost": {
+   "calls": 698,
+   "inputs": 238745,
+   "generated": 10301,
+   "forward": 10301,
+   "tokens": 248348,
+   "cold": 13,
+   "cold_tokens": 4373,
+   "cached": 9603
+  }
+ },
+ "allow": "b664d942b9f36a836cfa4ea08a21773d77c9d1ba8fb8fced2226c6ccc1ccddbc",
+ "defaults": "38ae73d4dc31dad81786a09d5f6b482f291368389b05705906ef39f4c1fdefc8",
+ "clock": {
+  "start": 1798463754,
+  "stop": 1798471554,
+  "end": 1798472754
+ },
+ "cores": 2,
+ "disk_MiB": 512,
+ "python": "3.14.0",
+ "new_forward": 0,
+ "seed": 12,
+ "reps": 10000,
+ "sizes": {
+  "Flights_3": 91,
+  "Hotels_4": 29,
+  "Hotels_1": 27,
+  "Restaurants_2": 44
+ },
+ "cut_hex": {
+  "tau": "0x1.a58ee80000000p+2",
+  "b": "0x1.399e0a0000000p+3",
+  "a": "0x1.eeabe00000000p+2",
+  "j": "0x1.f82f780000000p+2",
+  "h": "0x1.3c29a00000000p+3",
+  "f": "0x1.9810c80000000p+3"
+ },
+ "folds": "per service k ascending parity opposite fold all signed scores, fsum",
+ "methods": [
+  "S",
+  "F",
+  "R",
+  "M",
+  "LN",
+  "LV",
+  "ZL"
+ ],
+ "gates": "F-S and F-C >=5, each service and pooled nonempty nondecrease, no new correct deletions vs C; same-value rank support 5/5"
+}
